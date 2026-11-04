@@ -3,11 +3,12 @@
 Name variants: The Wagner Typewriter Comp; Wagner Typewriter Co
 
 
-## Machines (3)
+## Machines (4)
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
 | [Underwood 2](../machines/underwood-2.md) | 1896 | QWERTY-type keyboard | typebar | 37 |
+| [Underwood 1](../machines/underwood-1.md) | 1896 |  | typebar | 37 |
 | [Underwood 4](../machines/underwood-4.md) | 1900 | QWERTY-type keyboard | typebar | 50 |
 | [Underwood 5](../machines/underwood-5.md) | 1900 | QWERTY-type keyboard | typebar | 50 |
 

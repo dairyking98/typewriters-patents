@@ -20,6 +20,7 @@ tags: ["machine/index"]
 
 | | |
 |---|---|
+| Also called | Hughes |
 | Year | 1850 |
 | Maker | Eigenbau (bzw. in kleiner Werkstatt) |
 | Designer | [Hughes, William](../people/hughes-w.md) |

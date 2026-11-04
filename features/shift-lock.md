@@ -13,7 +13,7 @@ Shift lock
 - **Paper and carriage:** [Roller platen](../features/pap-platen-roller.md) (65)
 - **Frame and body:** [Adjustment and wear take-up](../features/frm-adjustment-wear.md) (75)
 
-**Machines:** [Corona 3](../machines/corona-3.md) (4), [Corona 4](../machines/corona-4.md) (4), [Underwood 2](../machines/underwood-2.md) (3), [Underwood 4](../machines/underwood-4.md) (3), [Underwood 5](../machines/underwood-5.md) (3), [Royal 1 - 4](../machines/royal-1-4.md) (3), [Royal 5 - 8](../machines/royal-5-8.md) (3), [Royal 10](../machines/royal-10.md) (3), [Chicago 2](../machines/chicago-2.md) (2), [Munson 1](../machines/munson-1.md) (2), [Rem-Sho 1](../machines/rem-sho-1.md) (2), [Rem-Sho 2](../machines/rem-sho-2.md) (2), [Rem-Sho 3](../machines/rem-sho-3.md) (2), [Adler 8](../machines/adler-8.md) (2), [Empire 2 (Canada)](../machines/empire-2-canada.md) (2)
+**Machines:** [Corona 3](../machines/corona-3.md) (4), [Corona 4](../machines/corona-4.md) (4), [Oliver 2](../machines/oliver-2.md) (3), [Underwood 2](../machines/underwood-2.md) (3), [Underwood 4](../machines/underwood-4.md) (3), [Underwood 5](../machines/underwood-5.md) (3), [Underwood 1](../machines/underwood-1.md) (3), [Royal 1 - 4](../machines/royal-1-4.md) (3), [Royal 5 - 8](../machines/royal-5-8.md) (3), [Royal 10](../machines/royal-10.md) (3), [Chicago 2](../machines/chicago-2.md) (2), [Munson 1](../machines/munson-1.md) (2), [Rem-Sho 1](../machines/rem-sho-1.md) (2), [Rem-Sho 2](../machines/rem-sho-2.md) (2), [Rem-Sho 3](../machines/rem-sho-3.md) (2)
 
 ## Patents, oldest first
 

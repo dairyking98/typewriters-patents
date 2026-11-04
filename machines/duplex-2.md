@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "Duplex 2 (1895): a typebar typewriter by Duplex Typewriter Comp, USA. Typebar, 100 characters, understrike (blind), ribbon. Sales: nur sehr mäßig reis. Price when new: 460 marks se."
+description: "Duplex 2 (1895): a typebar typewriter by Duplex Typewriter Co, USA. Typebar, 100 characters, understrike (blind), ribbon. Sales: nur sehr mäßig reis. Price when new: 460 marks se."
 year: 1895
-maker: "Duplex Typewriter Comp"
+maker: "Duplex Typewriter Co"
 country: "USA"
 index_machine: false
 selection: "full keyboard (one key per character)"
@@ -21,7 +21,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1895 |
-| Maker | [Duplex Typewriter Comp](../companies/duplex.md) |
+| Maker | [Duplex Typewriter Co](../companies/duplex.md) |
 | Designer | [Dennis, Adolphus S](../people/dennis-a.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | full keyboard (one key per character) |
@@ -49,7 +49,7 @@ tags: ["machine"]
 
 ## Same maker
 
-[Duplex 1 (1892)](../machines/duplex-1.md)
+[Duplex 1 (1892)](../machines/duplex-1.md), [Jewett 1 (1892)](../machines/jewett-1.md)
 
 ## Elsewhere on the web
 

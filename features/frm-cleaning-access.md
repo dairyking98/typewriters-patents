@@ -14,7 +14,7 @@ Access for cleaning or element removal
 - **Frame and body:** [Adjustment and wear take-up](../features/frm-adjustment-wear.md) (88)
 - **Uses:** [Attachment or accessory](../features/use-accessory.md) (69)
 
-**Machines:** [Yost 15 - 19](../machines/yost-15-19.md) (5), [Remington Port. 1, 2](../machines/remington-port-1-2.md) (5), [National](../machines/national.md) (4), [Underwood 2](../machines/underwood-2.md) (4), [Underwood 4](../machines/underwood-4.md) (4), [Underwood 5](../machines/underwood-5.md) (4), [Alexander (1)](../machines/alexander-1.md) (4), [Alexander (2)](../machines/alexander-2.md) (4), [Remington Junior](../machines/remington-junior.md) (4), [L. C. Smith 3, 4](../machines/l-c-smith-3-4.md) (4), [L. C. Smith 6](../machines/l-c-smith-6.md) (4), [L. C. Smith 7](../machines/l-c-smith-7.md) (4), [L. C. Smith 1](../machines/l-c-smith-1.md) (4), [L. C. Smith 2](../machines/l-c-smith-2.md) (4), [Blickensderfer 2](../machines/blickensderfer-2.md) (3)
+**Machines:** [Yost 15 - 19](../machines/yost-15-19.md) (5), [Remington Port. 1, 2](../machines/remington-port-1-2.md) (5), [National](../machines/national.md) (4), [Underwood 2](../machines/underwood-2.md) (4), [Underwood 4](../machines/underwood-4.md) (4), [Underwood 5](../machines/underwood-5.md) (4), [Underwood 1](../machines/underwood-1.md) (4), [Alexander (1)](../machines/alexander-1.md) (4), [Alexander (2)](../machines/alexander-2.md) (4), [Remington Junior](../machines/remington-junior.md) (4), [L. C. Smith 3, 4](../machines/l-c-smith-3-4.md) (4), [L. C. Smith 6](../machines/l-c-smith-6.md) (4), [L. C. Smith 7](../machines/l-c-smith-7.md) (4), [L. C. Smith 1](../machines/l-c-smith-1.md) (4), [L. C. Smith 2](../machines/l-c-smith-2.md) (4)
 
 ## Patents, oldest first
 

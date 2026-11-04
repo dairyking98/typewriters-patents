@@ -40,7 +40,7 @@ None linked yet.
 
 ## Same maker
 
-[Frister & Rossmann 2 (1896)](../machines/frister-rossmann-2.md), [Royal 3, 5, 10 (agency) (1910)](../machines/royal-3-5-10-agency.md), [Rossmannia (1913)](../machines/rossmannia.md), [Senta 3 (1913)](../machines/senta-3.md), [Senta 4 (1926)](../machines/senta-4.md)
+[Frister & Rossmann 1 (1892)](../machines/frister-rossmann-1.md), [Frister & Rossmann 2 (1896)](../machines/frister-rossmann-2.md), [Royal 3, 5, 10 (agency) (1910)](../machines/royal-3-5-10-agency.md), [Rossmannia (1913)](../machines/rossmannia.md), [Senta 3 (1913)](../machines/senta-3.md), [Senta 4 (1926)](../machines/senta-4.md)
 
 ## Sources
 

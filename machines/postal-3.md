@@ -44,7 +44,7 @@ tags: ["machine"]
 
 ## Same maker
 
-[Postal 1 (1902)](../machines/postal-1.md), [Postal 5 (1905)](../machines/postal-5.md), [Postal 6 (1906)](../machines/postal-6.md)
+[Postal 1 (1902)](../machines/postal-1.md), [Postal 5 (1905)](../machines/postal-5.md), [Postal 6 (1906)](../machines/postal-6.md), [Postal 7 (1908)](../machines/postal-7.md)
 
 ## Elsewhere on the web
 

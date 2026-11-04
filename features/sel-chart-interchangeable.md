@@ -13,7 +13,7 @@ Index chart or scale swapped with the element for other fonts or languages
 - **Paper and carriage:** [Roller platen](../features/pap-platen-roller.md) (24), [Line spacing](../features/pap-line-space.md) (20)
 - **Uses:** [Special scripts and characters](../features/use-special-script.md) (28)
 
-**Machines:** [Mc Kinley](../machines/mc-kinley.md) (1), [Hall 1](../machines/hall-1.md) (1), [Hall 2](../machines/hall-2.md) (1), [Herrington](../machines/herrington.md) (1), [Pocket](../machines/pocket-2.md) (1), [Morris](../machines/morris.md) (1), [Odell 1 (Gerade)](../machines/odell-1-gerade.md) (1), [Odell 1 A (Rund)](../machines/odell-1-a-rund.md) (1), [Odell 1 B](../machines/odell-1-b.md) (1), [Odell 2](../machines/odell-2.md) (1), [Odell 3](../machines/odell-3.md) (1), [Odell 4](../machines/odell-4.md) (1), [Shimada](../machines/shimada.md) (1), [Shimada 2](../machines/shimada-2.md) (1), [Nippon](../machines/nippon.md) (1)
+**Machines:** [McKinley](../machines/mckinley.md) (1), [Hall 1](../machines/hall-1.md) (1), [Hall 2](../machines/hall-2.md) (1), [Herrington](../machines/herrington.md) (1), [Pocket](../machines/pocket-2.md) (1), [Morris](../machines/morris.md) (1), [Odell 1 (Gerade)](../machines/odell-1-gerade.md) (1), [Odell 1 A (Rund)](../machines/odell-1-a-rund.md) (1), [Odell 1 B](../machines/odell-1-b.md) (1), [Odell 2](../machines/odell-2.md) (1), [Odell 3](../machines/odell-3.md) (1), [Odell 4](../machines/odell-4.md) (1), [Shimada](../machines/shimada.md) (1), [Shimada 2](../machines/shimada-2.md) (1), [Nippon](../machines/nippon.md) (1)
 
 ## Patents, oldest first
 

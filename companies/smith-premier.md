@@ -7,7 +7,7 @@ Name variants: The Smith Premier Typewriter Comp; Smith Premier Typewriter Co; S
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Smith Premier Typewriter Co machine, ?](../machines/smith-premier-typewriter-co-x.md) |  | QWERTY-type keyboard | typebar | 0 |
+| [Smith Premier Nois. 51](../machines/smith-premier-nois-51.md) |  | QWERTY-type keyboard | typebar | 0 |
 | [Smith Premier 1](../machines/smith-premier-1.md) | 1888 | full keyboard (one key per character) | typebar | 11 |
 | [Smith Premier 2](../machines/smith-premier-2.md) | 1895 | full keyboard (one key per character) | typebar | 16 |
 | [Smith Premier 3](../machines/smith-premier-3.md) | 1896 | full keyboard (one key per character) | typebar | 18 |

@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Granta |
 | Year | 1931 |
 | Maker | [A.u.G. Carisch & Cie](../companies/carisch.md) |
 | Designer | Firmeningenieure |

@@ -21,11 +21,11 @@ From Dingwerth's Lexikon. A machine made in two countries counts in both.
 | Country | Machines | Years | Index machines | Patents from there in the library |
 |---|---|---|---|---|
 | [Germany](germany.md) | 461 | 1882–1988 | 41 | 3,932 |
-| [USA](usa.md) | 434 | 1829–1939 | 65 | 6,269 |
+| [USA](usa.md) | 449 | 1829–1939 | 66 | 6,269 |
 | [England](england.md) | 48 | 1856–1939 | 5 | not yet |
 | [France](france.md) | 28 | 1833–1937 | 5 | not yet |
 | [Italy](italy.md) | 21 | 1867–1940 | 2 | not yet |
-| [Switzerland](switzerland.md) | 13 | 1887–1942 | 2 | not yet |
+| [Switzerland](switzerland.md) | 14 | 1886–1942 | 2 | not yet |
 | [Sweden](sweden.md) | 8 | 1896–1935 | 0 | not yet |
 | [Austria](austria.md) | 6 | 1864–1924 | 0 | not yet |
 | [Canada](canada.md) | 4 | 1885–1892 | 0 | not yet |
@@ -33,7 +33,7 @@ From Dingwerth's Lexikon. A machine made in two countries counts in both.
 | [Russia](russia.md) | 3 | 1872–1935 | 1 | not yet |
 | [East Germany](east-germany.md) | 3 | 1950–1955 | 2 | not yet |
 
-Fewer than three machines (no page of their own): China (2), Czechoslovakia (2), Denmark (2), Poland (2), Spain (1).
+Fewer than three machines (no page of their own): China (2), Czechoslovakia (2), Denmark (2), Poland (2), Spain (1), USSR (1).
 
 ## More countries
 

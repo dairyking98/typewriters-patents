@@ -19,6 +19,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Polygraph |
 | Year | 1903 |
 | Maker | [PolyphonMusikwerke](../companies/polyphonmusik.md) |
 | Designer | [Rießner, Paul](../people/riessner-p.md) |
@@ -39,6 +40,10 @@ None linked yet.
 ## Same maker
 
 [Polygraph 2 (1904)](../machines/polygraph-2.md), [Polygraph 3 (1906)](../machines/polygraph-3.md)
+
+## Elsewhere on the web
+
+- [Polygraph Typewriter](https://www.antiquetypewriters.com/typewriter/polygraph-typewriter/), Martin Howard Collection, antiquetypewriters.com
 
 ## Sources
 

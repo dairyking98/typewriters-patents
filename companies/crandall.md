@@ -1,13 +1,14 @@
 # Crandall Type-Writer Comp
 
-Name variants: The Crandall Type-Writer Comp; The Crandall Typewriter Comp; Crandall Machine Co
+Name variants: The Crandall Type-Writer Comp; The Crandall Typewriter Comp; Crandall Machine Co; Crandall Machine Company
 
 
-## Machines (1)
+## Machines (2)
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
 | [Crandall No. 4](../machines/crandall-no-4.md) | 1881 | Ideal (DHIATENSOR) keyboard | type cylinder | 2 |
+| [Crandall New Model](../machines/crandall-new-model.md) | 1887 |  | type cylinder | 0 |
 
 ## Inventors
 

@@ -34,19 +34,14 @@ tags: ["machine"]
 | Price when new | 450 marks |
 | Rarity (Lexikon's scale) | 6-7 |
 
-## Notes from Dingwerth's *Geschichte der deutschen Schreibmaschinen-Fabriken*
-
-- 1892-c.1910: typebar, upstrike, full keyboard. Caligraph no. 3 copy; model 2 (1896) wider carriage, octagonal keys; model 3 (1902); model 4 (1904); universal keyboard from 1899; two-colour ribbon 1908; a visible-writing special model was advertised. About 3,700 total.
-
 ## Patents (0)
 
 None linked yet.
 
 ## Same maker
 
-[Frister & Rossmann 3 (1902)](../machines/frister-rossmann-3.md), [Royal 3, 5, 10 (agency) (1910)](../machines/royal-3-5-10-agency.md), [Rossmannia (1913)](../machines/rossmannia.md), [Senta 3 (1913)](../machines/senta-3.md), [Senta 4 (1926)](../machines/senta-4.md)
+[Frister & Rossmann 1 (1892)](../machines/frister-rossmann-1.md), [Frister & Rossmann 3 (1902)](../machines/frister-rossmann-3.md), [Royal 3, 5, 10 (agency) (1910)](../machines/royal-3-5-10-agency.md), [Rossmannia (1913)](../machines/rossmannia.md), [Senta 3 (1913)](../machines/senta-3.md), [Senta 4 (1926)](../machines/senta-4.md)
 
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 303](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n303)
-- Dingwerth, Geschichte vol. 4 (digest): Frister & Rossmann (1-4)

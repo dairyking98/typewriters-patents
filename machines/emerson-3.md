@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Roebuck |
 | Year | 1909 |
 | Maker | [Emerson Typewriter Comp](../companies/emerson.md) |
 | Designer | [Uhlig, Richard W](../people/uhlig-r.md) |

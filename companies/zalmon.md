@@ -7,7 +7,7 @@ Name variants: Zalmon G. Sholes Typewriter Comp; Zalmon G. Sholes Typewriter Co
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Zalmon G. Sholes Typewriter Co machine, ?](../machines/zalmon-g-sholes-typewriter-co-x.md) |  | QWERTY-type keyboard | typebar | 22 |
+| [Waterbury](../machines/waterbury.md) |  | QWERTY-type keyboard | typebar | 22 |
 
 ## Inventors
 

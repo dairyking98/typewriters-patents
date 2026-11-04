@@ -33,10 +33,6 @@ tags: ["machine"]
 | Price when new | £ 3. 19s. 6d. |
 | Rarity (Lexikon's scale) | 3 |
 
-## Notes from Dingwerth's *Geschichte der deutschen Schreibmaschinen-Fabriken*
-
-- 1925; ribbon version 1927: typebar, toy-class. Four-row keyboard, simple shift, steel type on bars, inked roll (Farbroellchen) easy to change; Mk 36; also sold as Amka, Beko, Berni, Student; an ad price of "108 Mk" is OCR-uncertain
-
 ## Patents (3)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
@@ -47,7 +43,7 @@ tags: ["machine"]
 
 ## Same maker
 
-[Orga Standard (1921)](../machines/orga-standard.md), [Orga Privat 1-5 (1923)](../machines/orga-privat-1-5.md), [Orga Privat 2 (1924)](../machines/orga-privat-2.md), [Orga Privat 5 (1927)](../machines/orga-privat-5.md), [Student (1927)](../machines/student.md), [Orga Privat 6-9 (1932)](../machines/orga-privat-6-9.md), [Orga Privat 7 (1933)](../machines/orga-privat-7.md), [Orga Privat 8 (1934)](../machines/orga-privat-8.md), [Orga 10, 12 (1939)](../machines/orga-10-12.md)
+[Orga Privat 9 (?)](../machines/orga-privat-9.md), [Orga Standard (1921)](../machines/orga-standard.md), [Orga Privat 1-5 (1923)](../machines/orga-privat-1-5.md), [Orga Privat 2 (1924)](../machines/orga-privat-2.md), [Bing 1 (1925)](../machines/bing-1.md), [Orga Privat 5 (1927)](../machines/orga-privat-5.md), [Student (1927)](../machines/student.md), [Orga Privat 6-9 (1932)](../machines/orga-privat-6-9.md), [Orga Privat 7 (1933)](../machines/orga-privat-7.md), [Orga Privat 8 (1934)](../machines/orga-privat-8.md), [Orga 10, 12 (1939)](../machines/orga-10-12.md)
 
 ## Elsewhere on the web
 
@@ -57,4 +53,3 @@ tags: ["machine"]
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 104](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n104)
-- Dingwerth, Geschichte vol. 9 (digest): Bing (child's typewriter)

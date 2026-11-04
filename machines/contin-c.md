@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Efka |
 | Year | 1932 |
 | Maker | [Etablissement Continsouza](../companies/etablissement.md) |
 | Designer | (Weiterentwicklg.) |

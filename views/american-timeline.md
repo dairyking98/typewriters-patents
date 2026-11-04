@@ -35,8 +35,8 @@ See also [Typewriter features through time](typewriter-features.md) (when each f
 | 1894 | Wagner visible-writing patent (basis of the Underwood): Wagner / Underwood front-strike | [Visible writing](typewriter-features.md) |
 | 1895 | Bar-Lock No. 4 tabulator: Columbia Bar-Lock No. 4 | [Tabulator](typewriter-features.md) |
 | 1896 | Remington automatic ribbon reverse: [Remington (No. 6/7 era)](../machines/remington-7.md) | [Automatic ribbon reverse](typewriter-features.md) |
-| 1896 | Underwood No. 1: front-strike, fully visible: Underwood No. 1 | [Visible writing](typewriter-features.md) |
-| 1897 | Underwood builds the tabulator into the machine: Underwood No. 1 | [Tabulator](typewriter-features.md) |
+| 1896 | Underwood No. 1: front-strike, fully visible: [Underwood No. 1](../machines/underwood-1.md) | [Visible writing](typewriter-features.md) |
+| 1897 | Underwood builds the tabulator into the machine: [Underwood No. 1](../machines/underwood-1.md) | [Tabulator](typewriter-features.md) |
 | 1898 | Gorin decimal tabulator on the Remington: [Remington (attachment)](../machines/remington-8.md) | [Decimal tabulator](typewriter-features.md) |
 | 1898 | Hammond back spacer: [Hammond (No. 2 / No. 12)](../machines/hammond-2-ideal.md) | [Backspace](typewriter-features.md) |
 | 1900 | Cahill electric typewriter: Cahill electric | [Electric drive](typewriter-features.md) |
@@ -318,7 +318,7 @@ Sources: [gutenberg.org](https://www.gutenberg.org/ebooks/60794), [archive.org](
 
 The Underwood No. 1 strikes the front of the platen so the whole line stays in view, the layout that every standard typewriter later copied.
 
-**Machine:** Underwood No. 1 (Wagner Typewriter Co. / Underwood Typewriter Co. (New York)) · **Patent:** [US559345](../patents/US559345.md), 1896-04-28, Herman L. Wagner; Franz X. Wagner · **Feature:** [Visible writing](typewriter-features.md) · **Confidence:** high
+**Machine:** [Underwood 1](../machines/underwood-1.md) · **Patent:** [US559345](../patents/US559345.md), 1896-04-28, Herman L. Wagner; Franz X. Wagner · **Feature:** [Visible writing](typewriter-features.md) · **Confidence:** high
 
 Sources: [antiquetypewriters.com](https://www.antiquetypewriters.com/typewriter/underwood-1-typewriter/), [collection.sciencemuseumgroup.org.uk](https://collection.sciencemuseumgroup.org.uk/objects/co38171/underwood-1-typewriter-1897)
 
@@ -328,7 +328,7 @@ Sources: [antiquetypewriters.com](https://www.antiquetypewriters.com/typewriter/
 
 The Underwood is the first machine with a tabulator built in at no extra charge, for setting work in neat columns.
 
-**Machine:** Underwood No. 1 (Underwood Typewriter Co.) · **Feature:** [Tabulator](typewriter-features.md) · **Confidence:** medium
+**Machine:** [Underwood 1](../machines/underwood-1.md) · **Feature:** [Tabulator](typewriter-features.md) · **Confidence:** medium
 
 Sources: [collection.sciencemuseumgroup.org.uk](https://collection.sciencemuseumgroup.org.uk/objects/co38171/underwood-1-typewriter-1897), [archive.org](https://archive.org/details/in.ernet.dli.2015.201721)
 

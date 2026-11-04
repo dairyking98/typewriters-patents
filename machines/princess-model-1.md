@@ -17,6 +17,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Madame |
 | Year | 1949 |
 | Maker | [Keller & Knappich GmbH](../companies/keller.md) |
 | Country | [Germany](../countries/germany.md) |

@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Bluebird |
 | Year | 1931 |
 | Maker | [TORPEDO WERKE A G FAHRRAEDER U](../companies/torpedo.md) |
 | Designer | Firmeningenieure |

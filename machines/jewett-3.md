@@ -40,7 +40,7 @@ None linked yet.
 
 ## Same maker
 
-[Jewett 2 (1895)](../machines/jewett-2.md), [Jewett 5 (1897)](../machines/jewett-5.md)
+[Jewett 2 (1895)](../machines/jewett-2.md), [Jewett 5 (1897)](../machines/jewett-5.md), [Jewett 4 (1897)](../machines/jewett-4.md)
 
 ## Sources
 

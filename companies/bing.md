@@ -8,11 +8,11 @@ Name variants: BING WERKE VORM GEBR BING A G; Bing-Werke A.G; Bingwerke vorm. Ge
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Bing-Werke A.G machine, ?](../machines/bing-werke-a-g-x.md) |  | QWERTY-type keyboard | typebar | 0 |
+| [Orga Privat 9](../machines/orga-privat-9.md) |  | QWERTY-type keyboard | typebar | 0 |
 | [Orga Standard](../machines/orga-standard.md) | 1921 | QWERTY-type keyboard | typebar | 0 |
 | [Orga Privat 1-5](../machines/orga-privat-1-5.md) | 1923 | QWERTY-type keyboard | typebar | 0 |
 | [Orga Privat 2](../machines/orga-privat-2.md) | 1924 | QWERTY-type keyboard | typebar | 0 |
-| [Bingwerke vorm. Gebr. Bing A.G machine, 1925](../machines/bingwerke-vorm-gebr-bing-a-g-1925.md) | 1925 | QWERTY-type keyboard | typebar | 3 |
+| [Bing 1](../machines/bing-1.md) | 1925 | QWERTY-type keyboard | typebar | 3 |
 | [Bing 2](../machines/bing-2.md) | 1927 | QWERTY-type keyboard | typebar | 3 |
 | [Orga Privat 5](../machines/orga-privat-5.md) | 1927 | QWERTY-type keyboard | typebar | 0 |
 | [Student](../machines/student.md) | 1927 | QWERTY-type keyboard | typebar | 0 |

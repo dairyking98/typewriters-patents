@@ -17,6 +17,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Ideal |
 | Year | 1900 |
 | Maker | [VORM SEIDEL & NAUMANN AG](../companies/seidel.md) |
 | Country | [Germany](../countries/germany.md) |
@@ -36,7 +37,8 @@ None linked yet.
 
 ## Elsewhere on the web
 
-- On the maker: [Ideal A](http://www.hquast.de/Einzelne/Ideal_A.htm) (Hartmut Quast collection, hquast.de)
+- [Ideal Typewriter](https://www.antiquetypewriters.com/typewriter/ideal-typewriter/), Martin Howard Collection, antiquetypewriters.com
+- More on the maker: [Ideal A](http://www.hquast.de/Einzelne/Ideal_A.htm) (Hartmut Quast collection, hquast.de)
 
 ## Sources
 

@@ -13,7 +13,7 @@ Case shift by moving the type basket or segment
 - **Inking:** [Ribbon lift](../features/ink-ribbon-lift.md) (5)
 - **Frame and body:** [Adjustment and wear take-up](../features/frm-adjustment-wear.md) (6)
 
-**Machines:** [Rem-Sho 9](../machines/rem-sho-9.md) (1), [Zalmon G. Sholes Typewriter Co machine, ?](../machines/zalmon-g-sholes-typewriter-co-x.md) (1), [Zalsho](../machines/zalsho.md) (1), [Smith Premier 10](../machines/smith-premier-10.md) (1), [Smith Premier Simplex](../machines/smith-premier-simplex.md) (1), [Smith Premier Ratiotyp](../machines/smith-premier-ratiotyp.md) (1), [Remington Junior](../machines/remington-junior.md) (1), [Remington Port. 1, 2](../machines/remington-port-1-2.md) (1), [Remington Portable 3](../machines/remington-portable-3.md) (1)
+**Machines:** [Rem-Sho 9](../machines/rem-sho-9.md) (1), [Waterbury](../machines/waterbury.md) (1), [Zalsho](../machines/zalsho.md) (1), [Smith Premier 10](../machines/smith-premier-10.md) (1), [Smith Premier Simplex](../machines/smith-premier-simplex.md) (1), [Smith Premier Ratiotyp](../machines/smith-premier-ratiotyp.md) (1), [Remington Junior](../machines/remington-junior.md) (1), [Remington Port. 1, 2](../machines/remington-port-1-2.md) (1), [Remington Portable 3](../machines/remington-portable-3.md) (1)
 
 ## Patents, oldest first
 

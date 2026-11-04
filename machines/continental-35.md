@@ -40,7 +40,7 @@ None linked yet.
 
 ## Same maker
 
-[Continental (Standard) (1904)](../machines/continental-standard.md), [Continental special models (1920)](../machines/continental-special-models.md), [Klein-Continental (1929)](../machines/klein-continental.md), [Continental 34 / 35 / 100 (1933)](../machines/continental-34-35-100.md), [Continental Silenta (1934)](../machines/continental-silenta.md), [Wanderer Notenschreibmaschine (1939)](../machines/wanderer-notenschreibmaschine.md), [Continental 200 (1939)](../machines/continental-200.md)
+[Continental 100 (?)](../machines/continental-100.md), [Continental (Standard) (1904)](../machines/continental-standard.md), [Continental special models (1920)](../machines/continental-special-models.md), [Klein-Continental (1929)](../machines/klein-continental.md), [Continental 34 / 35 / 100 (1933)](../machines/continental-34-35-100.md), [Continental Silenta (1934)](../machines/continental-silenta.md), [Wanderer Notenschreibmaschine (1939)](../machines/wanderer-notenschreibmaschine.md), [Continental 200 (1939)](../machines/continental-200.md)
 
 ## Elsewhere on the web
 

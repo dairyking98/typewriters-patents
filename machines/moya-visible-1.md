@@ -22,6 +22,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Moya |
 | Year | 1903 |
 | Maker | [Moya Typewniter Co](../companies/moya.md) |
 | Designer | [Moya, Hidalgo](../people/moya-h.md) |
@@ -50,6 +51,10 @@ tags: ["machine"]
 ## Same maker
 
 [Moya Visible 2 (1906)](../machines/moya-visible-2.md)
+
+## Elsewhere on the web
+
+- [Moya Typewriter](https://www.antiquetypewriters.com/typewriter/moya-typewriter/), Martin Howard Collection, antiquetypewriters.com
 
 ## Sources
 

@@ -1,23 +1,23 @@
 # Typewriters & Patents
 
-The history of the typewriter through its patents and machines: 10,518 patents from the United States (1829–1951), Germany (1880–1950) and Japan (1888–1949), with drawings and plain-English summaries; 1,057 machines from 17 countries with makers, years, prices and features; and the mechanisms they used, from the first experiments to the electric office machine. Typebar, type-element and index machines are all here; index typewriters get the most depth.
+The history of the typewriter through its patents and machines: 10,518 patents from the United States (1829–1951), Germany (1880–1950) and Japan (1888–1949), with drawings and plain-English summaries; 1,074 machines from 18 countries with makers, years, prices and features; and the mechanisms they used, from the first experiments to the electric office machine. Typebar, type-element and index machines are all here; index typewriters get the most depth.
 
 !!! note "What's new"
 
+    - 2026-11-04: **More machines accounted for**: checked against every machine on antiquetypewriters.com and the Typewriter Database's brands before 1951: 19 more machines and models (among them [Underwood 1](machines/underwood-1.md), [Oliver 2](machines/oliver-2.md), [Jewett 1](machines/jewett-1.md)), 21 Lexikon names read off the scans, and the names collectors and rebadges use (Columbia 1, Roebuck, Swissa…) on the machines they belong to. [McCool](machines/mccool.md) is now spelled as one word.
     - 2026-11-03: **Names fixed, 12 machines added**: joint inventors are now separate people, companies no longer pose as inventors, and spellings like Mc Cool, Malling Hansen and Heß now find their patents (about 2,300 more patent–machine links). Twelve machines missing from the Lexikon were added from collectors' sources, among them the [Hamilton Automatic](machines/hamilton-automatic.md), [Ford](machines/ford.md) and [Alexis](machines/alexis.md).
     - 2026-11-01: **317 Japanese patents**: 125 more, among them Japanese filings of the Corona, Billing's index typewriter, Roebuck's and Pickett's machines, linked to the same invention in the US or Germany; misfiled classes corrected and noted: [Japan](countries/japan.md).
-    - 2026-10-27: **Countries**: a page per country, with its patents and the machines made there, analysed the same way for every one: [Countries](countries/README.md).
 
 ## What's here
 
 | Country | Patents | Years | Read | Machines made there |
 |---|---|---|---|---|
-| [USA](countries/usa.md) | 6,269 | 1829–1951 | 6,266 | 434 |
+| [USA](countries/usa.md) | 6,269 | 1829–1951 | 6,266 | 449 |
 | [Germany](countries/germany.md) | 3,932 | 1880–1950 | 3,923 | 461 |
 | [Japan](countries/japan.md) | 317 | 1888–1949 | 317 | 3 |
-| [England](countries/england.md), [France](countries/france.md), [Italy](countries/italy.md), [Switzerland](countries/switzerland.md) and more | not yet | | | 134 |
+| [England](countries/england.md), [France](countries/france.md), [Italy](countries/italy.md), [Switzerland](countries/switzerland.md) and more | not yet | | | 135 |
 
-Patents are counted by the country that granted them, machines by the country they were made in (from Dingwerth's Lexikon). Across all of them: 99 mechanism features in 10 subsystems, and 93 index machines. Every country has [its own page](countries/README.md).
+Patents are counted by the country that granted them, machines by the country they were made in (from Dingwerth's Lexikon). Across all of them: 99 mechanism features in 10 subsystems, and 94 index machines. Every country has [its own page](countries/README.md).
 
 ## How the site is organised
 
@@ -84,13 +84,13 @@ The search box at the top finds any machine, patent, inventor or page.
 
     ---
 
-    The 93 index machines by type carrier, 99 mechanism features by subsystem, the inventors.
+    The 94 index machines by type carrier, 99 mechanism features by subsystem, the inventors.
 
 -   **[Machines A–Z](machines/README.md)**
 
     ---
 
-    All 1,057 machines, oldest first, each with its facts and patents.
+    All 1,074 machines, oldest first, each with its facts and patents.
 
 -   **[Patents A–Z](patents/README.md)**
 

@@ -17,6 +17,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Bluebird |
 | Year | 1950 |
 | Maker | [WEILWERKE A G](../companies/weil.md) |
 | Country | [Germany](../countries/germany.md) |

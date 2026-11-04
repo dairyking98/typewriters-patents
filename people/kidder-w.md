@@ -2,7 +2,7 @@
 
 ## Machines designed
 
-- [Adlerwerke vorm. Heinr. Kleyer AG machine, 1898](../machines/adlerwerke-vorm-heinr-kleyer-ag-1898.md) (1898)
+- [Adler 7](../machines/adler-7.md) (1898)
 - [Adler 8](../machines/adler-8.md) (1902)
 - [Adler 21](../machines/adler-21.md) (1913)
 - [American Pocket](../machines/american-pocket.md) (1922)

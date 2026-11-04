@@ -22,6 +22,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Liliput |
 | Year | 1907 |
 | Maker | [Justin Wm. Bamberger & Co](../companies/justin-wm.md) |
 | Designer | [Bamberger, J. W](../people/bamberger-j.md) |
@@ -45,6 +46,10 @@ tags: ["machine"]
 ## Same maker
 
 [Europa (ex-American) (1904)](../machines/europa-ex-american.md), [Liliput A (1907)](../machines/liliput-a.md), [Liliput Model B Gnom (1907)](../machines/liliput-model-b-gnom.md), [Liliput Duplex (1907)](../machines/liliput-duplex.md)
+
+## Elsewhere on the web
+
+- [Liliput Typewriter](https://www.antiquetypewriters.com/typewriter/liliput-typewriter/), Martin Howard Collection, antiquetypewriters.com
 
 ## Sources
 

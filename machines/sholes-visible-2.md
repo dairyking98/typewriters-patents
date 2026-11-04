@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Meiselbach |
 | Year | 1909 |
 | Maker | [A. D. Meiselbach Typewriter Co](../companies/meiselbach.md) |
 | Designer | [Sholes, C. Latham](../people/sholes-c.md) |

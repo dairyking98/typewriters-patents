@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Orientalis |
 | Year | 1925 |
 | Maker | [HANSA SCHREIBMASCHINENFABRIK G; LEHMANN GEB](../companies/hansa.md) |
 | Designer | [Lehmann, Curt](../people/lehmann-c.md) |

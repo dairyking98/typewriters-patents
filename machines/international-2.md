@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | International |
 | Year | 1892 |
 | Maker | [Parish Manufactoring Co](../companies/parish.md) |
 | Designer | [Crandall, Lucien S](../people/crandall-l.md) |
@@ -49,10 +50,15 @@ tags: ["machine"]
 | [US522653](../patents/US522653.md) | 1894 | Crandall, Lucien S. | Type-Writing Machine | low | inventor = designer; patent 1894, machine 1892 |
 | [US538641](../patents/US538641.md) | 1895 | Crandall, Lucien S. | Type-Writing Machine | low | inventor = designer; patent 1895, machine 1892 |
 
+## Same maker
+
+[International 1 (?)](../machines/international-1.md)
+
 ## Elsewhere on the web
 
 - [The International Rasmus Malling-Hansen Society: Articles from recent time 2/3](https://www.malling-hansen.org/the-writing-ball/articles-from-recent-time-22.html), International Rasmus Malling-Hansen Society, malling-hansen.org
 - [The International Rasmus Malling-Hansen Society: Articles from Malling-Hansen's lifetime 2/4](https://www.malling-hansen.org/the-writing-ball/articles-2.html), International Rasmus Malling-Hansen Society, malling-hansen.org
+- [International Typewriter](https://www.antiquetypewriters.com/typewriter/international-typewriter/), Martin Howard Collection, antiquetypewriters.com
 
 ## Sources
 

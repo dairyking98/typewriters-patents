@@ -4,7 +4,7 @@ Name variants: CLEMENS MUELLER AKT GES; Clemens Müller GmbH; Clemens Müller A.
 
 - Dingwerth, Geschichte vol. 6 (digest)
 
-## Machines (18)
+## Machines (17)
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
@@ -16,10 +16,9 @@ Name variants: CLEMENS MUELLER AKT GES; Clemens Müller GmbH; Clemens Müller A.
 | [Urania Vega](../machines/urania-vega.md) | 1919 |  | typebar, bookkeeping | 0 |
 | [Urania 4 / 5](../machines/urania-4-5.md) | 1921 | QWERTY-type keyboard | typebar | 0 |
 | [Perkeo 3](../machines/perkeo-3.md) | 1924 |  | small portable | 0 |
-| [Urania Steno](../machines/urania-steno.md) | 1925 | QWERTY-type keyboard | typebar | 0 |
-| [Urania Piccola](../machines/urania-piccola.md) | 1925 |  | typebar, 4-row small | 0 |
+| [Urania Piccola](../machines/urania-piccola.md) | 1925 | QWERTY-type keyboard | typebar | 0 |
 | [Urania 6](../machines/urania-6.md) | 1926 | QWERTY-type keyboard | typebar | 0 |
-| [Clemens Müller A.G machine, 1926](../machines/clemens-muller-a-g-1926.md) | 1926 | QWERTY-type keyboard | typebar | 0 |
+| [Urania Steno](../machines/urania-steno.md) | 1926 | QWERTY-type keyboard | typebar | 0 |
 | [Urania 7](../machines/urania-7.md) | 1930 |  | typebar | 0 |
 | [Urania Special](../machines/urania-special.md) | 1935 | QWERTY-type keyboard | typebar | 0 |
 | [Klein-Urania](../machines/klein-urania.md) | 1935 | QWERTY-type keyboard | typebar | 0 |

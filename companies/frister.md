@@ -8,7 +8,7 @@ Name variants: A.G. vorm. Frister & Rossmann; Frister & Rossmann A.G; FRISTER & 
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [A.G. vorm. Frister & Rossmann machine, 1892](../machines/a-g-vorm-frister-rossmann-1892.md) | 1892 | full keyboard (one key per character) | typebar | 0 |
+| [Frister & Rossmann 1](../machines/frister-rossmann-1.md) | 1892 | full keyboard (one key per character) | typebar | 0 |
 | [Frister & Rossmann 2](../machines/frister-rossmann-2.md) | 1896 | full keyboard (one key per character) | typebar | 0 |
 | [Frister & Rossmann 3](../machines/frister-rossmann-3.md) | 1902 | full keyboard (one key per character) | typebar | 0 |
 | [Royal 3, 5, 10 (agency)](../machines/royal-3-5-10-agency.md) | 1910 |  | typebar, front strike | 0 |

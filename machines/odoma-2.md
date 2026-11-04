@@ -33,10 +33,6 @@ tags: ["machine"]
 | Sales | sold well |
 | Price when new | 400 marks |
 
-## Notes from Dingwerth's *Geschichte der deutschen Schreibmaschinen-Fabriken*
-
-- 1921-early 1930s: typebar, office. Total about 9,000-12,500. Quiet, easily dismantled ("zerlegbar"). Details of mechanism not given in this booklet
-
 ## Patents (7)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
@@ -49,8 +45,10 @@ tags: ["machine"]
 | [DE329963](../patents/DE329963.md) | 1920 | Wasem, Hermann | Impact-absorbing key switch assembly | low | inventor = designer; patent 1920, machine 1924 |
 | [DE332719](../patents/DE332719.md) | 1921 | Wasem, Hermann | Exchangeable type lever basket | low | inventor = designer; patent 1921, machine 1924 |
 
+## Same maker
+
+[Odoma 1 (1921)](../machines/odoma-1.md)
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 584](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n584)
-- Dingwerth, Geschichte vol. 12 (digest): Odoma (several models; a "Vorgängerin" before 1924)
-- Martin 1934 (translation): Odoma (1921)

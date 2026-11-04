@@ -13,7 +13,7 @@ How the typebars and the type heads on them are made
 - **Impression:** [Element struck to the platen](../features/imp-element-to-platen.md) (67)
 - **Frame and body:** [Adjustment and wear take-up](../features/frm-adjustment-wear.md) (81)
 
-**Machines:** [Fisher 1](../machines/fisher-1.md) (5), [Fisher 2](../machines/fisher-2.md) (5), [Underwood 4](../machines/underwood-4.md) (5), [Underwood 5](../machines/underwood-5.md) (5), [American Armstrong 7](../machines/american-armstrong-7.md) (4), [Nova](../machines/nova.md) (4), [Star](../machines/star.md) (4), [Sun 2, 4](../machines/sun-2-4.md) (4), [Sun 2 B](../machines/sun-2-b.md) (4), [Sun 2 Aluminium](../machines/sun-2-aluminium.md) (4), [Sun 3](../machines/sun-3.md) (4), [Sun 6](../machines/sun-6.md) (4), [Sun Standard](../machines/sun-standard.md) (4), [Underwood 2](../machines/underwood-2.md) (4), [Bar-Lock Columbia](../machines/bar-lock-columbia.md) (4)
+**Machines:** [Fisher 1](../machines/fisher-1.md) (5), [Fisher 2](../machines/fisher-2.md) (5), [Underwood 4](../machines/underwood-4.md) (5), [Underwood 5](../machines/underwood-5.md) (5), [American Armstrong 7](../machines/american-armstrong-7.md) (4), [Nova](../machines/nova.md) (4), [Star](../machines/star.md) (4), [Sun 2, 4](../machines/sun-2-4.md) (4), [Sun 2 B](../machines/sun-2-b.md) (4), [Sun 2 Aluminium](../machines/sun-2-aluminium.md) (4), [Sun 3](../machines/sun-3.md) (4), [Sun 6](../machines/sun-6.md) (4), [Sun Standard](../machines/sun-standard.md) (4), [Underwood 2](../machines/underwood-2.md) (4), [Underwood 1](../machines/underwood-1.md) (4)
 
 ## Patents, oldest first
 

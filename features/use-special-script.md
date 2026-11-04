@@ -12,7 +12,7 @@ Non-Latin scripts
 - **Spacing and escapement:** [Pawl-and-rack escapement](../features/esc-pawl-rack.md) (108), [Prints and spaces in one stroke](../features/esc-print-and-space.md) (70)
 - **Paper and carriage:** [Roller platen](../features/pap-platen-roller.md) (125)
 
-**Machines:** [Nippon](../machines/nippon.md) (4), [Shimada](../machines/shimada.md) (3), [Shimada 2](../machines/shimada-2.md) (3), [Underwood 4](../machines/underwood-4.md) (2), [Underwood 5](../machines/underwood-5.md) (2), [Mc Kinley](../machines/mc-kinley.md) (1), [Crandall 1](../machines/crandall-1.md) (1), [Crandall No. 3](../machines/crandall-no-3.md) (1), [Crandall No. 4](../machines/crandall-no-4.md) (1), [Underwood 2](../machines/underwood-2.md) (1), [Bar-Lock 10, 11](../machines/bar-lock-10-11.md) (1), [Bar-Lock Columbia](../machines/bar-lock-columbia.md) (1), [Bar-Lock 12](../machines/bar-lock-12.md) (1), [Bar-Lock 14](../machines/bar-lock-14.md) (1), [Bar-Lock 15](../machines/bar-lock-15.md) (1)
+**Machines:** [Nippon](../machines/nippon.md) (4), [Shimada](../machines/shimada.md) (3), [Shimada 2](../machines/shimada-2.md) (3), [Underwood 4](../machines/underwood-4.md) (2), [Underwood 5](../machines/underwood-5.md) (2), [McKinley](../machines/mckinley.md) (1), [Crandall 1](../machines/crandall-1.md) (1), [Crandall No. 3](../machines/crandall-no-3.md) (1), [Crandall No. 4](../machines/crandall-no-4.md) (1), [Underwood 2](../machines/underwood-2.md) (1), [Underwood 1](../machines/underwood-1.md) (1), [Bar-Lock 10, 11](../machines/bar-lock-10-11.md) (1), [Bar-Lock Columbia](../machines/bar-lock-columbia.md) (1), [Bar-Lock 12](../machines/bar-lock-12.md) (1), [Bar-Lock 14](../machines/bar-lock-14.md) (1)
 
 ## Patents, oldest first
 

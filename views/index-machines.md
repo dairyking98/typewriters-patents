@@ -1,6 +1,6 @@
 # Index machines
 
-The 93 index machines in Dingwerth's Lexikon, grouped by type carrier, with their linked patents (**bold** = high or confirmed; plain = medium, an inference from the inventor's name, up to 8). See also [Mechanisms](mechanisms.md), [Timeline](timeline.md) and the live table [machines.base](../views/machines.base).
+The 94 index machines in Dingwerth's Lexikon, grouped by type carrier, with their linked patents (**bold** = high or confirmed; plain = medium, an inference from the inventor's name, up to 8). See also [Mechanisms](mechanisms.md), [Timeline](timeline.md) and the live table [machines.base](../views/machines.base).
 
 ## By carrier and decade
 
@@ -8,9 +8,9 @@ The 93 index machines in Dingwerth's Lexikon, grouped by type carrier, with thei
 |---|---|---|---|---|---|---|---|---|---|---|
 | type wheel | 2 | 6 | 12 | 4 | 6 | 4 | 4 |  |  | 41 |
 | type disc |  | 2 | 4 | 3 | 3 |  | 1 |  |  | 14 |
+| unknown |  |  | 1 | 1 | 1 |  | 2 |  | 1 | 8 |
 | type plate |  | 4 | 3 |  |  |  |  |  |  | 8 |
 | type cylinder |  |  |  | 2 | 2 | 2 | 2 |  |  | 8 |
-| unknown |  |  | 1 |  | 1 |  | 2 |  | 1 | 7 |
 | individual type |  |  |  |  |  | 3 |  |  | 1 | 4 |
 | type ring |  | 1 | 2 |  |  |  |  |  |  | 3 |
 | linear type rule |  | 1 | 1 |  |  |  |  |  |  | 2 |
@@ -20,11 +20,11 @@ The 93 index machines in Dingwerth's Lexikon, grouped by type carrier, with thei
 | index (pointer + type wheel) |  |  |  |  |  | 1 |  |  |  | 1 |
 | type rods |  |  |  |  |  |  |  |  |  | 1 |
 
-**Strike:** top strike 61, front strike 22, unknown 8, understrike (blind) 2
+**Strike:** top strike 61, front strike 22, unknown 9, understrike (blind) 2
 
-**Inking:** ink roller 47, ink pad 16, ribbon 13, unknown 12, ink disc 3, carbon paper 1, ribbon; ink roller 1
+**Inking:** ink roller 47, ink pad 16, unknown 13, ribbon 13, ink disc 3, carbon paper 1, ribbon; ink roller 1
 
-**Shift:** none 52, unknown 19, double shift 12, single shift 10
+**Shift:** none 52, unknown 20, double shift 12, single shift 10
 
 ## Type wheel
 
@@ -91,12 +91,25 @@ The 93 index machines in Dingwerth's Lexikon, grouped by type carrier, with thei
 | [Ludolf](../machines/ludolf.md) | 1930 |  | Germany | top strike | ink roller | none | 91 |  |
 | [Brown Wood](../machines/brown-wood.md) |  |  | USA | top strike | ink disc | none | ca. 80 |  |
 
+## Unknown
+
+| Machine | Year | Maker | Country | Strike | Inking | Shift | Characters | Patents |
+|---|---|---|---|---|---|---|---|---|
+| [Hughes Typograph](../machines/hughes-typograph.md) | 1850 |  | USA | top strike |  | none | 34 |  |
+| [Cooper](../machines/cooper.md) | 1856 |  | USA | front strike | ink roller | none | ca. 40 |  |
+| [Edison Mimeograph](../machines/edison-mimeograph.md) | 1894 | A. B. Dick Comp | USA |  |  |  |  | **[US533530](../patents/US533530.md)**, **[US545403](../patents/US545403.md)**, **[US549632](../patents/US549632.md)**, **[US558582](../patents/US558582.md)** |
+| [New American 5](../machines/new-american-5.md) | 1906 | New American Manufacturing Co | USA |  |  |  |  |  |
+| [Nippon](../machines/nippon.md) | 1917 | Nippon Typewriter Co | Japan | top strike | ink roller | none | 2.380 | **[JP34070](../patents/JP34070.md)**, **[JP34472](../patents/JP34472.md)**, **[JP37882](../patents/JP37882.md)**, **[JP50934](../patents/JP50934.md)** |
+| [Shimada](../machines/shimada.md) | 1938 | Shimada Typewriter Works | Japan | front strike | ink pad | none | 3118 | **[JP33067](../patents/JP33067.md)**, **[JP34078](../patents/JP34078.md)**, **[JP55053](../patents/JP55053.md)** |
+| [Shimada 2](../machines/shimada-2.md) | 1938 | Shimada Typewriter Works | Japan |  | ink roller |  | 2.740 | **[JP33067](../patents/JP33067.md)**, **[JP34078](../patents/JP34078.md)**, **[JP55053](../patents/JP55053.md)** |
+| [Chinese (C) Optima](../machines/chinese-c-optima.md) | 1955 | VEB Optima Büromasch.werk | East Germany | front strike | ink roller | none | ca. 3000 |  |
+
 ## Type plate
 
 | Machine | Year | Maker | Country | Strike | Inking | Shift | Characters | Patents |
 |---|---|---|---|---|---|---|---|---|
 | [Horton Index](../machines/horton-index.md) | 1883 |  | USA | understrike (blind) | ink pad | double shift | ? |  |
-| [Mc Loughlin](../machines/mc-loughlin.md) | 1884 | Mc Loughlin Bros | USA | top strike |  | none | 45 |  |
+| [McLoughlin](../machines/mcloughlin.md) | 1884 | Mc Loughlin Bros | USA | top strike |  | none | 45 |  |
 | [Morris](../machines/morris.md) | 1885 | Hoggsen & Pettis Mfg. Co | USA | top strike | ink pad |  | 45 | [US355703](../patents/US355703.md) |
 | [World 1](../machines/world-1.md) | 1886 | Typewriter Improvement Comp | USA | top strike | ink pad | none | 44 |  |
 | [Alexis](../machines/alexis.md) | 1890 | Alexis Manufacturing Co | USA |  |  |  |  | **[US423644](../patents/US423644.md)** |
@@ -116,18 +129,6 @@ The 93 index machines in Dingwerth's Lexikon, grouped by type carrier, with thei
 | [Mignon 4](../machines/mignon-4.md) | 1924 | AEG (Allgemeine Elektricitäts-Gesellschaft) and its typewriter companies | Germany | top strike | ribbon |  | 84 |  |
 | [Olympia Plurotyp](../machines/olympia-plurotyp.md) | 1933 | OLYMPIA BUEROMASCHINENWERKE A | Germany | top strike | ribbon | none | 76 |  |
 | [Tip-Tip](../machines/tip-tip.md) | 1936 |  | Czechoslovakia | top strike | ribbon | none | 84 |  |
-
-## Unknown
-
-| Machine | Year | Maker | Country | Strike | Inking | Shift | Characters | Patents |
-|---|---|---|---|---|---|---|---|---|
-| [Hughes Typograph](../machines/hughes-typograph.md) | 1850 |  | USA | top strike |  | none | 34 |  |
-| [Cooper](../machines/cooper.md) | 1856 |  | USA | front strike | ink roller | none | ca. 40 |  |
-| [Edison Mimeograph](../machines/edison-mimeograph.md) | 1894 | A. B. Dick Comp | USA |  |  |  |  | **[US533530](../patents/US533530.md)**, **[US545403](../patents/US545403.md)**, **[US549632](../patents/US549632.md)**, **[US558582](../patents/US558582.md)** |
-| [Nippon](../machines/nippon.md) | 1917 | Nippon Typewriter Co | Japan | top strike | ink roller | none | 2.380 | **[JP34070](../patents/JP34070.md)**, **[JP34472](../patents/JP34472.md)**, **[JP37882](../patents/JP37882.md)**, **[JP50934](../patents/JP50934.md)** |
-| [Shimada](../machines/shimada.md) | 1938 | Shimada Typewriter Works | Japan | front strike | ink pad | none | 3118 | **[JP33067](../patents/JP33067.md)**, **[JP34078](../patents/JP34078.md)**, **[JP55053](../patents/JP55053.md)** |
-| [Shimada 2](../machines/shimada-2.md) | 1938 | Shimada Typewriter Works | Japan |  | ink roller |  | 2.740 | **[JP33067](../patents/JP33067.md)**, **[JP34078](../patents/JP34078.md)**, **[JP55053](../patents/JP55053.md)** |
-| [Chinese (C) Optima](../machines/chinese-c-optima.md) | 1955 | VEB Optima Büromasch.werk | East Germany | front strike | ink roller | none | ca. 3000 |  |
 
 ## Individual type
 

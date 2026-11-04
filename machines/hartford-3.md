@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Cleveland |
 | Year | 1905 |
 | Maker | [Hartford Typewriter Comp](../companies/hartford.md) |
 | Designer | [Fairfield, John M](../people/fairfield-j.md) |

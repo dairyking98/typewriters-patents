@@ -1,12 +1,13 @@
 # Columbia Typewriter Mfg. Co
 
-Name variants: Columbia Typewriter Mfg. Co; The Columbia Typewriter Manufacturing Comp; Columbia Type Writer Co; Columbia Typewriter Co
+Name variants: Columbia Typewriter Mfg. Co; The Columbia Typewriter Manufacturing Comp; Columbia Type Writer Co; Columbia Typewriter Co; Columbia Typewriter Company
 
 
-## Machines (11)
+## Machines (12)
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
+| [Columbia Music Writer](../machines/columbia-music-writer.md) |  |  |  | 67 |
 | [Columbia Index 1](../machines/columbia-index-1.md) | 1884 | index | type wheel | 25 |
 | [Columbia Index 2](../machines/columbia-index-2.md) | 1885 | index | type wheel | 25 |
 | [Bar-Lock 1](../machines/bar-lock-1.md) | 1887 | full keyboard (one key per character) | typebar | 34 |

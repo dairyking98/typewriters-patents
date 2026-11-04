@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Swissa, Amaya, Florida, Koniger, Pulsatta, Sedic |
 | Year | 1936 |
 | Maker | [Patria Schreibmaschinen A.G](../companies/patria.md) |
 | Designer | [Haas, Otto](../people/haas-o.md), [Wasem, Hermann](../people/wasem-h.md) |

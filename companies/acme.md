@@ -7,7 +7,7 @@ Name variants: The Acme-Keystone Manufacturing Comp; Acme-Keystone Mfg. Co
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Mc Cool](../machines/mc-cool.md) | 1903 | QWERTY-type keyboard | type wheel | 4 |
+| [McCool](../machines/mccool.md) | 1903 | QWERTY-type keyboard | type wheel | 4 |
 
 ## Inventors
 

@@ -4,7 +4,7 @@
 
 - [Crandall 1](../machines/crandall-1.md) (?)
 - [Crandall No. 3](../machines/crandall-no-3.md) (1893)
-- [Parish Manufactoring Co machine, ?](../machines/parish-manufactoring-co-x.md) (?)
+- [International 1](../machines/international-1.md) (?)
 - [International 2](../machines/international-2.md) (1892)
 
 ## Patents (13)

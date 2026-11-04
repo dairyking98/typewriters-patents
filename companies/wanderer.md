@@ -8,7 +8,7 @@ Name variants: WANDERER WERKE VORM WINKLHOFER; WANDERER WERKE AG; The Wanderer W
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Wanderer-Werke A.G machine, ?](../machines/wanderer-werke-a-g-x.md) |  | QWERTY-type keyboard | typebar | 0 |
+| [Continental 100](../machines/continental-100.md) |  | QWERTY-type keyboard | typebar | 0 |
 | [Continental (Standard)](../machines/continental-standard.md) | 1904 | QWERTY-type keyboard | typebar | 8 |
 | [Continental special models](../machines/continental-special-models.md) | 1920 |  | typebar | 0 |
 | [Klein-Continental](../machines/klein-continental.md) | 1929 | QWERTY-type keyboard | typebar | 0 |

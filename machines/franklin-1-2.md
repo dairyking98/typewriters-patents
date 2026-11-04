@@ -50,7 +50,7 @@ tags: ["machine"]
 
 ## Same maker
 
-[Franklin 3, 4 (1892)](../machines/franklin-3-4.md), [Franklin 5, 6 (1896)](../machines/franklin-5-6.md), [Franklin 9, 10 (1904)](../machines/franklin-9-10.md)
+[Franklin New Model (?)](../machines/franklin-new-model.md), [Franklin 3, 4 (1892)](../machines/franklin-3-4.md), [Franklin 7 (1894)](../machines/franklin-7.md), [Franklin 5, 6 (1896)](../machines/franklin-5-6.md), [Franklin 9, 10 (1904)](../machines/franklin-9-10.md)
 
 ## Elsewhere on the web
 

@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Diktator |
 | Year | 1907 |
 | Maker | [Victor Typewr.Co](../companies/victor-typewr.md) |
 | Designer | [Hagerstrom, John A](../people/hagerstrom-j.md), [Campbell, George W](../people/campbell-g.md) |

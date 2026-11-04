@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Regent |
 | Year | 1928 |
 | Maker | [TORPEDO WERKE A G FAHRRAEDER U](../companies/torpedo.md) |
 | Designer | (Weiterentwicklg.) |

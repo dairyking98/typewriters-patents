@@ -1,14 +1,16 @@
 # Munson Type Writer Comp
 
-Name variants: The Munson Type Writer Comp; The Munson Supply Comp; Munson Typewriter Co; Munson Typewriter Co. u.a
+Name variants: The Munson Type Writer Comp; The Munson Supply Comp; Munson Typewriter Co; Munson Typewriter Manufacturing Co; Munson Typewriter Co. u.a
 
 
-## Machines (3)
+## Machines (5)
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
 | [Chicago 3](../machines/chicago-3.md) |  | QWERTY-type keyboard | type cylinder | 0 |
 | [Munson 1](../machines/munson-1.md) | 1890 | QWERTY-type keyboard | type cylinder | 5 |
+| [Munson 3](../machines/munson-3.md) | 1890 |  |  | 1 |
+| [Hall Braille-writer](../machines/hall-braille-writer.md) | 1892 |  |  | 0 |
 | [Chicago 2](../machines/chicago-2.md) | 1897 | QWERTY-type keyboard | type cylinder | 7 |
 
 ## Inventors

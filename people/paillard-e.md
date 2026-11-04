@@ -2,5 +2,5 @@
 
 ## Machines designed
 
-- [Unnamed machine, ?](../machines/unnamed-x.md) (?)
+- [Hermes 5](../machines/hermes-5.md) (?)
 

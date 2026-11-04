@@ -17,6 +17,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Stott |
 | Year | 1949 |
 | Maker | [Siemag Siegener Maschb Akt Ges](../companies/siemag.md) |
 | Country | [Germany](../countries/germany.md) |

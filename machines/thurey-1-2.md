@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Thurey |
 | Year | 1907 |
 | Maker | [Thürey-Schreibmaschinen-Gesellschaft mbH](../companies/thurey.md) |
 | Designer | [Thürey, Eduard](../people/thurey-e.md) |
@@ -38,6 +39,10 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US925530](../patents/US925530.md) | 1909 | Thürey, Eduard | Type-Writing Machine | high | inventor = designer; patent 1909, machine 1907; assignee = maker |
 | [US741739](../patents/US741739.md) | 1903 | Thürey, Eduard | Type-Writing Machine | low | inventor = designer; patent 1903, machine 1907; carrier differs (sphere vs wheel) |
+
+## Elsewhere on the web
+
+- [Thurey Typewriter](https://www.antiquetypewriters.com/typewriter/thurey-typewriter/), Martin Howard Collection, antiquetypewriters.com
 
 ## Sources
 

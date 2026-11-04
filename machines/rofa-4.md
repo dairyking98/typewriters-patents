@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Correspondent |
 | Year | 1923 |
 | Maker | [Rofa Schreibmaschinen G.m.b.H](../companies/rofa.md) |
 | Designer | (Weiterentwicklg.) |

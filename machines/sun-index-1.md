@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Sun 1 |
 | Year | 1884 |
 | Maker | [Sun Typewriter Co](../companies/sun.md) |
 | Designer | [Burridge, Lee S](../people/burridge-l.md) |
@@ -41,6 +42,10 @@ tags: ["machine"]
 ## Same maker
 
 [Sun Index 2 (1887)](../machines/sun-index-2.md), [Sun 2, 4 (1901)](../machines/sun-2-4.md), [Sun 3 (1902)](../machines/sun-3.md), [Sun 2 Aluminium (1906)](../machines/sun-2-aluminium.md), [Sun 6 (1907)](../machines/sun-6.md), [Star (1908)](../machines/star.md), [Sun Standard (1909)](../machines/sun-standard.md), [Sun 2 B (1910)](../machines/sun-2-b.md), [Star Neues Modell (1912)](../machines/star-neues-modell.md)
+
+## Elsewhere on the web
+
+- [Sun 1 Typewriter](https://www.antiquetypewriters.com/typewriter/sun-1-typewriter/), Martin Howard Collection, antiquetypewriters.com
 
 ## Sources
 

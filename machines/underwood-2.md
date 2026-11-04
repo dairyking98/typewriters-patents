@@ -77,7 +77,7 @@ tags: ["machine"]
 
 ## Same maker
 
-[Underwood 4 (1900)](../machines/underwood-4.md), [Underwood 5 (1900)](../machines/underwood-5.md)
+[Underwood 1 (1896)](../machines/underwood-1.md), [Underwood 4 (1900)](../machines/underwood-4.md), [Underwood 5 (1900)](../machines/underwood-5.md)
 
 ## Elsewhere on the web
 

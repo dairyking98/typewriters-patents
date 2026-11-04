@@ -1,14 +1,16 @@
 # Franklin Typewriter Co
 
-Name variants: Franklin Typewriter Co; The Franklin Type-Writer Comp
+Name variants: Franklin Typewriter Co; The Franklin Type-Writer Comp; Franklin Manufacturing Co
 
 
-## Machines (4)
+## Machines (6)
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
+| [Franklin New Model](../machines/franklin-new-model.md) |  |  |  | 1 |
 | [Franklin 1, 2](../machines/franklin-1-2.md) | 1891 | QWERTY-type keyboard | typebar | 9 |
 | [Franklin 3, 4](../machines/franklin-3-4.md) | 1892 | QWERTY-type keyboard | typebar | 9 |
+| [Franklin 7](../machines/franklin-7.md) | 1894 |  |  | 1 |
 | [Franklin 5, 6](../machines/franklin-5-6.md) | 1896 | QWERTY-type keyboard | typebar | 9 |
 | [Franklin 9, 10](../machines/franklin-9-10.md) | 1904 | QWERTY-type keyboard | typebar | 18 |
 

@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Maskelyne |
 | Year | 1893 |
 | Maker | [Maskelyne Typewriter Mfg. Co](../companies/maskelyne.md) |
 | Designer | [Maskelyne, John Nevil, Jr](../people/maskelyne-j.md) |
@@ -41,6 +42,10 @@ tags: ["machine"]
 | [US457903](../patents/US457903.md) | 1891 | Maskelyne - Maskelyne, John Nevil - John Nevil, Jr. | Type-Writing Machine | medium | inventor = designer; patent 1891, machine 1893; both typebar |
 | [US484035](../patents/US484035.md) | 1892 | Maskelyne, John Nevil, Jr. | Type-Writing Machine | medium | inventor = designer; patent 1892, machine 1893; both typebar |
 | [US560142](../patents/US560142.md) | 1896 | Maskelyne, John Nevil, Jr. | Type-Writing Machine | medium | inventor = designer; patent 1896, machine 1893; both typebar |
+
+## Elsewhere on the web
+
+- [Maskelyne Typewriter](https://www.antiquetypewriters.com/typewriter/maskelyne-typewriter/), Martin Howard Collection, antiquetypewriters.com
 
 ## Sources
 

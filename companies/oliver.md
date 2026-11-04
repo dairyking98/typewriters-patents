@@ -1,14 +1,15 @@
 # Oliver Typewriter Comp
 
-Name variants: The Oliver Typewriter Comp; Oliver Typewriter Co; The Oliver Typewriter Co. Ltd; Oliver Typewniter Co; Oliver Typewriter Co. Ltd; Oliver Typewriter Ltd
+Name variants: The Oliver Typewriter Comp; Oliver Typewriter Co; The Oliver Typewriter Co. Ltd; Oliver Typewniter Co; Oliver Typewriter Co. Ltd; Oliver Typewriter Ltd; Oliver Typewriter Company
 
 
-## Machines (11)
+## Machines (12)
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
 | [Oliver 10](../machines/oliver-10.md) |  | QWERTY-type keyboard | type bow | 11 |
 | [Oliver 1](../machines/oliver-1.md) | 1893 | QWERTY-type keyboard | type bow | 6 |
+| [Oliver 2](../machines/oliver-2.md) | 1896 |  | typebar | 8 |
 | [Oliver 3](../machines/oliver-3.md) | 1902 | QWERTY-type keyboard | type bow | 11 |
 | [Oliver 4](../machines/oliver-4.md) | 1904 | QWERTY-type keyboard | type bow | 11 |
 | [Oliver 5](../machines/oliver-5.md) | 1907 | QWERTY-type keyboard | type bow | 10 |

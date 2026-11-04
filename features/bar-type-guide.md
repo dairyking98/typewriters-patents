@@ -13,7 +13,7 @@ A guide that steadies the typebar at the print point for exact alignment
 - **Spacing and escapement:** [Pawl-and-rack escapement](../features/esc-pawl-rack.md) (16)
 - **Frame and body:** [Adjustment and wear take-up](../features/frm-adjustment-wear.md) (17)
 
-**Machines:** [Royal Grand](../machines/royal-grand.md) (3), [Royal 1 - 4](../machines/royal-1-4.md) (3), [Royal 5 - 8](../machines/royal-5-8.md) (3), [Royal 10](../machines/royal-10.md) (3), [Underwood 2](../machines/underwood-2.md) (2), [Underwood 4](../machines/underwood-4.md) (2), [Underwood 5](../machines/underwood-5.md) (2), [Yost 1](../machines/yost-1.md) (2), [Yost 2](../machines/yost-2.md) (2), [Yost 4 - 9](../machines/yost-4-9.md) (2), [Yost 10 - 14](../machines/yost-10-14.md) (2), [Ford](../machines/ford.md) (2), [Remington Junior](../machines/remington-junior.md) (2), [Remington Port. 1, 2](../machines/remington-port-1-2.md) (2), [Monarch 1](../machines/monarch-1.md) (1)
+**Machines:** [Royal Grand](../machines/royal-grand.md) (3), [Royal 1 - 4](../machines/royal-1-4.md) (3), [Royal 5 - 8](../machines/royal-5-8.md) (3), [Royal 10](../machines/royal-10.md) (3), [Underwood 2](../machines/underwood-2.md) (2), [Underwood 4](../machines/underwood-4.md) (2), [Underwood 5](../machines/underwood-5.md) (2), [Underwood 1](../machines/underwood-1.md) (2), [Yost 1](../machines/yost-1.md) (2), [Yost 2](../machines/yost-2.md) (2), [Yost 4 - 9](../machines/yost-4-9.md) (2), [Yost 10 - 14](../machines/yost-10-14.md) (2), [Ford](../machines/ford.md) (2), [Remington Junior](../machines/remington-junior.md) (2), [Remington Port. 1, 2](../machines/remington-port-1-2.md) (2)
 
 ## Patents, oldest first
 

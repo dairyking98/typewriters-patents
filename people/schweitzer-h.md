@@ -15,6 +15,6 @@
 - [Urania 1](../machines/urania-1.md) (1909)
 - [Urania 3](../machines/urania-3.md) (1913)
 - [Urania 4 / 5](../machines/urania-4-5.md) (1921)
-- [Urania Steno](../machines/urania-steno.md) (1925)
+- [Urania Piccola](../machines/urania-piccola.md) (1925)
 - [Urania Special](../machines/urania-special.md) (1935)
 

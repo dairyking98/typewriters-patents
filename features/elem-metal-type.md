@@ -14,7 +14,7 @@ Metal types (cast or stamped)
 - **Paper and carriage:** [Roller platen](../features/pap-platen-roller.md) (36)
 - **Frame and body:** [Few parts, low cost](../features/frm-few-parts.md) (33)
 
-**Machines:** [Columbia Index 1](../machines/columbia-index-1.md) (2), [Columbia Index 2](../machines/columbia-index-2.md) (2), [Mercury 3](../machines/mercury-3.md) (2), [Postal 5](../machines/postal-5.md) (2), [Crandall 1](../machines/crandall-1.md) (1), [Crandall No. 3](../machines/crandall-no-3.md) (1), [Crandall No. 4](../machines/crandall-no-4.md) (1), [Bar-Lock 4, 5](../machines/bar-lock-4-5.md) (1), [Bar-Lock 6](../machines/bar-lock-6.md) (1), [Bar-Lock 7](../machines/bar-lock-7.md) (1), [Bar-Lock 8, 9](../machines/bar-lock-8-9.md) (1), [Bar-Lock 10, 11](../machines/bar-lock-10-11.md) (1), [Bar-Lock 1](../machines/bar-lock-1.md) (1), [Bar-Lock 2, 3](../machines/bar-lock-2-3.md) (1), [C.Spiro Manufactoring Co u.a machine, ?](../machines/c-spiro-manufactoring-co-u-a-x.md) (1)
+**Machines:** [Columbia Index 1](../machines/columbia-index-1.md) (2), [Columbia Index 2](../machines/columbia-index-2.md) (2), [Mercury 3](../machines/mercury-3.md) (2), [Postal 5](../machines/postal-5.md) (2), [Crandall 1](../machines/crandall-1.md) (1), [Crandall No. 3](../machines/crandall-no-3.md) (1), [Crandall No. 4](../machines/crandall-no-4.md) (1), [Bar-Lock 4, 5](../machines/bar-lock-4-5.md) (1), [Bar-Lock 6](../machines/bar-lock-6.md) (1), [Bar-Lock 7](../machines/bar-lock-7.md) (1), [Bar-Lock 8, 9](../machines/bar-lock-8-9.md) (1), [Bar-Lock 10, 11](../machines/bar-lock-10-11.md) (1), [Bar-Lock 1](../machines/bar-lock-1.md) (1), [Bar-Lock 2, 3](../machines/bar-lock-2-3.md) (1), [New Visigraph](../machines/new-visigraph.md) (1)
 
 ## Patents, oldest first
 

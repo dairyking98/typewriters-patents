@@ -2,5 +2,5 @@
 
 ## Machines designed
 
-- [Mc Loughlin](../machines/mc-loughlin.md) (1884)
+- [McLoughlin](../machines/mcloughlin.md) (1884)
 

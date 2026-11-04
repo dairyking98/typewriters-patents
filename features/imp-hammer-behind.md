@@ -12,7 +12,7 @@ A hammer strikes from behind the paper into the type
 - **Inking:** [Ink ribbon](../features/ink-ribbon.md) (90)
 - **Spacing and escapement:** [Prints and spaces in one stroke](../features/esc-print-and-space.md) (81), [Pawl-and-rack escapement](../features/esc-pawl-rack.md) (76)
 
-**Machines:** [Gardner](../machines/gardner.md) (4), [Edison Mimeograph](../machines/edison-mimeograph.md) (4), [Postal 5](../machines/postal-5.md) (3), [Essex 1, 2](../machines/essex-1-2.md) (3), [Lasar](../machines/lasar.md) (2), [Chicago 2](../machines/chicago-2.md) (2), [Munson 1](../machines/munson-1.md) (2), [Mc Kinley](../machines/mc-kinley.md) (1), [Columbia Index 1](../machines/columbia-index-1.md) (1), [Columbia Index 2](../machines/columbia-index-2.md) (1), [Parish Manufactoring Co machine, ?](../machines/parish-manufactoring-co-x.md) (1), [International 2](../machines/international-2.md) (1), [Travis](../machines/travis.md) (1), [Kneist](../machines/kneist.md) (1), [Commercial Visible 1](../machines/commercial-visible-1.md) (1)
+**Machines:** [Gardner](../machines/gardner.md) (4), [Edison Mimeograph](../machines/edison-mimeograph.md) (4), [Postal 5](../machines/postal-5.md) (3), [Essex 1, 2](../machines/essex-1-2.md) (3), [Lasar](../machines/lasar.md) (2), [Chicago 2](../machines/chicago-2.md) (2), [Munson 1](../machines/munson-1.md) (2), [McKinley](../machines/mckinley.md) (1), [Columbia Index 1](../machines/columbia-index-1.md) (1), [Columbia Index 2](../machines/columbia-index-2.md) (1), [Chicago 1](../machines/chicago-1.md) (1), [Munson 3](../machines/munson-3.md) (1), [International 1](../machines/international-1.md) (1), [International 2](../machines/international-2.md) (1), [Travis](../machines/travis.md) (1)
 
 ## Patents, oldest first
 

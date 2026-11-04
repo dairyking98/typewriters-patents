@@ -1,15 +1,16 @@
 # Jewett Typewriter Comp
 
-Name variants: The Jewett Typewriter Comp; Jewett Typewriter Co
+Name variants: The Jewett Typewriter Comp; Jewett Typewriter Co; Jewett Typewriter Company
 
 
-## Machines (3)
+## Machines (4)
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
 | [Jewett 2](../machines/jewett-2.md) | 1895 | full keyboard (one key per character) | typebar | 0 |
 | [Jewett 3](../machines/jewett-3.md) | 1895 | full keyboard (one key per character) | typebar | 0 |
 | [Jewett 5](../machines/jewett-5.md) | 1897 | full keyboard (one key per character) | typebar | 0 |
+| [Jewett 4](../machines/jewett-4.md) | 1897 | full keyboard (one key per character) |  | 0 |
 
 ## Inventors
 

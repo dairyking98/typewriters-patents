@@ -21,6 +21,7 @@ tags: ["machine/index"]
 
 | | |
 |---|---|
+| Also called | Columbia 1 |
 | Year | 1884 |
 | Maker | [Columbia Typewriter Mfg. Co](../companies/columbia.md) |
 | Designer | [Spiro, Charles](../people/spiro-c.md) |
@@ -66,7 +67,11 @@ tags: ["machine/index"]
 
 ## Same maker
 
-[Columbia Index 2 (1885)](../machines/columbia-index-2.md), [Bar-Lock 1 (1887)](../machines/bar-lock-1.md), [Bar-Lock 2, 3 (1889)](../machines/bar-lock-2-3.md), [Bar-Lock 6 (1896)](../machines/bar-lock-6.md), [Bar-Lock 7 (1896)](../machines/bar-lock-7.md), [Bar-Lock 8, 9 (1899)](../machines/bar-lock-8-9.md), [Bar-Lock 10, 11 (1900)](../machines/bar-lock-10-11.md), [Bar-Lock Columbia (1903)](../machines/bar-lock-columbia.md), [Bar-Lock 12 (1907)](../machines/bar-lock-12.md), [Bar-Lock 14 (1909)](../machines/bar-lock-14.md)
+[Columbia Music Writer (?)](../machines/columbia-music-writer.md), [Columbia Index 2 (1885)](../machines/columbia-index-2.md), [Bar-Lock 1 (1887)](../machines/bar-lock-1.md), [Bar-Lock 2, 3 (1889)](../machines/bar-lock-2-3.md), [Bar-Lock 6 (1896)](../machines/bar-lock-6.md), [Bar-Lock 7 (1896)](../machines/bar-lock-7.md), [Bar-Lock 8, 9 (1899)](../machines/bar-lock-8-9.md), [Bar-Lock 10, 11 (1900)](../machines/bar-lock-10-11.md), [Bar-Lock Columbia (1903)](../machines/bar-lock-columbia.md), [Bar-Lock 12 (1907)](../machines/bar-lock-12.md), [Bar-Lock 14 (1909)](../machines/bar-lock-14.md)
+
+## Elsewhere on the web
+
+- [Columbia 1 Typewriter](https://www.antiquetypewriters.com/typewriter/columbia-1-typewriter/), Martin Howard Collection, antiquetypewriters.com
 
 ## Sources
 

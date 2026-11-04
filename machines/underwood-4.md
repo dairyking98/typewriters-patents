@@ -91,7 +91,7 @@ tags: ["machine"]
 
 ## Same maker
 
-[Underwood 2 (1896)](../machines/underwood-2.md), [Underwood 5 (1900)](../machines/underwood-5.md)
+[Underwood 2 (1896)](../machines/underwood-2.md), [Underwood 1 (1896)](../machines/underwood-1.md), [Underwood 5 (1900)](../machines/underwood-5.md)
 
 ## Elsewhere on the web
 

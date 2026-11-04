@@ -6,7 +6,7 @@ An engineer whose patents went into another maker's machines.
 
 ## Assigned to
 
-- [Duplex Typewriter Comp](../companies/duplex.md) (1)
+- [Duplex Typewriter Co](../companies/duplex.md) (1)
 
 ## Patents (5)
 

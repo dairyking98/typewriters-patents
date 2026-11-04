@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Union |
 | Year | 1908 |
 | Maker | [Dt.-Am. Masch.- fabrik vorm. G. Krebs](../companies/dt-am-de.md) |
 | Designer | [Schliephack](../people/schliephack.md), [Herlt](../people/herlt.md) |

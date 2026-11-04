@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Rapid |
 | Year | 1888 |
 | Maker | [Mead](../companies/mead.md) |
 | Designer | [Granville, Bernard](../people/granville-b.md) |
@@ -49,6 +50,10 @@ tags: ["machine"]
 ## Same maker
 
 [Rapid 2 (Dreireihig) (1891)](../machines/rapid-2-dreireihig.md)
+
+## Elsewhere on the web
+
+- [Rapid Typewriter](https://www.antiquetypewriters.com/typewriter/rapid-typewriter/), Martin Howard Collection, antiquetypewriters.com
 
 ## Sources
 

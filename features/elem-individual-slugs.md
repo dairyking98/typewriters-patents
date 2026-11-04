@@ -12,7 +12,7 @@ Separate type slugs or plungers selected and driven individually
 - **Paper and carriage:** [Roller platen](../features/pap-platen-roller.md) (98)
 - **Uses:** [Special scripts and characters](../features/use-special-script.md) (90)
 
-**Machines:** [Pneumatic (A)](../machines/pneumatic-a.md) (3), [Pneumatic (B)](../machines/pneumatic-b.md) (3), [Edison Mimeograph](../machines/edison-mimeograph.md) (3), [Shimada](../machines/shimada.md) (2), [Shimada 2](../machines/shimada-2.md) (2), [Mc Kinley](../machines/mc-kinley.md) (1), [Hall 1](../machines/hall-1.md) (1), [Hall 2](../machines/hall-2.md) (1), [Herrington](../machines/herrington.md) (1), [Pocket](../machines/pocket-2.md) (1), [Sun Index 1](../machines/sun-index-1.md) (1), [Sun Index 2](../machines/sun-index-2.md) (1), [American Armstrong 2](../machines/american-armstrong-2.md) (1), [Brackelsberg (A)](../machines/brackelsberg-a.md) (1), [Boston](../machines/boston.md) (1)
+**Machines:** [Pneumatic (A)](../machines/pneumatic-a.md) (3), [Pneumatic (B)](../machines/pneumatic-b.md) (3), [Edison Mimeograph](../machines/edison-mimeograph.md) (3), [Shimada](../machines/shimada.md) (2), [Shimada 2](../machines/shimada-2.md) (2), [McKinley](../machines/mckinley.md) (1), [Hall 1](../machines/hall-1.md) (1), [Hall 2](../machines/hall-2.md) (1), [Herrington](../machines/herrington.md) (1), [Pocket](../machines/pocket-2.md) (1), [Sun Index 1](../machines/sun-index-1.md) (1), [Sun Index 2](../machines/sun-index-2.md) (1), [American Armstrong 2](../machines/american-armstrong-2.md) (1), [Brackelsberg (A)](../machines/brackelsberg-a.md) (1), [Boston](../machines/boston.md) (1)
 
 ## Patents, oldest first
 

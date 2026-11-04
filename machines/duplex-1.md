@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "Duplex 1 (1892): a typebar typewriter by Duplex Typewriter Comp, USA. Typebar, 100 characters, understrike (blind), ink pad. Sales: very modest. Price when new: 460 marks."
+description: "Duplex 1 (1892): a typebar typewriter by Duplex Typewriter Co, USA. Typebar, 100 characters, understrike (blind), ink pad. Sales: very modest. Price when new: 460 marks."
 year: 1892
-maker: "Duplex Typewriter Comp"
+maker: "Duplex Typewriter Co"
 country: "USA"
 index_machine: false
 selection: "full keyboard (one key per character)"
@@ -20,8 +20,9 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Duplex |
 | Year | 1892 |
-| Maker | [Duplex Typewriter Comp](../companies/duplex.md) |
+| Maker | [Duplex Typewriter Co](../companies/duplex.md) |
 | Designer | [Dennis, Adolphus S](../people/dennis-a.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | full keyboard (one key per character) |
@@ -45,7 +46,11 @@ tags: ["machine"]
 
 ## Same maker
 
-[Duplex 2 (1895)](../machines/duplex-2.md)
+[Jewett 1 (1892)](../machines/jewett-1.md), [Duplex 2 (1895)](../machines/duplex-2.md)
+
+## Elsewhere on the web
+
+- [Duplex Typewriter](https://www.antiquetypewriters.com/typewriter/duplex-typewriter/), Martin Howard Collection, antiquetypewriters.com
 
 ## Sources
 

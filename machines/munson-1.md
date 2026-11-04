@@ -48,7 +48,7 @@ tags: ["machine"]
 
 ## Same maker
 
-[Chicago 3 (?)](../machines/chicago-3.md), [Chicago 2 (1897)](../machines/chicago-2.md)
+[Chicago 3 (?)](../machines/chicago-3.md), [Munson 3 (1890)](../machines/munson-3.md), [Hall Braille-writer (1892)](../machines/hall-braille-writer.md), [Chicago 2 (1897)](../machines/chicago-2.md)
 
 ## Elsewhere on the web
 

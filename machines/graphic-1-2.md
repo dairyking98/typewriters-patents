@@ -21,6 +21,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Graphic |
 | Year | 1895 |
 | Maker | [C. F. Kindermann & Co](../companies/kindermann.md) |
 | Designer | [Kindermann, C. F](../people/kindermann-c.md) |
@@ -37,6 +38,10 @@ tags: ["machine"]
 ## Patents (0)
 
 None linked yet.
+
+## Elsewhere on the web
+
+- [Graphic Typewriter](https://www.antiquetypewriters.com/typewriter/graphic-typewriter/), Martin Howard Collection, antiquetypewriters.com
 
 ## Sources
 

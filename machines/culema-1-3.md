@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Orientalis |
 | Year | 1919 |
 | Maker | [LEHMANN GEB](../companies/lehmann.md) |
 | Designer | [Lehmann, Curt](../people/lehmann-c.md) |

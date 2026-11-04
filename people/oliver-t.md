@@ -12,6 +12,7 @@
 - [Oliver 10](../machines/oliver-10.md) (?)
 - [Oliver 11, 12](../machines/oliver-11-12.md) (1922)
 - [Oliver 15, 16](../machines/oliver-15-16.md) (1928)
+- [Oliver 2](../machines/oliver-2.md) (1896)
 
 ## Assigned to
 

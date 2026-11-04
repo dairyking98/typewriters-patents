@@ -42,7 +42,7 @@ None linked yet.
 
 ## Same maker
 
-[Postal 1 (1902)](../machines/postal-1.md), [Postal 3 (1903)](../machines/postal-3.md), [Postal 5 (1905)](../machines/postal-5.md)
+[Postal 1 (1902)](../machines/postal-1.md), [Postal 3 (1903)](../machines/postal-3.md), [Postal 5 (1905)](../machines/postal-5.md), [Postal 7 (1908)](../machines/postal-7.md)
 
 ## Sources
 

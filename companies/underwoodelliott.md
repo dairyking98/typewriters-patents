@@ -5,7 +5,7 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [UnderwoodElliott-Fisher Co machine, ?](../machines/underwoodelliott-fisher-co-x.md) |  | QWERTY-type keyboard | typebar | 0 |
+| [Underwood Nois. Port.](../machines/underwood-nois-port.md) |  | QWERTY-type keyboard | typebar | 0 |
 | [Underwood 6](../machines/underwood-6.md) | 1931 | QWERTY-type keyboard | typebar | 0 |
 | [Underwood Lautlos 77](../machines/underwood-lautlos-77.md) | 1931 | QWERTY-type keyboard | typebar | 0 |
 | [Underwood Junior](../machines/underwood-junior.md) | 1933 | QWERTY-type keyboard | typebar | 0 |

@@ -46,6 +46,10 @@ tags: ["machine"]
 | [DE360571](../patents/DE360571.md) | 1922 | Gruetzmann, Heinrich | Decimal tab for typewriters | confirmed | Gruetzmann, Heinrich's patent for this machine (collector sources, medium confidence) |
 | [DE367699](../patents/DE367699.md) | 1923 | Gruetzmann, Heinrich | Automatic reversing device for the ribbon of typewriters | confirmed | Gruetzmann, Heinrich's patent for this machine (collector sources, medium confidence) |
 
+## Same maker
+
+[Triumph 2 - 9 (?)](../machines/triumph-2-9.md)
+
 ## Elsewhere on the web
 
 - On the maker: [Triumph Nr. 10](http://www.hquast.de/Einzelne/Triumph_Nr10.htm) (Hartmut Quast collection, hquast.de) · [Triumph Schreibmaschinen](https://www.typewriters.ch/collection-2/triumph/) (typewriters.ch) · [Triumph Gabriele](https://www.typewriters.ch/collection-2/triumph/triumph-gabriele/) (typewriters.ch)

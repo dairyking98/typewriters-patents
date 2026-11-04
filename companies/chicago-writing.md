@@ -1,5 +1,13 @@
 # Chicago Writing Machine Comp
 
+Name variants: The Chicago Writing Machine Comp; Chicago Writing Machine Co
+
+
+## Machines (1)
+
+| Machine | Year | Selection | Carrier | Patents linked |
+|---|---|---|---|---|
+| [Chicago 1](../machines/chicago-1.md) | 1899 |  | type cylinder | 1 |
 
 ## Inventors
 

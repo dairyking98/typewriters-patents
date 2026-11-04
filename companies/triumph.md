@@ -4,12 +4,11 @@ Name variants: TRIUMPH WERKE NUERNBERG AG; TRIUMPH WERKE NUERNBERG AKT GE; Trium
 
 - Dingwerth, Geschichte vol. 1 (digest)
 
-## Machines (21)
+## Machines (20)
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Triumph Visible Co machine, 1907](../machines/triumph-visible-co-1907.md) | 1907 | QWERTY-type keyboard | typebar | 3 |
-| [Triumph 2 / 2a](../machines/triumph-2-2a.md) | 1911 |  | typebar | 0 |
+| [Triumph Visible](../machines/triumph-visible.md) | 1907 | QWERTY-type keyboard | typebar | 3 |
 | [Triumph 10](../machines/triumph-10.md) | 1927 | QWERTY-type keyboard | typebar | 3 |
 | [Modell 1 / Klein-Triumph](../machines/modell-1-klein-triumph.md) | 1928 | QWERTY-type keyboard | typebar | 0 |
 | [Triumph Norm 6](../machines/triumph-norm-6.md) | 1929 | QWERTY-type keyboard | typebar | 0 |

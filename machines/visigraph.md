@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Federal |
 | Year | 1910 |
 | Maker | [Visigraph Typewriter Mfg. Co](../companies/visigraph.md) |
 | Designer | [Spiro, Charles](../people/spiro-c.md) |

@@ -3,17 +3,18 @@
 Name variants: The Remington Typewriter Comp; REMINGTON TYPEWRITER CO; Remington Rand Inc; Remington Typewriter Co; The Remington Standard Type Writer Manufacturing Comp; The Remington-Sholes Typewriter Comp; E. Remington & Sons; The Remington Standard Typewriter Manufacturing Comp; Remington Rand G M B H; Remington-Sholes Co; The Remington Standard Type-Writer Manufacturing Comp; REMINGTON ACCOUNTING MACHINE C
 
 
-## Machines (31)
+## Machines (32)
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Remington Rand Inc machine, ?](../machines/remington-rand-inc-x.md) |  | QWERTY-type keyboard | typebar | 0 |
-| [Remington Typewriter Co machine, ?](../machines/remington-typewriter-co-x.md) |  | QWERTY-type keyboard | typebar | 0 |
+| [Remington Rand](../machines/remington-rand.md) |  | QWERTY-type keyboard | typebar | 0 |
+| [Smith Premier 11](../machines/smith-premier-11.md) |  | QWERTY-type keyboard | typebar | 0 |
 | [Sholes & Glidden](../machines/sholes-glidden-3.md) | 1874 | early keyboard | typebar | 9 |
 | [Remington 2](../machines/remington-2.md) | 1879 | QWERTY-type keyboard | typebar | 11 |
 | [Remington 3](../machines/remington-3.md) | 1879 | QWERTY-type keyboard | typebar | 11 |
 | [Remington 4](../machines/remington-4.md) | 1879 | QWERTY-type keyboard | typebar | 11 |
 | [Rem-Sho 1](../machines/rem-sho-1.md) | 1896 | QWERTY-type keyboard | typebar | 12 |
+| [Rem-Sho 4](../machines/rem-sho-4.md) | 1896 |  | typebar | 12 |
 | [Rem-Sho 2](../machines/rem-sho-2.md) | 1897 | QWERTY-type keyboard | typebar | 12 |
 | [Rem-Sho 3](../machines/rem-sho-3.md) | 1897 | QWERTY-type keyboard | typebar | 12 |
 | [Remington 10](../machines/remington-10.md) | 1908 | QWERTY-type keyboard | typebar | 0 |

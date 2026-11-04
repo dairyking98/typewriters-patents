@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Concord |
 | Year | 1926 |
 | Maker | [MERZ GEB; MERZ WERKE](../companies/merz.md) |
 | Designer | [Schauss, Adolf](../people/schauss-a.md) |

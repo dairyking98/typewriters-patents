@@ -19,6 +19,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Union |
 | Year | 1937 |
 | Designer | (Urania 8) |
 | Country | [Germany](../countries/germany.md) |

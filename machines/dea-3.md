@@ -20,6 +20,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
+| Also called | Union |
 | Year | 1926 |
 | Maker | [Concordia Maschinenbau AG](../companies/concordia.md) |
 | Designer | [Schliephack](../people/schliephack.md), [Herlt](../people/herlt.md) |

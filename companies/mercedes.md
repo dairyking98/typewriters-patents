@@ -8,7 +8,7 @@ Name variants: MERCEDES BUEROMASCHINEN WERKE; MERCEDES BUERO MASCHINEN UND W; ME
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Mercedes Büromaschinen-Werke machine, ?](../machines/mercedes-buromaschinen-werke-x.md) |  | QWERTY-type keyboard |  | 0 |
+| [Mercedes Elektra 1](../machines/mercedes-elektra-1.md) |  | QWERTY-type keyboard |  | 0 |
 | [Mercedes 1](../machines/mercedes-1.md) | 1906 | QWERTY-type keyboard | typebar | 0 |
 | [Mercedes 2](../machines/mercedes-2.md) | 1909 | QWERTY-type keyboard | typebar | 0 |
 | [Mercedes 3 / 4 / 5](../machines/mercedes-3-4-5.md) | 1911 | QWERTY-type keyboard | typebar | 0 |

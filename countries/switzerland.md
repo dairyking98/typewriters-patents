@@ -1,5 +1,5 @@
 ---
-description: "13 typewriters made in Switzerland, with the patents behind them."
+description: "14 typewriters made in Switzerland, with the patents behind them."
 ---
 
 # Switzerland
@@ -7,14 +7,15 @@ description: "13 typewriters made in Switzerland, with the patents behind them."
 | | |
 |---|---|
 | Patents in the library | none from Switzerland yet (see [More countries](README.md#more-countries)) |
-| Machines made here | 13 (1887–1942) |
+| Machines made here | 14 (1886–1942) |
 
 ## Machines made here
 
-Typebar machines: 10 · Index machines: 2 · Kind not known: 1. From Dingwerth's Lexikon; the patents column counts the patents linked to each machine with high confidence, from any country.
+Typebar machines: 10 · Kind not known: 2 · Index machines: 2. From Dingwerth's Lexikon; the patents column counts the patents linked to each machine with high confidence, from any country.
 
 | Machine | Year | Maker | Kind | Patents |
 |---|---|---|---|---|
+| [Velograph (1886)](../machines/velograph-1886.md) | 1886 |  |  |  |
 | [Velograph 2](../machines/velograph-2.md) | 1887 | Rymtowi--Prince & Cie | index |  |
 | [Saturn](../machines/saturn.md) | 1899 | E. Stauder |  |  |
 | [Sphinx](../machines/sphinx.md) | 1913 | S.A. Sphinx | typebar |  |

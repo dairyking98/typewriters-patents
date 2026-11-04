@@ -2,7 +2,7 @@
 
 ## Machines designed
 
-- [Mc Cool](../machines/mc-cool.md) (1903)
+- [McCool](../machines/mccool.md) (1903)
 
 ## Assigned to
 

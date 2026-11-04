@@ -1,4 +1,4 @@
-# People (3,423)
+# People (3,425)
 
 - [Ab, Kontorsmoebelfabriken](ab-k.md)
 - [Ab, Original Odhner](ab-o.md)
@@ -1219,6 +1219,7 @@
 - [Haldan, William J](haldan-w.md)
 - [Hall, Alvin O](hall-a.md)
 - [Hall, Emil Julian](hall-e.md)
+- [Hall, Frank H](hall-f.md)
 - [Hall, George W](hall-g.md)
 - [Hall, Joseph](hall-j.md)
 - [Hall, Thomas](hall-t.md)
@@ -2497,6 +2498,7 @@
 - [Reisser, Adolf](reisser-a.md)
 - [Remington](remington.md)
 - [Remington, C](remington-c.md)
+- [Remington, Franklin](remington-f.md)
 - [Remington, Nachbau](remington-n.md)
 - [Remley, Fred A](remley-f.md)
 - [Remmers, Emile G](remmers-e.md)

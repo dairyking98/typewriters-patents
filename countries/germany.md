@@ -136,7 +136,7 @@ All 3,932 are listed, with the rest of the library, in [Patents A–Z](../patent
 
 ## Machines made here
 
-Typebar machines: 358 · Index machines: 41 · Kind not known: 38 · Type-element machines: 24. From Dingwerth's Lexikon; the patents column counts the patents linked to each machine with high confidence, from any country.
+Typebar machines: 356 · Index machines: 41 · Kind not known: 40 · Type-element machines: 24. From Dingwerth's Lexikon; the patents column counts the patents linked to each machine with high confidence, from any country.
 
 | Machine | Year | Maker | Kind | Patents |
 |---|---|---|---|---|
@@ -145,7 +145,7 @@ Typebar machines: 358 · Index machines: 41 · Kind not known: 38 · Type-elemen
 | [Kosmopolit](../machines/kosmopolit.md) | 1888 | Guhl & Harbeck | type element |  |
 | [Gardner](../machines/gardner.md) | 1890 | Schreibm.fabrik Karl Lipp | type element |  |
 | [Soennecken](../machines/soennecken.md) | 1890 |  | index |  |
-| [A.G. vorm. Frister & Rossmann machine, 1892](../machines/a-g-vorm-frister-rossmann-1892.md) | 1892 | A.G. vorm. Frister & Rossmann | typebar |  |
+| [Frister & Rossmann 1](../machines/frister-rossmann-1.md) | 1892 | A.G. vorm. Frister & Rossmann | typebar |  |
 | [Kneist](../machines/kneist.md) | 1893 | Wunder & Kneist Hannover | index |  |
 | [Mahron](../machines/mahron.md) | 1894 |  | type element |  |
 | [Graphic 1, 2](../machines/graphic-1-2.md) | 1895 | C. F. Kindermann & Co | index |  |
@@ -159,7 +159,7 @@ Typebar machines: 358 · Index machines: 41 · Kind not known: 38 · Type-elemen
 | [Brackelsberg (A)](../machines/brackelsberg-a.md) | 1897 |  | type element |  |
 | [Brackelsberg (B)](../machines/brackelsberg-b.md) | 1897 |  | typebar |  |
 | [Edelmann](../machines/edelmann.md) | 1897 | Wemicke | index |  |
-| [Adlerwerke vorm. Heinr. Kleyer AG machine, 1898](../machines/adlerwerke-vorm-heinr-kleyer-ag-1898.md) | 1898 | ADLERWERKE KLEYER AG H | typebar |  |
+| [Adler 7](../machines/adler-7.md) | 1898 | ADLERWERKE KLEYER AG H | typebar |  |
 | [Eureka](../machines/eureka-3.md) | 1898 | Nähmasch.fabrik H. Kochendörfer | index |  |
 | [Germania 2](../machines/germania-2.md) | 1898 | Schreibmaschinenfabrik Sundern (Germania) | typebar |  |
 | [Germania 3](../machines/germania-3.md) | 1898 | Schreibmaschinenfabrik Sundern (Germania) | typebar |  |
@@ -255,7 +255,6 @@ Typebar machines: 358 · Index machines: 41 · Kind not known: 38 · Type-elemen
 | [Titania 1](../machines/titania-1.md) | 1911 | AG Mix & Genest and Titania Schreibmaschinen GmbH | typebar |  |
 | [Titania 2](../machines/titania-2.md) | 1911 | AG Mix & Genest and Titania Schreibmaschinen GmbH | typebar |  |
 | [Torpedo 5](../machines/torpedo-5.md) | 1911 | WEILWERKE A G | typebar |  |
-| [Triumph 2 / 2a](../machines/triumph-2-2a.md) | 1911 | TRIUMPH WERKE NUERNBERG AG | typebar |  |
 | [Urania 2](../machines/urania-2.md) | 1911 | CLEMENS MUELLER AKT GES | typebar |  |
 | [Faktotum 1](../machines/faktotum-1.md) | 1912 | Apparate-Industrie A.-G | typebar |  |
 | [Ideal A 5](../machines/ideal-a-5.md) | 1912 | VORM SEIDEL & NAUMANN AG | typebar |  |
@@ -313,7 +312,7 @@ Typebar machines: 358 · Index machines: 41 · Kind not known: 38 · Type-elemen
 | [Gerda 2](../machines/gerda-2.md) | 1921 |  | index |  |
 | [Gisela](../machines/gisela.md) | 1921 | Gisela-Schreibm.- Werk Günther & Co | typebar |  |
 | [Kappel 2](../machines/kappel-2.md) | 1921 | Maschinenfabrik Kappel GmbH | typebar |  |
-| [Odo Maschinenfabrik E. Eßwein machine, 1921](../machines/odo-maschinenfabrik-e-esswein-1921.md) | 1921 | Odo Maschinenfabrik E. Eßwein | typebar |  |
+| [Odoma 1](../machines/odoma-1.md) | 1921 | Odo Maschinenfabrik E. Eßwein | typebar |  |
 | [Orga Standard](../machines/orga-standard.md) | 1921 | BING WERKE VORM GEBR BING A G | typebar |  |
 | [Presto](../machines/presto.md) | 1921 | Presto Büromaschinenbau GmbH | typebar |  |
 | [Reliable](../machines/reliable.md) | 1921 | Reliable Schreibmaschinenfabrik | typebar |  |
@@ -361,15 +360,13 @@ Typebar machines: 358 · Index machines: 41 · Kind not known: 38 · Type-elemen
 | [Torpedo 12, 14](../machines/torpedo-12-14.md) | 1924 | WEILWERKE A G |  |  |
 | [AEG 4-5 (dev.), AEG 6](../machines/aeg-4-5-dev-aeg-6.md) | 1925 | AEG (Allgemeine Elektricitäts-Gesellschaft) and its typewriter companies | typebar |  |
 | [Adler 25](../machines/adler-25.md) | 1925 | ADLERWERKE KLEYER AG H |  |  |
-| [Bingwerke vorm. Gebr. Bing A.G machine, 1925](../machines/bingwerke-vorm-gebr-bing-a-g-1925.md) | 1925 | BING WERKE VORM GEBR BING A G | typebar | [DE346702](../patents/DE346702.md), [DE360571](../patents/DE360571.md), [DE367699](../patents/DE367699.md) |
+| [Bing 1](../machines/bing-1.md) | 1925 | BING WERKE VORM GEBR BING A G | typebar | [DE346702](../patents/DE346702.md), [DE360571](../patents/DE360571.md), [DE367699](../patents/DE367699.md) |
 | [Hansa 4](../machines/hansa-4.md) | 1925 | HANSA SCHREIBMASCHINENFABRIK G; LEHMANN GEB | typebar | [DE324221](../patents/DE324221.md), [DE359609](../patents/DE359609.md), [DE364328](../patents/DE364328.md) |
 | [Ideal D](../machines/ideal-d.md) | 1925 | VORM SEIDEL & NAUMANN AG | typebar |  |
 | [Mikro](../machines/mikro.md) | 1925 | Paul Schütze GmbH | typebar |  |
 | [Neya 1](../machines/neya-1.md) | 1925 | A NEY METALLWARENFABRIK | typebar |  |
 | [Urania Piccola](../machines/urania-piccola.md) | 1925 | CLEMENS MUELLER AKT GES | typebar |  |
-| [Urania Steno](../machines/urania-steno.md) | 1925 | CLEMENS MUELLER AKT GES | typebar |  |
 | [AEG 6](../machines/aeg-6.md) | 1926 | AEG (Allgemeine Elektricitäts-Gesellschaft) and its typewriter companies | typebar |  |
-| [Clemens Müller A.G machine, 1926](../machines/clemens-muller-a-g-1926.md) | 1926 | CLEMENS MUELLER AKT GES | typebar |  |
 | [Dea 3](../machines/dea-3.md) | 1926 | Concordia Maschinenbau AG | typebar |  |
 | [Erika 4](../machines/erika-4.md) | 1926 | VORM SEIDEL & NAUMANN AG | typebar |  |
 | [Groma K](../machines/groma-k.md) | 1926 |  | typebar |  |
@@ -381,6 +378,7 @@ Typebar machines: 358 · Index machines: 41 · Kind not known: 38 · Type-elemen
 | [Rheinmetall Duo](../machines/rheinmetall-duo.md) | 1926 | Rhein. Metallwarenu.Maschinenfabrik | typebar |  |
 | [Senta 4](../machines/senta-4.md) | 1926 | A.G. vorm. Frister & Rossmann | typebar |  |
 | [Urania 6](../machines/urania-6.md) | 1926 | CLEMENS MUELLER AKT GES | typebar |  |
+| [Urania Steno](../machines/urania-steno.md) | 1926 | CLEMENS MUELLER AKT GES | typebar |  |
 | [Bing 2](../machines/bing-2.md) | 1927 | BING WERKE VORM GEBR BING A G | typebar | [DE346702](../patents/DE346702.md), [DE360571](../patents/DE360571.md), [DE367699](../patents/DE367699.md) |
 | [Diamant 28](../machines/diamant-28.md) | 1927 | DIAMANT SCHREIBMASCHINENFABRIK | typebar |  |
 | [Erika 5](../machines/erika-5.md) | 1927 | VORM SEIDEL & NAUMANN AG | typebar |  |
@@ -469,7 +467,7 @@ Typebar machines: 358 · Index machines: 41 · Kind not known: 38 · Type-elemen
 | [Torpedo Lautlos](../machines/torpedo-lautlos.md) | 1934 | TORPEDO WERKE A G FAHRRAEDER U | typebar |  |
 | [Underwood Z](../machines/underwood-z.md) | 1934 | UnderwoodElliott-Fisher Co | typebar |  |
 | [Adler 34](../machines/adler-34.md) | 1935 | TRIUMPH WERKE NUERNBERG AG | typebar |  |
-| [Adlerwerke vorm. Heinr. Kleyer AG machine, 1935](../machines/adlerwerke-vorm-heinr-kleyer-ag-1935.md) | 1935 | ADLERWERKE KLEYER AG H | typebar |  |
+| [Adler Favorit 1](../machines/adler-favorit-1.md) | 1935 | ADLERWERKE KLEYER AG H | typebar |  |
 | [Continental 35](../machines/continental-35.md) | 1935 | WANDERER WERKE VORM WINKLHOFER | typebar |  |
 | [Dankers](../machines/dankers.md) | 1935 |  | typebar |  |
 | [Erika 5 Tab](../machines/erika-5-tab.md) | 1935 | VORM SEIDEL & NAUMANN AG | typebar |  |
@@ -522,6 +520,7 @@ Typebar machines: 358 · Index machines: 41 · Kind not known: 38 · Type-elemen
 | [GS](../machines/gs.md) | 1947 | RHEINMETALL BORSIG AKT GES | typebar |  |
 | [Adler Standard 48](../machines/adler-standard-48.md) | 1948 | ADLERWERKE KLEYER AG H | typebar |  |
 | [Orbis / Olympia-Orbis (Progreß)](../machines/orbis-olympia-orbis-progress.md) | 1948 | OLYMPIA BUEROMASCHINENWERKE A | typebar |  |
+| [Passat BS 1](../machines/passat-bs-1.md) | 1948 | Passat Fabrik der Feinmechanik GmbH |  |  |
 | [Standard 14](../machines/standard-14.md) | 1948 | TRIUMPH WERKE NUERNBERG AG |  |  |
 | [Arabic machine](../machines/arabic-machine.md) | 1949 | VEB Optima Büromasch.werk | typebar |  |
 | [Erika 8, 9, 90](../machines/erika-8-9-90.md) | 1949 | VORM SEIDEL & NAUMANN AG | typebar |  |
@@ -529,6 +528,7 @@ Typebar machines: 358 · Index machines: 41 · Kind not known: 38 · Type-elemen
 | [Gossen-Tippa](../machines/gossen-tippa.md) | 1949 | Gossen & Co G M B H P | typebar |  |
 | [Klein-Voss / Voss 50](../machines/klein-voss-voss-50.md) | 1949 | Schreibmaschinenfabrik Voss | typebar |  |
 | [Model II / 2](../machines/model-ii-2.md) | 1949 | Siemag Siegener Maschb Akt Ges | typebar |  |
+| [Passat BS 2](../machines/passat-bs-2.md) | 1949 | Passat Fabrik der Feinmechanik GmbH |  |  |
 | [Princess (model 1)](../machines/princess-model-1.md) | 1949 | Keller & Knappich GmbH | typebar |  |
 | [Solitaire (Model 8)](../machines/solitaire-model-8.md) | 1949 | WEILWERKE A G | typebar |  |
 | [Chart typewriter (US ad)](../machines/chart-typewriter-us-ad.md) | 1950 | Siemag Siegener Maschb Akt Ges | typebar |  |
@@ -595,10 +595,10 @@ Typebar machines: 358 · Index machines: 41 · Kind not known: 38 · Type-elemen
 | [IBM 67xx](../machines/ibm-67xx.md) | 1980 | Ibm Deutschland | type element |  |
 | [Erika S 6009](../machines/erika-s-6009.md) | 1981 | VORM SEIDEL & NAUMANN AG |  |  |
 | [Professional](../machines/professional.md) | 1988 | OLYMPIA BUEROMASCHINENWERKE A |  |  |
-| [Bing-Werke A.G machine, ?](../machines/bing-werke-a-g-x.md) |  | BING WERKE VORM GEBR BING A G | typebar |  |
-| [Dt. Schreibm.fabrik H. Wiedmer & Co machine, ?](../machines/dt-schreibm-fabrik-h-wiedmer-co-x.md) |  | Dt. Schreibm.fabrik H. Wiedmer & Co | typebar |  |
-| [Dt. TriumphFahrradwerke AG machine, ?](../machines/dt-triumphfahrradwerke-ag-x.md) |  | Dt. TriumphFahrradwerke AG | typebar | [DE346702](../patents/DE346702.md), [DE360571](../patents/DE360571.md), [DE367699](../patents/DE367699.md) |
-| [Mercedes Büromaschinen-Werke machine, ?](../machines/mercedes-buromaschinen-werke-x.md) |  | MERCEDES BUEROMASCHINEN WERKE |  |  |
+| [Continental 100](../machines/continental-100.md) |  | WANDERER WERKE VORM WINKLHOFER | typebar |  |
+| [Mercedes Elektra 1](../machines/mercedes-elektra-1.md) |  | MERCEDES BUEROMASCHINEN WERKE |  |  |
+| [Orga Privat 9](../machines/orga-privat-9.md) |  | BING WERKE VORM GEBR BING A G | typebar |  |
 | [Schapiro](../machines/schapiro.md) |  | A. Schapiro | index |  |
-| [Wanderer-Werke A.G machine, ?](../machines/wanderer-werke-a-g-x.md) |  | WANDERER WERKE VORM WINKLHOFER | typebar |  |
+| [Triumph 2 - 9](../machines/triumph-2-9.md) |  | Dt. TriumphFahrradwerke AG | typebar | [DE346702](../patents/DE346702.md), [DE360571](../patents/DE360571.md), [DE367699](../patents/DE367699.md) |
+| [Wiedmer](../machines/wiedmer.md) |  | Dt. Schreibm.fabrik H. Wiedmer & Co | typebar |  |
 

@@ -1,8 +1,8 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "Urania Steno (1925): a typebar typewriter by CLEMENS MUELLER AKT GES, Germany. Typebar, 88 characters, front strike, ribbon, single shift. Sales: not so many. Price when new: 400 marks."
-year: 1925
+description: "Urania Steno (1926): a typebar typewriter by CLEMENS MUELLER AKT GES, Germany. Typebar, front strike, ribbon, single shift. Sales: relatively few. Price when new: about 450 /480 marks."
+year: 1926
 maker: "CLEMENS MUELLER AKT GES"
 country: "Germany"
 index_machine: false
@@ -11,7 +11,6 @@ carrier: "typebar"
 strike: "front strike"
 inking: "ribbon"
 shift: "single shift"
-characters: "88"
 patents: 0
 tags: ["machine"]
 ---
@@ -20,19 +19,18 @@ tags: ["machine"]
 
 | | |
 |---|---|
-| Year | 1925 |
+| Year | 1926 |
 | Maker | [CLEMENS MUELLER AKT GES](../companies/clemens.md) |
-| Designer | [Schweitzer, Heinr](../people/schweitzer-h.md) |
+| Designer | Firmeningenieure |
 | Country | [Germany](../countries/germany.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |
-| Characters | 88 |
 | Strike | front strike |
 | Inking | ribbon |
 | Shift | single shift |
-| Sales | not so many |
-| Price when new | 400 marks |
-| Rarity (Lexikon's scale) | 5 - 6 * |
+| Sales | relatively few |
+| Price when new | about 450 /480 marks |
+| Rarity (Lexikon's scale) | 6-7* |
 
 ## Notes from Dingwerth's *Geschichte der deutschen Schreibmaschinen-Fabriken*
 
@@ -48,5 +46,5 @@ None linked yet.
 
 ## Sources
 
-- [Dingwerth, Lexikon 1997, p. 915](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n915)
+- [Dingwerth, Lexikon 1997, p. 919](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n919)
 - Dingwerth, Geschichte vol. 6 (digest): Urania Steno

@@ -14,7 +14,7 @@
 - [Mercedes Prima](../machines/mercedes-prima.md) (1933)
 - [Mercedes Selecta](../machines/mercedes-selecta.md) (1934)
 - [Mercedes Superba](../machines/mercedes-superba.md) (1936)
-- [Mercedes Büromaschinen-Werke machine, ?](../machines/mercedes-buromaschinen-werke-x.md) (?)
+- [Mercedes Elektra 1](../machines/mercedes-elektra-1.md) (?)
 - [Mercedes Elektra 2](../machines/mercedes-elektra-2.md) (1927)
 - [Mercedes Elektra 3](../machines/mercedes-elektra-3.md) (1933)
 

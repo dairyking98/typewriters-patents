@@ -8,8 +8,9 @@
 - [Rem-Sho 5](../machines/rem-sho-5.md) (1898)
 - [Rem-Sho 7](../machines/rem-sho-7.md) (1901)
 - [Rem-Sho 9](../machines/rem-sho-9.md) (1903)
-- [Zalmon G. Sholes Typewriter Co machine, ?](../machines/zalmon-g-sholes-typewriter-co-x.md) (?)
+- [Waterbury](../machines/waterbury.md) (?)
 - [Zalsho](../machines/zalsho.md) (1913)
+- [Rem-Sho 4](../machines/rem-sho-4.md) (1896)
 
 ## Assigned to
 

@@ -7,6 +7,6 @@
 - [Orga Privat 6-9](../machines/orga-privat-6-9.md) (1932)
 - [Orga Privat 7](../machines/orga-privat-7.md) (1933)
 - [Orga Privat 8](../machines/orga-privat-8.md) (1934)
-- [Bing-Werke A.G machine, ?](../machines/bing-werke-a-g-x.md) (?)
+- [Orga Privat 9](../machines/orga-privat-9.md) (?)
 - [Orga 10, 12](../machines/orga-10-12.md) (1939)
 

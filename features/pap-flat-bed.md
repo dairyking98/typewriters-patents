@@ -13,7 +13,7 @@ Flat paper bed or the machine travelling over the paper or a book
 - **Spacing and escapement:** [Pawl-and-rack escapement](../features/esc-pawl-rack.md) (110), [Moving print head](../features/esc-moving-print-head.md) (102), [Prints and spaces in one stroke](../features/esc-print-and-space.md) (84)
 - **Uses:** [Book typewriter](../features/use-book-typewriter.md) (135)
 
-**Machines:** [Fisher 1](../machines/fisher-1.md) (11), [Fisher 2](../machines/fisher-2.md) (11), [Elliott & Hatch 1](../machines/elliott-hatch-1.md) (3), [Elliott & Hatch 2](../machines/elliott-hatch-2.md) (3), [Elliott & Hatch 3](../machines/elliott-hatch-3.md) (3), [Cash](../machines/cash.md) (2), [Pierce](../machines/pierce.md) (2), [Corona 3](../machines/corona-3.md) (2), [Nippon](../machines/nippon.md) (2), [Brady-Warner](../machines/brady-warner.md) (1), [Mc Kinley](../machines/mc-kinley.md) (1), [Hall 1](../machines/hall-1.md) (1), [Hall 2](../machines/hall-2.md) (1), [Crown Index 1](../machines/crown-index-1.md) (1), [Crown Index 2](../machines/crown-index-2.md) (1)
+**Machines:** [Fisher 1](../machines/fisher-1.md) (11), [Fisher 2](../machines/fisher-2.md) (11), [Elliott & Hatch 1](../machines/elliott-hatch-1.md) (3), [Elliott & Hatch 2](../machines/elliott-hatch-2.md) (3), [Elliott & Hatch 3](../machines/elliott-hatch-3.md) (3), [Cash](../machines/cash.md) (2), [Pierce](../machines/pierce.md) (2), [Corona 3](../machines/corona-3.md) (2), [Nippon](../machines/nippon.md) (2), [Brady-Warner](../machines/brady-warner.md) (1), [McKinley](../machines/mckinley.md) (1), [Hall 1](../machines/hall-1.md) (1), [Hall 2](../machines/hall-2.md) (1), [Crown Index 1](../machines/crown-index-1.md) (1), [Crown Index 2](../machines/crown-index-2.md) (1)
 
 ## Patents, oldest first
 

@@ -43,6 +43,10 @@ tags: ["machine"]
 | [US251338](../patents/US251338.md) | 1881 | Crandall, Lucien S. | Type Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1881, machine 1881; both wheel |
 | [US170239](../patents/US170239.md) | 1875 | Crandall, Lucien S. | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1875, machine 1881; carrier differs (typebar vs wheel) |
 
+## Same maker
+
+[Crandall New Model (1887)](../machines/crandall-new-model.md)
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 193 (C204)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n193)

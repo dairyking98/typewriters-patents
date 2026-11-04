@@ -2,7 +2,7 @@
 
 ## Machine
 
-Their machine is in the library: [Triumph Visible Co machine, 1907](../machines/triumph-visible-co-1907.md), [Burnett](../machines/burnett.md). Herbert C. Hess, younger brother of E. B. Hess, designed a visible oblique-front-strike typewriter in 1899-1903 later sold as the Imperial Visible, then the Triumph Visible, and finally the Burnett.
+Their machine is in the library: [Triumph Visible](../machines/triumph-visible.md), [Burnett](../machines/burnett.md). Herbert C. Hess, younger brother of E. B. Hess, designed a visible oblique-front-strike typewriter in 1899-1903 later sold as the Imperial Visible, then the Triumph Visible, and finally the Burnett.
 
 Sources: [Oz Typewriter](https://oztypewriter.blogspot.com.es/2014/05/imperial-triumph-burnett-oblique.html) · [Antikey Chop](https://antikeychop.com/wanted-typewriters/imperialtypewriter)
 

@@ -8,7 +8,7 @@ How the machines worked, mechanism by mechanism. These pages are generated from 
 
     ---
 
-    The 93 index machines by type carrier, how they struck, inked and shifted, with their patents.
+    The 94 index machines by type carrier, how they struck, inked and shifted, with their patents.
 
 -   **[Mechanisms](mechanisms.md)**
 

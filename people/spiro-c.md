@@ -17,7 +17,8 @@
 - [Columbia Index 2](../machines/columbia-index-2.md) (1885)
 - [Gourland](../machines/gourland.md) (1920)
 - [Visigraph](../machines/visigraph.md) (1910)
-- [C.Spiro Manufactoring Co u.a machine, ?](../machines/c-spiro-manufactoring-co-u-a-x.md) (?)
+- [New Visigraph](../machines/new-visigraph.md) (?)
+- [Columbia Music Writer](../machines/columbia-music-writer.md) (?)
 
 ## Patents (67)
 

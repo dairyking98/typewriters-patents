@@ -2,7 +2,7 @@
 
 ## Machines designed
 
-- [Mc Kinley](../machines/mc-kinley.md) (1880)
+- [McKinley](../machines/mckinley.md) (1880)
 
 ## Patents (1)
 

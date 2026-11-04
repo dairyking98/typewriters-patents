@@ -13,7 +13,7 @@ Ribbon between type and paper
 - **Paper and carriage:** [Roller platen](../features/pap-platen-roller.md) (233)
 - **Frame and body:** [Visible writing](../features/frm-writing-visible.md) (212)
 
-**Machines:** [Royal 5 - 8](../machines/royal-5-8.md) (15), [Royal 10](../machines/royal-10.md) (15), [Royal Grand](../machines/royal-grand.md) (12), [Royal 1 - 4](../machines/royal-1-4.md) (12), [Remington Port. 1, 2](../machines/remington-port-1-2.md) (7), [Remington Portable 3](../machines/remington-portable-3.md) (7), [Underwood 2](../machines/underwood-2.md) (5), [Underwood 4](../machines/underwood-4.md) (5), [Underwood 5](../machines/underwood-5.md) (5), [Corona 3](../machines/corona-3.md) (5), [Chicago 2](../machines/chicago-2.md) (4), [Fisher 1](../machines/fisher-1.md) (4), [Fisher 2](../machines/fisher-2.md) (4), [L. C. Smith 3, 4](../machines/l-c-smith-3-4.md) (4), [L. C. Smith 6](../machines/l-c-smith-6.md) (4)
+**Machines:** [Royal 5 - 8](../machines/royal-5-8.md) (15), [Royal 10](../machines/royal-10.md) (15), [Royal Grand](../machines/royal-grand.md) (12), [Royal 1 - 4](../machines/royal-1-4.md) (12), [Remington Port. 1, 2](../machines/remington-port-1-2.md) (7), [Remington Portable 3](../machines/remington-portable-3.md) (7), [Underwood 2](../machines/underwood-2.md) (5), [Underwood 4](../machines/underwood-4.md) (5), [Underwood 5](../machines/underwood-5.md) (5), [Underwood 1](../machines/underwood-1.md) (5), [Corona 3](../machines/corona-3.md) (5), [Chicago 2](../machines/chicago-2.md) (4), [Fisher 1](../machines/fisher-1.md) (4), [Fisher 2](../machines/fisher-2.md) (4), [L. C. Smith 3, 4](../machines/l-c-smith-3-4.md) (4)
 
 ## Patents, oldest first
 

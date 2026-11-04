@@ -8,7 +8,7 @@ Name variants: ADLERWERKE KLEYER AG H; Adlerwerke vorm. Heinr. Kleyer AG; Adlerw
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Adlerwerke vorm. Heinr. Kleyer AG machine, 1898](../machines/adlerwerke-vorm-heinr-kleyer-ag-1898.md) | 1898 | QWERTY-type keyboard | push-rod typebars | 9 |
+| [Adler 7](../machines/adler-7.md) | 1898 | QWERTY-type keyboard | push-rod typebars | 9 |
 | [Adler 8](../machines/adler-8.md) | 1902 | QWERTY-type keyboard | push-rod typebars | 16 |
 | [Adler 9](../machines/adler-9.md) | 1907 | QWERTY-type keyboard | push-rod typebars | 0 |
 | [Adler 11](../machines/adler-11.md) | 1909 | QWERTY-type keyboard | push-rod typebars | 0 |
@@ -24,7 +24,7 @@ Name variants: ADLERWERKE KLEYER AG H; Adlerwerke vorm. Heinr. Kleyer AG; Adlerw
 | [Adler 25](../machines/adler-25.md) | 1925 | QWERTY-type keyboard |  | 0 |
 | [Klein-Adler 2](../machines/klein-adler-2.md) | 1927 | QWERTY-type keyboard | push-rod typebars | 0 |
 | [Adler 30](../machines/adler-30.md) | 1930 | QWERTY-type keyboard | typebar | 0 |
-| [Adlerwerke vorm. Heinr. Kleyer AG machine, 1935](../machines/adlerwerke-vorm-heinr-kleyer-ag-1935.md) | 1935 | QWERTY-type keyboard | push-rod typebars | 0 |
+| [Adler Favorit 1](../machines/adler-favorit-1.md) | 1935 | QWERTY-type keyboard | push-rod typebars | 0 |
 | [Adler Favorit 2](../machines/adler-favorit-2.md) | 1937 | QWERTY-type keyboard | push-rod typebars | 0 |
 | [Adler 37](../machines/adler-37.md) | 1937 | QWERTY-type keyboard | push-rod typebars | 0 |
 | [Klein-Adler 46](../machines/klein-adler-46.md) | 1946 |  | portable | 0 |

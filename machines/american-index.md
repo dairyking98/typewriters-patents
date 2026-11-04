@@ -21,6 +21,7 @@ tags: ["machine/index"]
 
 | | |
 |---|---|
+| Also called | American 1, American 2 |
 | Year | 1893 |
 | Maker | [American Typewriter Co](../companies/american.md) |
 | Designer | [Valiquet, Louis P](../people/valiquet-l.md) |
@@ -43,6 +44,11 @@ tags: ["machine/index"]
 ## Same maker
 
 [American Visible (?)](../machines/american-visible.md), [American Double Wheel (1898)](../machines/american-double-wheel.md), [American Armstrong 5 (1901)](../machines/american-armstrong-5.md), [American Armstrong 7 (1905)](../machines/american-armstrong-7.md), [American Armstrong 8 (1908)](../machines/american-armstrong-8.md)
+
+## Elsewhere on the web
+
+- [American 1 Typewriter](https://www.antiquetypewriters.com/typewriter/american-1/), Martin Howard Collection, antiquetypewriters.com
+- [American 2 Typewriter](https://www.antiquetypewriters.com/typewriter/american-2-typewriter/), Martin Howard Collection, antiquetypewriters.com
 
 ## Sources
 
