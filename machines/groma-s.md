@@ -42,6 +42,10 @@ None linked yet.
 
 [Groma Standard (1919)](../machines/groma-standard.md), [Groma Simplex V.K. (1936)](../machines/groma-simplex-v-k.md), [Klein-Groma E (1939)](../machines/klein-groma-e.md), [Klein-Groma T (1939)](../machines/klein-groma-t.md)
 
+## Elsewhere on the web
+
+- On the maker: [Groma Schreibmaschinen](https://www.typewriters.ch/collection-2/groma/) (typewriters.ch)
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 325](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n325)

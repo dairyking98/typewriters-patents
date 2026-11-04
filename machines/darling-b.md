@@ -46,7 +46,8 @@ None linked yet.
 
 ## Elsewhere on the web
 
-- On the maker: [Darling Schreibmaschine](https://www.typewriters.ch/collection-2/darling/) (typewriters.ch)
+- [Darling Typewriter](https://www.antiquetypewriters.com/typewriter/darling-typewriter/), Martin Howard Collection, antiquetypewriters.com
+- [Darling Schreibmaschine](https://www.typewriters.ch/collection-2/darling/), typewriters.ch
 
 ## Sources
 

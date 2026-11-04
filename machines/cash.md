@@ -44,6 +44,10 @@ tags: ["machine"]
 | [US427500](../patents/US427500.md) | 1890 | Cash, Arthur Wise | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1890, machine 1887; assignee = maker |
 | [US428891](../patents/US428891.md) | 1890 | Cash, Arthur W. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1890, machine 1887; assignee = maker |
 
+## Elsewhere on the web
+
+- [Cash Typograph typewriter](https://www.antiquetypewriters.com/typewriter/cash-typograph-typewriter/), Martin Howard Collection, antiquetypewriters.com
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 147](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n147)

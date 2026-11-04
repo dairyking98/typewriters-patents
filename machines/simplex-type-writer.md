@@ -48,6 +48,13 @@ tags: ["machine/index"]
 
 [Eureka (1896)](../machines/eureka-2.md), [New Simplex 2 (1899)](../machines/new-simplex-2.md), [Simplex Little Giant (1900)](../machines/simplex-little-giant.md), [Simplex Special A (1901)](../machines/simplex-special-a.md), [Simplex Spezial 1 (1906)](../machines/simplex-spezial-1.md)
 
+## Elsewhere on the web
+
+- [Simplex 1 Typewriter](https://www.antiquetypewriters.com/typewriter/simplex-1-typewriter/), Martin Howard Collection, antiquetypewriters.com
+- [Simplex Nr. 1](http://www.hquast.de/Einzelne/Simplex_nr1.htm), Hartmut Quast collection, hquast.de
+- [Torpedo Simplex](http://www.hquast.de/Einzelne/Torpedo_Simplex.htm), Hartmut Quast collection, hquast.de
+- [Simplex Schreibmaschinen](https://www.typewriters.ch/collection-2/simplex/), typewriters.ch
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 788 (S085)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n788)

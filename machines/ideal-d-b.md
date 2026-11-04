@@ -44,7 +44,7 @@ None linked yet.
 
 ## Elsewhere on the web
 
-- On the maker: [Ideal D](http://www.hquast.de/Einzelne/Ideal_D.htm) (Hartmut Quast collection, hquast.de)
+- [Ideal D](http://www.hquast.de/Einzelne/Ideal_D.htm), Hartmut Quast collection, hquast.de
 
 ## Sources
 

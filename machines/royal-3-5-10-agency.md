@@ -36,7 +36,11 @@ None linked yet.
 
 ## Elsewhere on the web
 
-- On the maker: [Royal](http://www.hquast.de/Einzelne/Royal.htm) (Hartmut Quast collection, hquast.de) · [Royal Standard Nr. 5](http://www.hquast.de/Einzelne/Royal_Standard5.htm) (Hartmut Quast collection, hquast.de) · [Royal Barlock Nr. 10](http://www.hquast.de/Einzelne/Royal_Barlock_Nr10.htm) (Hartmut Quast collection, hquast.de)
+- [The ROYAL Master Model No. 10 - Serial No. X531438](http://www.sljohnson.net/typewriter/royal/Royal-X-531438.html), S. L. Johnson Typewriter Page, sljohnson.net
+- [The ROYAL Model 440 - Serial No. 440 10-8496209](http://www.sljohnson.net/typewriter/royal/Royal-440-10-8496209.html), S. L. Johnson Typewriter Page, sljohnson.net
+- [Royal Standard Nr. 5](http://www.hquast.de/Einzelne/Royal_Standard5.htm), Hartmut Quast collection, hquast.de
+- [Royal Barlock Nr. 10](http://www.hquast.de/Einzelne/Royal_Barlock_Nr10.htm), Hartmut Quast collection, hquast.de
+- More on the maker: [Royal](http://www.hquast.de/Einzelne/Royal.htm) (Hartmut Quast collection, hquast.de) · [Royal Schreibmaschinen](https://www.typewriters.ch/collection-2/royal/) (typewriters.ch) · [Royal Diana](https://www.typewriters.ch/collection-2/royal/royal-diana/) (typewriters.ch)
 
 ## Sources
 

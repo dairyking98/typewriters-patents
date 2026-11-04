@@ -44,7 +44,8 @@ None linked yet.
 
 ## Elsewhere on the web
 
-- On the maker: [Adler](http://www.hquast.de/Adler/adler.htm) (Hartmut Quast collection, hquast.de) · [Adler Favorit](http://www.hquast.de/Einzelne/Adler_Favorit.htm) (Hartmut Quast collection, hquast.de) · [Adler Modell 25](http://www.hquast.de/Einzelne/Adler_modell25.htm) (Hartmut Quast collection, hquast.de)
+- [Adler 32](https://www.typewriters.ch/tag/adler-32/), typewriters.ch
+- More on the maker: [Adler](http://www.hquast.de/Adler/adler.htm) (Hartmut Quast collection, hquast.de) · [Adler Favorit](http://www.hquast.de/Einzelne/Adler_Favorit.htm) (Hartmut Quast collection, hquast.de) · [Adler Modell 25](http://www.hquast.de/Einzelne/Adler_modell25.htm) (Hartmut Quast collection, hquast.de)
 
 ## Sources
 

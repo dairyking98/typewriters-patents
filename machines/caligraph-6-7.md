@@ -75,6 +75,10 @@ tags: ["machine"]
 
 [Caligraph 1 (1880)](../machines/caligraph-1.md), [Caligraph 2 (1882)](../machines/caligraph-2.md), [Caligraph 3 (1890)](../machines/caligraph-3.md), [Caligraph 4 (1895)](../machines/caligraph-4.md), [Caligraph 5 (1897)](../machines/caligraph-5.md), [Century 10 (1919)](../machines/century-10.md)
 
+## Elsewhere on the web
+
+- [Caligraph - New Century 6 Typewriter](https://www.antiquetypewriters.com/typewriter/caligraph-new-century-6-typewriter/), Martin Howard Collection, antiquetypewriters.com
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 142](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n142)

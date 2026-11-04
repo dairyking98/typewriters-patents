@@ -48,6 +48,10 @@ tags: ["machine"]
 
 [Peoples (1891)](../machines/peoples.md), [Kleidograph (1894)](../machines/kleidograph.md)
 
+## Elsewhere on the web
+
+- [Crary Typewriter](https://www.antiquetypewriters.com/typewriter/crary-typewriter/), Martin Howard Collection, antiquetypewriters.com
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 194](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n194)

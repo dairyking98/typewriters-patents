@@ -41,6 +41,10 @@ None linked yet.
 
 [Burroughs (A) (1915)](../machines/burroughs-a.md)
 
+## Elsewhere on the web
+
+- [BURROUGHS Standard typewriter:  ETCetera Co-Op Feature!](http://www.willdavis.org/Burroughs.html), Will Davis, willdavis.org
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 133](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n133)

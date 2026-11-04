@@ -34,10 +34,6 @@ None linked yet.
 
 [Model 1 (original) (1903)](../machines/model-1-original.md), [Model 2 (1905)](../machines/model-2.md), [Model 3 (1906)](../machines/model-3.md)
 
-## Elsewhere on the web
-
-- [Williams Model No. 4 - Serial No. 25194](http://www.sljohnson.net/typewriter/williams/Williams25194.html), S. L. Johnson Typewriter Page, sljohnson.net
-
 ## Sources
 
 - Dingwerth, Geschichte vol. 3 (digest): Model 4

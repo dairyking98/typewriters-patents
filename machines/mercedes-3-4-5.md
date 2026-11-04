@@ -48,7 +48,10 @@ None linked yet.
 
 ## Elsewhere on the web
 
-- On the maker: [Mercedes Portabel](http://www.hquast.de/Einzelne/Mercedes_Portabel.htm) (Hartmut Quast collection, hquast.de) · [Mercedes](http://www.hquast.de/Einzelne/Mercedes.htm) (Hartmut Quast collection, hquast.de) · [Mercedes Modell 4](http://www.hquast.de/Einzelne/Mercedes_Modell4.htm) (Hartmut Quast collection, hquast.de)
+- [Mercedes Modell 4](http://www.hquast.de/Einzelne/Mercedes_Modell4.htm), Hartmut Quast collection, hquast.de
+- [Mercedes Nr. 5](http://www.hquast.de/Einzelne/Mercedes_nr5.htm), Hartmut Quast collection, hquast.de
+- [Mercedes 5](https://www.typewriters.ch/collection-2/mercedes/mercedes-5/), typewriters.ch
+- More on the maker: [Mercedes Portabel](http://www.hquast.de/Einzelne/Mercedes_Portabel.htm) (Hartmut Quast collection, hquast.de) · [Mercedes](http://www.hquast.de/Einzelne/Mercedes.htm) (Hartmut Quast collection, hquast.de) · [Mercedes Prima](http://www.hquast.de/Einzelne/Mercedes_Prima.htm) (Hartmut Quast collection, hquast.de)
 
 ## Sources
 

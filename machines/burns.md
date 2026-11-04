@@ -37,6 +37,10 @@ tags: ["machine"]
 
 None linked yet.
 
+## Elsewhere on the web
+
+- [Burns Typewriter](https://www.antiquetypewriters.com/typewriter/burns-typewriter/), Martin Howard Collection, antiquetypewriters.com
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 130](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n130)

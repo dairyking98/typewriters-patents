@@ -42,6 +42,10 @@ None linked yet.
 
 [Hermes 1 (1922)](../machines/hermes-1.md), [Hermes 2 (1923)](../machines/hermes-2.md), [Hermes 3 (1927)](../machines/hermes-3.md), [Hermes 2000 (1932)](../machines/hermes-2000.md), [Hermes 4 (1934)](../machines/hermes-4.md), [Hermes Media (1936)](../machines/hermes-media.md)
 
+## Elsewhere on the web
+
+- [Hermes portables (Switzerland) / Facit portables (Sweden)](http://www.willdavis.org/HermesUnderwood.html), Will Davis, willdavis.org
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 375](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n375)

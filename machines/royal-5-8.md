@@ -138,7 +138,8 @@ tags: ["machine"]
 
 ## Elsewhere on the web
 
-- On the maker: [Royal](http://www.hquast.de/Einzelne/Royal.htm) (Hartmut Quast collection, hquast.de) · [Royal Standard Nr. 5](http://www.hquast.de/Einzelne/Royal_Standard5.htm) (Hartmut Quast collection, hquast.de) · [Royal Barlock Nr. 10](http://www.hquast.de/Einzelne/Royal_Barlock_Nr10.htm) (Hartmut Quast collection, hquast.de)
+- [Royal Standard Nr. 5](http://www.hquast.de/Einzelne/Royal_Standard5.htm), Hartmut Quast collection, hquast.de
+- More on the maker: [Royal](http://www.hquast.de/Einzelne/Royal.htm) (Hartmut Quast collection, hquast.de) · [Royal Barlock Nr. 10](http://www.hquast.de/Einzelne/Royal_Barlock_Nr10.htm) (Hartmut Quast collection, hquast.de) · [Royal Schreibmaschinen](https://www.typewriters.ch/collection-2/royal/) (typewriters.ch)
 
 ## Sources
 

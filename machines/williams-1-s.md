@@ -56,7 +56,8 @@ tags: ["machine"]
 
 ## Elsewhere on the web
 
-- On the maker: [Williams Academy Schreibmaschine](https://www.typewriters.ch/collection-2/williams/williams-academy/) (typewriters.ch) · [Williams Schreibmaschinen](https://www.typewriters.ch/collection-2/williams/) (typewriters.ch)
+- [Williams 1 Typewriter](https://www.antiquetypewriters.com/typewriter/williams-1-typewriter-2/), Martin Howard Collection, antiquetypewriters.com
+- More on the maker: [Williams Academy Schreibmaschine](https://www.typewriters.ch/collection-2/williams/williams-academy/) (typewriters.ch) · [Williams Schreibmaschinen](https://www.typewriters.ch/collection-2/williams/) (typewriters.ch)
 
 ## Sources
 

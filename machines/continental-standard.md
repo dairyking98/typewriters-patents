@@ -57,8 +57,14 @@ tags: ["machine"]
 
 ## Elsewhere on the web
 
-- [Continental Standard](https://www.typewriters.ch/collection-2/continental/continental-standard/), typewriters.ch
-- More on the maker: [Continental](http://www.hquast.de/Einzelne/Continental.htm) (Hartmut Quast collection, hquast.de) · [Continental Breitwagen](http://www.hquast.de/Einzelne/Continental_Breitwagen.htm) (Hartmut Quast collection, hquast.de) · [Continental D](http://www.hquast.de/Einzelne/Contunental_D.htm) (Hartmut Quast collection, hquast.de)
+- [Continental](http://www.hquast.de/Einzelne/Continental.htm), Hartmut Quast collection, hquast.de
+- [Continental Breitwagen](http://www.hquast.de/Einzelne/Continental_Breitwagen.htm), Hartmut Quast collection, hquast.de
+- [Continental D](http://www.hquast.de/Einzelne/Contunental_D.htm), Hartmut Quast collection, hquast.de
+- [Continental Wanderer 35](http://www.hquast.de/Einzelne/Conti_Wanderer35.htm), Hartmut Quast collection, hquast.de
+- [Continental Silenta](http://www.hquast.de/Einzelne/Continental_Silenta.htm), Hartmut Quast collection, hquast.de
+- [Continental Schreibmaschinen](https://www.typewriters.ch/collection-2/continental/), typewriters.ch
+- [Continental 200](https://www.typewriters.ch/collection-2/continental/continental-200/), typewriters.ch
+- [Continental Silenta](https://www.typewriters.ch/collection-2/continental/continental-silenta/), typewriters.ch
 
 ## Sources
 

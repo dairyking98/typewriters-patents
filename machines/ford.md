@@ -39,6 +39,12 @@ The Ford Typewriter, introduced 1895 by Eugene A. Ford (later an IBM engineer), 
 | [USRE11339](../patents/USRE11339.md) | 1893 | Ford, Eugene A. | Type-Writing Machine | confirmed | inventor = designer; patent 1893, machine 1895 |
 | [US546138](../patents/US546138.md) | 1895 | Ford, Eugene A. | Type-Writing Machine | confirmed | inventor = designer; patent 1895, machine 1895 |
 
+## Elsewhere on the web
+
+- [Ford Typewriter](https://www.antiquetypewriters.com/typewriter/ford-typewriter/), Martin Howard Collection, antiquetypewriters.com
+- [Ford Typewriter](http://www.typewritercollector.com/collectible/ford.htm), Tony Casillo, typewritercollector.com
+- [Ford Typewriter by Wayne Mattox](http://www.typewritercollector.com/collectible/fordstory.htm), Tony Casillo, typewritercollector.com
+
 ## Sources
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Ford_Typewriter)

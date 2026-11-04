@@ -34,12 +34,6 @@ None linked yet.
 
 [Model 1 (original) (1903)](../machines/model-1-original.md), [Model 2 (1905)](../machines/model-2.md), [Model 4 (1907)](../machines/model-4.md)
 
-## Elsewhere on the web
-
-- [CORONA - The Personal Writing Machine - Model 3](http://www.sljohnson.net/typewriter/corona/Corona-3.html), S. L. Johnson Typewriter Page, sljohnson.net
-- [The Oliver Model No. 3 - Serial No. 92604](http://www.sljohnson.net/typewriter/oliver/Oliver92604.html), S. L. Johnson Typewriter Page, sljohnson.net
-- [Oliver Model No. 3 - Standard Visible Writer](http://www.sljohnson.net/typewriter/oliver/oliver-3.html), S. L. Johnson Typewriter Page, sljohnson.net
-
 ## Sources
 
 - Dingwerth, Geschichte vol. 3 (digest): Model 3

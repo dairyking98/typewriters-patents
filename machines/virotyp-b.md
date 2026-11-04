@@ -42,7 +42,7 @@ tags: ["machine/index"]
 
 ## Elsewhere on the web
 
-- On the maker: [Virotyp Schreibmaschine](https://www.typewriters.ch/collection-2/virotyp/) (typewriters.ch)
+- [Virotyp Schreibmaschine](https://www.typewriters.ch/collection-2/virotyp/), typewriters.ch
 
 ## Sources
 

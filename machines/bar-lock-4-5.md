@@ -83,6 +83,10 @@ tags: ["machine"]
 | [US681892](../patents/US681892.md) | 1901 | Spiro, Charles | Ribbon-Shifting Mechanism | low | inventor = designer; patent 1901, machine 1893; granted well after the machine |
 | [US687867](../patents/US687867.md) | 1901 | Spiro, Charles | Type-Bar-Shifting Mechanism | low | inventor = designer; patent 1901, machine 1893; granted well after the machine |
 
+## Elsewhere on the web
+
+- [Bar-Lock 4 Typewriter](https://www.antiquetypewriters.com/typewriter/bar-lock-4-typewriter/), Martin Howard Collection, antiquetypewriters.com
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 58](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n58)

@@ -43,6 +43,10 @@ tags: ["machine"]
 | [US365372](../patents/US365372.md) | 1887 | Donnelly, Alexander G. | Type-Writing Machine | low | inventor = designer; patent 1887, machine 1887 |
 | [US365373](../patents/US365373.md) | 1887 | Donnelly, Alexander G. | Type-Writing Machine | low | inventor = designer; patent 1887, machine 1887 |
 
+## Elsewhere on the web
+
+- [Crown Typewriter](https://www.antiquetypewriters.com/typewriter/crown-typewriter/), Martin Howard Collection, antiquetypewriters.com
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 195](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n195)

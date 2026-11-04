@@ -44,7 +44,8 @@ None linked yet.
 
 ## Elsewhere on the web
 
-- On the maker: [Remington Noiseless Nr. 6](http://www.hquast.de/Einzelne/Remington_Noiseless_Nr6.htm) (Hartmut Quast collection, hquast.de) · [Remington Noiseless Portabel](http://www.hquast.de/Einzelne/Remington_Noiseless_Portable.htm) (Hartmut Quast collection, hquast.de) · [Remington Nr. 7](http://www.hquast.de/Einzelne/Remington_Nr7.htm) (Hartmut Quast collection, hquast.de)
+- [Remington Noiseless 10](https://www.typewriters.ch/collection-2/remington/remington-noiseless-10/), typewriters.ch
+- More on the maker: [Remington Noiseless Nr. 6](http://www.hquast.de/Einzelne/Remington_Noiseless_Nr6.htm) (Hartmut Quast collection, hquast.de) · [Remington Noiseless Portabel](http://www.hquast.de/Einzelne/Remington_Noiseless_Portable.htm) (Hartmut Quast collection, hquast.de) · [Remington Nr. 7](http://www.hquast.de/Einzelne/Remington_Nr7.htm) (Hartmut Quast collection, hquast.de)
 
 ## Sources
 

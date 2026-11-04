@@ -45,6 +45,10 @@ tags: ["machine"]
 | [US1012884](../patents/US1012884.md) | 1911 | McCool, William A. | Carriage-Feed Mechanism for Type-Writers | high | inventor = designer; patent 1911, machine 1903; granted well after the machine; assignee = maker |
 | [US870307](../patents/US870307.md) | 1907 | McCool, William A. | Ribbon-Feed Mechanism for Type-Writers | low | inventor = designer; patent 1907, machine 1903 |
 
+## Elsewhere on the web
+
+- [McCool Typewriter](https://www.antiquetypewriters.com/typewriter/mccool-typewriter/), Martin Howard Collection, antiquetypewriters.com
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 498 (M037)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n498)

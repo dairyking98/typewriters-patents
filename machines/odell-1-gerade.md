@@ -48,6 +48,10 @@ tags: ["machine"]
 
 [Odell 1 A (Rund) (1888)](../machines/odell-1-a-rund.md), [Odell 1 B (1888)](../machines/odell-1-b.md), [Odell 2 (1891)](../machines/odell-2.md), [Odell 3 (1894)](../machines/odell-3.md), [Odell 4 (1904)](../machines/odell-4.md)
 
+## Elsewhere on the web
+
+- [Odell 1 Typewriter](https://www.antiquetypewriters.com/typewriter/odell-1-typewriter/), Martin Howard Collection, antiquetypewriters.com
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 576 (O008)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n576)

@@ -38,6 +38,10 @@ None linked yet.
 
 [Burroughs (B) (1931)](../machines/burroughs-b.md)
 
+## Elsewhere on the web
+
+- [BURROUGHS Standard typewriter:  ETCetera Co-Op Feature!](http://www.willdavis.org/Burroughs.html), Will Davis, willdavis.org
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 132](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n132)

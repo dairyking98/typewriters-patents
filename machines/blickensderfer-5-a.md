@@ -69,7 +69,9 @@ tags: ["machine"]
 
 ## Elsewhere on the web
 
-- On the maker: [Blickensderfer Nr. 5](http://www.hquast.de/Einzelne/Blickensderfer_Nr5.htm) (Hartmut Quast collection, hquast.de) · [Blickensderfer Nr. 7](http://www.hquast.de/Einzelne/Blickensderfer_Nr7.htm) (Hartmut Quast collection, hquast.de) · [Blickensderfer Nr. 6](http://www.hquast.de/Einzelne/Blickensderfer6.htm) (Hartmut Quast collection, hquast.de)
+- [Blickensderfer 5 - Creelman Brothers](https://www.antiquetypewriters.com/typewriter/creelman-brothers-blickensderfer-5-portable-typewriter/), Martin Howard Collection, antiquetypewriters.com
+- [Blickensderfer Nr. 5](http://www.hquast.de/Einzelne/Blickensderfer_Nr5.htm), Hartmut Quast collection, hquast.de
+- More on the maker: [Blickensderfer Nr. 7](http://www.hquast.de/Einzelne/Blickensderfer_Nr7.htm) (Hartmut Quast collection, hquast.de) · [Blickensderfer Nr. 6](http://www.hquast.de/Einzelne/Blickensderfer6.htm) (Hartmut Quast collection, hquast.de)
 
 ## Sources
 

@@ -40,6 +40,10 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US464868](../patents/US464868.md) | 1891 | Hearn, Michael; Donne, Morgan | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1891, machine 1892; both typebar |
 
+## Elsewhere on the web
+
+- [Norths Typewriter](https://www.antiquetypewriters.com/typewriter/norths-typewriter/), Martin Howard Collection, antiquetypewriters.com
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 572](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n572)

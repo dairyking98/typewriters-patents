@@ -44,7 +44,9 @@ None linked yet.
 
 ## Elsewhere on the web
 
-- On the maker: [Royal Portable](https://www.typewriters.ch/collection-2/royal/royal-portable/) (typewriters.ch)
+- [The ROYAL Safari (Portable) - Serial No. SA5447240](http://www.sljohnson.net/typewriter/royal/Royal-SA-5447240.html), S. L. Johnson Typewriter Page, sljohnson.net
+- [portable_typewriter_royal](http://www.portabletypewriters.co.uk/portable_typewriters_royal.htm), The Portable Typewriter Website, portabletypewriters.co.uk
+- [Royal Portable](https://www.typewriters.ch/collection-2/royal/royal-portable/), typewriters.ch
 
 ## Sources
 

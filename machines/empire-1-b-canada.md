@@ -54,7 +54,8 @@ tags: ["machine"]
 
 ## Elsewhere on the web
 
-- On the maker: [Empire Schreibmaschinen](https://www.typewriters.ch/collection-2/empire/) (typewriters.ch) · [Empire typewriter](https://www.typewriters.ch/collection-2/empire/empire-typewriter/) (typewriters.ch) · [Empire Junior](https://www.typewriters.ch/collection-2/hermes/hermes-2000/empire-junior/) (typewriters.ch)
+- [Empire 1 Typewriter](https://www.antiquetypewriters.com/typewriter/empire-1-typewriter/), Martin Howard Collection, antiquetypewriters.com
+- More on the maker: [Empire Schreibmaschinen](https://www.typewriters.ch/collection-2/empire/) (typewriters.ch) · [Empire typewriter](https://www.typewriters.ch/collection-2/empire/empire-typewriter/) (typewriters.ch) · [Empire Junior](https://www.typewriters.ch/collection-2/hermes/hermes-2000/empire-junior/) (typewriters.ch)
 
 ## Sources
 

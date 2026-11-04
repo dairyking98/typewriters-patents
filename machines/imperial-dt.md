@@ -44,7 +44,14 @@ tags: ["machine"]
 
 ## Elsewhere on the web
 
-- On the maker: [Imperial Portabel](http://www.hquast.de/Einzelne/Imperial_Portabel.htm) (Hartmut Quast collection, hquast.de) · [Imperial Standaed Modell D](http://www.hquast.de/Einzelne/Imperial_Modell_D.htm) (Hartmut Quast collection, hquast.de) · [Imperial](http://www.hquast.de/Einzelne/Imperial.htm) (Hartmut Quast collection, hquast.de)
+- [portable_typewriter_imperial](http://www.portabletypewriters.co.uk/portable_typewriters_imperial.htm), The Portable Typewriter Website, portabletypewriters.co.uk
+- [Imperial Portabel](http://www.hquast.de/Einzelne/Imperial_Portabel.htm), Hartmut Quast collection, hquast.de
+- [Imperial Standaed Modell D](http://www.hquast.de/Einzelne/Imperial_Modell_D.htm), Hartmut Quast collection, hquast.de
+- [Imperial](http://www.hquast.de/Einzelne/Imperial.htm), Hartmut Quast collection, hquast.de
+- [Imperial D](http://www.hquast.de/Einzelne/Imperial_D_2.htm), Hartmut Quast collection, hquast.de
+- [Imperial Schreibmaschinen](https://www.typewriters.ch/collection-2/imperial/), typewriters.ch
+- [Imperial Portable typewriter](https://www.typewriters.ch/collection-2/imperial/imperial-portable-typewriter/), typewriters.ch
+- [Imperial Kinderschreibmaschine](https://www.typewriters.ch/collection-2/kinderschreibmaschinen-2/imperial-toy-typewriter/), typewriters.ch
 
 ## Sources
 

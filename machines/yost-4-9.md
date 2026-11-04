@@ -76,7 +76,8 @@ tags: ["machine"]
 
 ## Elsewhere on the web
 
-- On the maker: [Yost New Modell](http://www.hquast.de/Einzelne/Yost_New_Modell.htm) (Hartmut Quast collection, hquast.de) · [Yost Nr. 20](http://www.hquast.de/Einzelne/Yost_Nr20.htm) (Hartmut Quast collection, hquast.de)
+- [Yost 4 Typewriter](https://www.antiquetypewriters.com/typewriter/yost-4-typewriter/), Martin Howard Collection, antiquetypewriters.com
+- More on the maker: [Yost New Modell](http://www.hquast.de/Einzelne/Yost_New_Modell.htm) (Hartmut Quast collection, hquast.de) · [Yost Nr. 20](http://www.hquast.de/Einzelne/Yost_Nr20.htm) (Hartmut Quast collection, hquast.de)
 
 ## Sources
 

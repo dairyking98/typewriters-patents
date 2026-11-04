@@ -38,6 +38,10 @@ tags: ["machine/index"]
 
 None linked yet.
 
+## Elsewhere on the web
+
+- [McLoughlin Brother's Typewriter](https://www.antiquetypewriters.com/typewriter/mcloughlin-brothers-typewriter/), Martin Howard Collection, antiquetypewriters.com
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 500 (M040)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n500)

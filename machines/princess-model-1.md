@@ -36,7 +36,8 @@ None linked yet.
 
 ## Elsewhere on the web
 
-- On the maker: [Princess 300](http://www.hquast.de/Einzelne/Princess300.htm) (Hartmut Quast collection, hquast.de) · [Princess Schreibmaschinen](https://www.typewriters.ch/collection-2/princess/) (typewriters.ch)
+- [Princess 300](http://www.hquast.de/Einzelne/Princess300.htm), Hartmut Quast collection, hquast.de
+- [Princess Schreibmaschinen](https://www.typewriters.ch/collection-2/princess/), typewriters.ch
 
 ## Sources
 

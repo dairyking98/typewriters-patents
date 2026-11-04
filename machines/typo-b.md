@@ -41,7 +41,9 @@ None linked yet.
 
 ## Elsewhere on the web
 
-- On the maker: [TYPO Schreibmaschinen](https://www.typewriters.ch/collection-2/typo-schreibmaschinen/) (typewriters.ch) · [Typo 360°](https://www.typewriters.ch/2017/01/typo-360/) (typewriters.ch)
+- [TYPO Typewriter](https://www.antiquetypewriters.com/typewriter/typo-typewriter/), Martin Howard Collection, antiquetypewriters.com
+- [TYPO Schreibmaschinen](https://www.typewriters.ch/collection-2/typo-schreibmaschinen/), typewriters.ch
+- More on the maker: [Typo 360°](https://www.typewriters.ch/2017/01/typo-360/) (typewriters.ch)
 
 ## Sources
 

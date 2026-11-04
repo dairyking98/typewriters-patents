@@ -42,6 +42,10 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US10995](../patents/US10995.md) | 1854 | Thomas, Robert S. | Typograph | medium | inventor = designer; patent 1854, machine 1854; both typebar |
 
+## Elsewhere on the web
+
+- [Pearl Typewriter](https://www.antiquetypewriters.com/typewriter/pearl-typewriter-2/), Martin Howard Collection, antiquetypewriters.com
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 632 (P020)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n632)

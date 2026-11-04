@@ -34,10 +34,6 @@ None linked yet.
 
 [Model 1 (original) (1903)](../machines/model-1-original.md), [Model 3 (1906)](../machines/model-3.md), [Model 4 (1907)](../machines/model-4.md)
 
-## Elsewhere on the web
-
-- [Smith Premier Model No. 2 - Serial N0. 33389](http://www.sljohnson.net/typewriter/smith-premier/SmithPremier33389.html), S. L. Johnson Typewriter Page, sljohnson.net
-
 ## Sources
 
 - Dingwerth, Geschichte vol. 3 (digest): Model 2

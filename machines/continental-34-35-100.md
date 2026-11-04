@@ -48,7 +48,8 @@ None linked yet.
 
 ## Elsewhere on the web
 
-- On the maker: [Continental](http://www.hquast.de/Einzelne/Continental.htm) (Hartmut Quast collection, hquast.de) · [Continental Breitwagen](http://www.hquast.de/Einzelne/Continental_Breitwagen.htm) (Hartmut Quast collection, hquast.de) · [Continental D](http://www.hquast.de/Einzelne/Contunental_D.htm) (Hartmut Quast collection, hquast.de)
+- [Continental Wanderer 35](http://www.hquast.de/Einzelne/Conti_Wanderer35.htm), Hartmut Quast collection, hquast.de
+- More on the maker: [Continental](http://www.hquast.de/Einzelne/Continental.htm) (Hartmut Quast collection, hquast.de) · [Continental Breitwagen](http://www.hquast.de/Einzelne/Continental_Breitwagen.htm) (Hartmut Quast collection, hquast.de) · [Continental D](http://www.hquast.de/Einzelne/Contunental_D.htm) (Hartmut Quast collection, hquast.de)
 
 ## Sources
 

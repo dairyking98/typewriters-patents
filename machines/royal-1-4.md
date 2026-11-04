@@ -130,7 +130,9 @@ tags: ["machine"]
 
 ## Elsewhere on the web
 
-- On the maker: [Royal](http://www.hquast.de/Einzelne/Royal.htm) (Hartmut Quast collection, hquast.de) · [Royal Standard Nr. 5](http://www.hquast.de/Einzelne/Royal_Standard5.htm) (Hartmut Quast collection, hquast.de) · [Royal Barlock Nr. 10](http://www.hquast.de/Einzelne/Royal_Barlock_Nr10.htm) (Hartmut Quast collection, hquast.de)
+- [Royal_1](http://www.portabletypewriters.co.uk/royal1.htm), The Portable Typewriter Website, portabletypewriters.co.uk
+- [Royal Standard 1](https://www.typewriters.ch/collection-2/royal/royal-standard-1/), typewriters.ch
+- More on the maker: [Royal](http://www.hquast.de/Einzelne/Royal.htm) (Hartmut Quast collection, hquast.de) · [Royal Standard Nr. 5](http://www.hquast.de/Einzelne/Royal_Standard5.htm) (Hartmut Quast collection, hquast.de) · [Royal Barlock Nr. 10](http://www.hquast.de/Einzelne/Royal_Barlock_Nr10.htm) (Hartmut Quast collection, hquast.de)
 
 ## Sources
 

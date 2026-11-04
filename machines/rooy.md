@@ -35,6 +35,10 @@ tags: ["machine"]
 
 None linked yet.
 
+## Elsewhere on the web
+
+- [Rooy Portable Typewriter](http://www.willdavis.org/Rooy1.html), Will Davis, willdavis.org
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 743](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n743)

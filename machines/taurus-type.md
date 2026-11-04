@@ -39,6 +39,10 @@ tags: ["machine/index"]
 
 None linked yet.
 
+## Elsewhere on the web
+
+- [Taurus Typewriter](https://www.antiquetypewriters.com/typewriter/taurus-typewriter/), Martin Howard Collection, antiquetypewriters.com
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 854 (T002)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n854)

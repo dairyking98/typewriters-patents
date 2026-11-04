@@ -44,7 +44,8 @@ None linked yet.
 
 ## Elsewhere on the web
 
-- On the maker: [L. C. Smith Schreibmaschinen](https://www.typewriters.ch/collection-2/l-c-smith-bros/) (typewriters.ch)
+- [The L.C. Smith Model No. 8 # 335198-8](http://www.sljohnson.net/typewriter/smith-bros/LCSmith335198-8.html), S. L. Johnson Typewriter Page, sljohnson.net
+- More on the maker: [L. C. Smith Schreibmaschinen](https://www.typewriters.ch/collection-2/l-c-smith-bros/) (typewriters.ch)
 
 ## Sources
 

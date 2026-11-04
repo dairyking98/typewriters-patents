@@ -52,6 +52,11 @@ tags: ["machine"]
 
 [Franklin 3, 4 (1892)](../machines/franklin-3-4.md), [Franklin 5, 6 (1896)](../machines/franklin-5-6.md), [Franklin 9, 10 (1904)](../machines/franklin-9-10.md)
 
+## Elsewhere on the web
+
+- [Franklin 2 Typewriter](https://www.antiquetypewriters.com/typewriter/franklin-2-typewriter/), Martin Howard Collection, antiquetypewriters.com
+- [Franklin 1 Typewriter](https://www.antiquetypewriters.com/typewriter/franklin-1-typewriter/), Martin Howard Collection, antiquetypewriters.com
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 297](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n297)
