@@ -1,9 +1,5 @@
 # Jarecki, Georg
 
-## Assigned to
-
-- [GEORG JARECKI DR](../companies/jarecki.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

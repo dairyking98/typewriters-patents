@@ -1,8 +1,8 @@
 # Kornhass, Hugo
 
-## Assigned to
+## Machine
 
-- [HUGO KORNHASS](../companies/hugo.md) (5)
+The patents are for parts and attachments, not a machine of their own. Kornhass patented split-top typewriter tables (1938-39); furniture, not a typewriter.
 
 ## Patents (5)
 

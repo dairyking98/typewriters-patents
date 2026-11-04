@@ -1,9 +1,5 @@
 # Koehler, Max
 
-## Assigned to
-
-- [MAX KOEHLER](../companies/koehler.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

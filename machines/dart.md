@@ -12,7 +12,7 @@ strike: "top strike"
 inking: "ink roller"
 shift: "none"
 characters: "41"
-patents: 0
+patents: 1
 tags: ["machine/index"]
 ---
 
@@ -36,9 +36,11 @@ tags: ["machine/index"]
 | Price when new | 45 marks |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (0)
+## Patents (1)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US441068](../patents/US441068.md) | 1890 | Hurlbut, Samuel C. | Type-Writing Machine | confirmed | Hurlbut, Samuel C's patent for this machine (collector sources, medium confidence) |
 
 ## Sources
 

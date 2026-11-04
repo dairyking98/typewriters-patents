@@ -36,11 +36,13 @@ tags: ["machine/index"]
 | Price when new | $2.50, 20 marks |
 | Rarity (Lexikon's scale) | 4-5 * |
 
-## Patents (1)
+## Patents (3)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US481855](../patents/US481855.md) | 1892 | English, Analdo M. | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1892 |
+| [US506581](../patents/US506581.md) | 1893 | Boyce, Lawrence D; Thompson, Joseph C | Ribbon-Attachment for Type-Writing Machines | low | inventor surname = designer; the only inventor of that surname in those years; patent 1893, machine 1892 |
+| [US621628](../patents/US621628.md) | 1899 | Becker, Philip; Thompson, William J | Type-Writer | low | inventor = designer; patent 1899, machine 1892; granted well after the machine |
 
 ## Same maker
 

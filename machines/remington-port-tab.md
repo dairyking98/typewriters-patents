@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "84"
-patents: 18
+patents: 22
 tags: ["machine"]
 ---
 
@@ -34,11 +34,13 @@ tags: ["machine"]
 | Price when new | 240 to 265 marks |
 | Rarity (Lexikon's scale) | 5 - 6 |
 
-## Patents (18)
+## Patents (31)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [US1087990](../patents/US1087990.md) | 1914 | Smith, George H. | Type-Writing Machine | high | inventor = designer (by a middle name); patent 1914, machine 1929; assignee = maker |
 | [US1096010](../patents/US1096010.md) | 1914 | Barr, John H. | Type-Writing Machine | high | inventor = designer; patent 1914, machine 1929; assignee = maker |
+| [US1096027](../patents/US1096027.md) | 1914 | Farnham, Stephen H; Smith, Arthur W; Phelps, Joseph | Type-Writing Machine | high | inventor = designer; patent 1914, machine 1929; assignee = maker |
 | [US1106898](../patents/US1106898.md) | 1914 | Smith, Arthur W. | Type-Writing Machine | high | inventor = designer; patent 1914, machine 1929; assignee = maker |
 | [US1110407](../patents/US1110407.md) | 1914 | Smith, Arthur W. | Type-Writing Machine | high | inventor = designer; patent 1914, machine 1929; assignee = maker |
 | [US1110464](../patents/US1110464.md) | 1914 | Smith, Arthur W. | Type-Writing Machine | high | inventor = designer; patent 1914, machine 1929; assignee = maker |
@@ -49,6 +51,7 @@ tags: ["machine"]
 | [US1127932](../patents/US1127932.md) | 1915 | Smith, Arthur W. | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1929; assignee = maker |
 | [US1128571](../patents/US1128571.md) | 1915 | Barr, John H. | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1929; assignee = maker |
 | [US1130875](../patents/US1130875.md) | 1915 | Barr, John H. | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1929; assignee = maker |
+| [US1131828](../patents/US1131828.md) | 1915 | Farnham, Stephen H; Smith, Arthur W; Phelps, Joseph | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1929; assignee = maker |
 | [US1132743](../patents/US1132743.md) | 1915 | Smith, Arthur W. | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1929; assignee = maker |
 | [US1147821](../patents/US1147821.md) | 1915 | Smith, Arthur W. | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1929; assignee = maker |
 | [US1147902](../patents/US1147902.md) | 1915 | Smith, Arthur W. | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1929; assignee = maker |
@@ -56,6 +59,16 @@ tags: ["machine"]
 | [US1153668](../patents/US1153668.md) | 1915 | Barr, John H. | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1929; assignee = maker |
 | [US1161541](../patents/US1161541.md) | 1915 | Smith, Arthur W. | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1929; assignee = maker; both typebar |
 | [US1161542](../patents/US1161542.md) | 1915 | Smith, Arthur W. | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1929; assignee = maker |
+| [US1164056](../patents/US1164056.md) | 1915 | Barr, John H; Barney, Edwin E | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1929; assignee = maker; both typebar |
+| [US1107372](../patents/US1107372.md) | 1914 | Smith, Jesse A. B. | Type-Writing Machine | low | inventor = designer (by a middle name); patent 1914, machine 1929 |
+| [US1110513](../patents/US1110513.md) | 1914 | Smith, Jabez M. | Type-Writer | low | inventor = designer (by a middle name); patent 1914, machine 1929 |
+| [US1132055](../patents/US1132055.md) | 1915 | Wernery, Lester A; Smith, John A | Type-Writing Machine | low | inventor = designer (by a middle name); patent 1915, machine 1929 |
+| [US1133331](../patents/US1133331.md) | 1915 | Smith, Jesse A. B. | Carbon-Sheet | low | inventor = designer (by a middle name); patent 1915, machine 1929 |
+| [US1149794](../patents/US1149794.md) | 1915 | Smith, Jesse A. B. | Type-Writing Machine | low | inventor = designer (by a middle name); patent 1915, machine 1929 |
+| [US1150827](../patents/US1150827.md) | 1915 | Smith, Jesse A. B. | Type-Writing Machine | low | inventor = designer (by a middle name); patent 1915, machine 1929 |
+| [US1152563](../patents/US1152563.md) | 1915 | Smith, Jesse A. B. | Type-Writing Machine | low | inventor = designer (by a middle name); patent 1915, machine 1929 |
+| [US1152856](../patents/US1152856.md) | 1915 | Smith, Jesse A. B. | Type-Writing Machine | low | inventor = designer (by a middle name); patent 1915, machine 1929 |
+| [US1160459](../patents/US1160459.md) | 1915 | Smith, Jesse A. B. | Type-Writing Machine | low | inventor = designer (by a middle name); patent 1915, machine 1929 |
 
 ## Same maker
 

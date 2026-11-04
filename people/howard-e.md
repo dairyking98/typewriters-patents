@@ -1,8 +1,10 @@
 # Howard, Ebenezer
 
-## Assigned to
+## Machine
 
-- [EBENEZER HOWARD](../companies/ebenezer.md) (1)
+Their machine was a shorthand writer (Phonotyp), outside this library's scope for now. Ebenezer Howard (later garden-city founder) patented variable-spacing typewriter ideas in 1884-87, then built the Phonotyp, a 96-key shorthand typewriter (about 1924); it never succeeded commercially and was dropped in the 1930s.
+
+Sources: [Oz Typewriter](https://oztypewriter.blogspot.com.au/2011/07/on-this-day-in-typewriter-history_27.html) · [UK National Archives](https://beta.nationalarchives.gov.uk/catalogue/id/292cb47c-c12d-4675-bd65-3c6d123b57b4)
 
 ## Patents (3)
 

@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1912 |
 | Maker | [Victor Typewr.Co](../companies/victor-typewr.md) |
-| Designer | [Campbell, J. A. Hagerström u. G. W](../people/campbell-j.md) |
+| Designer | [Hagerstrom, John A](../people/hagerstrom-j.md), [Campbell, George W](../people/campbell-g.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |
@@ -34,9 +34,22 @@ tags: ["machine"]
 | Price when new | 430 marks (D.-Tab.) |
 | Rarity (Lexikon's scale) | 4-5 _ |
 
-## Patents (0)
+## Patents (12)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US795192](../patents/US795192.md) | 1905 | Campbell, George W. | Ribbon Actuating and Shift Mechanism for Type-Writing Machines | low | inventor = designer; patent 1905, machine 1912 |
+| [US805839](../patents/US805839.md) | 1905 | Campbell, George W. | Antifriction Bearing | low | inventor = designer; patent 1905, machine 1912 |
+| [US810202](../patents/US810202.md) | 1906 | Hagerstrom, John A. | Type-Writing Machine | low | inventor = designer; patent 1906, machine 1912 |
+| [US811481](../patents/US811481.md) | 1906 | Campbell, George W. | Type-Writing Machine | low | inventor = designer; patent 1906, machine 1912 |
+| [US863356](../patents/US863356.md) | 1907 | Campbell, George W. | Type-Writer Attachment | low | inventor = designer; patent 1907, machine 1912 |
+| [US867243](../patents/US867243.md) | 1907 | Campbell, George W. | Tabulating Device for Type-Writers | low | inventor = designer; patent 1907, machine 1912 |
+| [US869347](../patents/US869347.md) | 1907 | Campbell, George W. | Platen-Shift Mechanism | low | inventor = designer; patent 1907, machine 1912 |
+| [US938480](../patents/US938480.md) | 1909 | Hagerstrom, John A. | Type-Writing Machine | low | inventor = designer; patent 1909, machine 1912 |
+| [USRE13649](../patents/USRE13649.md) | 1913 | Hagerstrom, John A. | Type-Writing Machine | low | inventor = designer; patent 1913, machine 1912 |
+| [US1114226](../patents/US1114226.md) | 1914 | Campbell, George W. | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1912 |
+| [US1114227](../patents/US1114227.md) | 1914 | Campbell, George W. | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1912 |
+| [US1126451](../patents/US1126451.md) | 1915 | Hagerstrom, John A. | Paper-Guiding Device for Type-Writing Machines | low | inventor = designer; patent 1915, machine 1912 |
 
 ## Same maker
 

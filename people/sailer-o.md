@@ -1,9 +1,5 @@
 # Sailer, Oscar
 
-## Assigned to
-
-- [OSCAR SAILER](../companies/sailer.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

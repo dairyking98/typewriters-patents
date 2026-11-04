@@ -1,6 +1,6 @@
 # Hübl, Franz
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Tip-Tip](../machines/tip-tip.md) (1936)
 

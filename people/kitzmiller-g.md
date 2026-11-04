@@ -1,14 +1,22 @@
 # Kitzmiller, George M
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Probably Electric Typewriter Company, Norfolk VA, judging by who the patents were assigned to.
+
+Sources: [Google Patents US770434](https://patents.google.com/patent/US770434A/en)
+
 ## Assigned to
 
-- [Electric Typewriter Comp. Inc](../companies/electric.md) (11)
+- [Electric Typewriter Comp. Inc](../companies/electric.md) (9)
+- [Electric Typewriter Comp. of Norfolk](../companies/electric-norfolk.md) (2)
 - [Wyckoff](../companies/wyckoff.md) (1)
 
-## Patents (14)
+## Patents (15)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
+| [US587587](../patents/US587587.md) | 1897-08-03 | Type-Writer Scale |  | 6.5 |
 | [US767945](../patents/US767945.md) | 1904-08-16 | Ring-Shifting Device for Type-Writing Machines |  | -7.4 |
 | [US767946](../patents/US767946.md) | 1904-08-16 | Type-Bar-Supporting Ring and Hanger for Type-Writing Machines | typebar | -2.8 |
 | [US768331](../patents/US768331.md) | 1904-08-23 | Scale and Pointer Mechanism for Type-Writing Machines |  | -7.8 |

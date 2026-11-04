@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | $75, 350 marks |
 | Rarity (Lexikon's scale) | 5-6 |
 
-## Patents (10)
+## Patents (12)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -48,6 +48,8 @@ tags: ["machine"]
 | [US481477](../patents/US481477.md) | 1892 | Daugherty, James D. | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1897 |
 | [US569092](../patents/US569092.md) | 1896 | Daugherty, James D. | Type-Writing-Machine Platen | low | inventor = designer; patent 1896, machine 1897 |
 | [US581574](../patents/US581574.md) | 1897 | Daugherty, James Denny | Type-Writing Machine | low | inventor = designer; patent 1897, machine 1897 |
+| [US718824](../patents/US718824.md) | 1903 | Daugherty, James Denny | Type-Writer-Ribbon Actuating Mechanism | low | inventor = designer; patent 1903, machine 1897; granted well after the machine |
+| [US781190](../patents/US781190.md) | 1905 | Daugherty, James D. | Line-Lock for Type-Writers | low | inventor = designer; patent 1905, machine 1897; granted well after the machine |
 
 ## Same maker
 

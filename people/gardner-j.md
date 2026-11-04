@@ -1,6 +1,6 @@
 # Gardner, John
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Gardner](../machines/gardner.md) (1890)
 

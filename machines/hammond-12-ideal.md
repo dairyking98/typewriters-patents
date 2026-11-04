@@ -11,7 +11,7 @@ carrier: "type shuttle"
 strike: "front strike"
 shift: "double shift"
 characters: "90"
-patents: 0
+patents: 1
 tags: ["machine"]
 ---
 
@@ -34,13 +34,15 @@ tags: ["machine"]
 | Price when new | 450 marks |
 | Rarity (Lexikon's scale) | 3-4 |
 
-## Patents (15)
+## Patents (18)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [US1041071](../patents/US1041071.md) | 1912 | Hammond, James B. | Tabulator for Type-Writers | high | inventor = designer; patent 1912, machine 1905; granted well after the machine; assignee = maker |
 | [US458260](../patents/US458260.md) | 1891 | Hammond, James B. | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1905; carrier differs (wheel vs plate) |
 | [US494742](../patents/US494742.md) | 1893 | Hammond, James B. | Type-Writing Machine | low | inventor = designer; patent 1893, machine 1905; carrier differs (wheel vs plate) |
 | [US501504](../patents/US501504.md) | 1893 | Hammond, James B. | Type-Writing Machine | low | inventor = designer; patent 1893, machine 1905; carrier differs (wheel vs plate) |
+| [US547397](../patents/US547397.md) | 1895 | Hammond, James B; Axelson, Carl O | Type-Writing Machine | low | inventor = designer; patent 1895, machine 1905 |
 | [US701563](../patents/US701563.md) | 1902 | Hammond, James B. | Adjustable Type-Writer Key | low | inventor = designer; patent 1902, machine 1905 |
 | [US780102](../patents/US780102.md) | 1905 | Hammond, James B. | Printing Mechanism for Type-Writers | low | inventor = designer; patent 1905, machine 1905; carrier differs (wheel vs plate) |
 | [US783432](../patents/US783432.md) | 1905 | Hammond, James B. | Carriage Mechanism forType-Writers | low | inventor = designer; patent 1905, machine 1905; carrier differs (wheel vs plate) |
@@ -53,6 +55,7 @@ tags: ["machine"]
 | [US846027](../patents/US846027.md) | 1907 | Hammond, James B. | Type-Writer | low | inventor = designer; patent 1907, machine 1905 |
 | [US846025](../patents/US846025.md) | 1907 | Hammond, James Bartlett | Sight Attachment for Type-Writers | low | inventor = designer; patent 1907, machine 1905 |
 | [US889227](../patents/US889227.md) | 1908 | Hammond, James Bartlett | Variable-Spacing Mechanism for Type-Writers | low | inventor = designer; patent 1908, machine 1905 |
+| [US1007098](../patents/US1007098.md) | 1911 | Hammond, James B. | Tabulating-Mechanism for Type-Writers | low | inventor = designer; patent 1911, machine 1905; granted well after the machine |
 
 ## Same maker
 

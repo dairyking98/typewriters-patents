@@ -12,7 +12,7 @@ strike: "top strike"
 inking: "ribbon"
 shift: "double shift"
 characters: "84"
-patents: 0
+patents: 1
 tags: ["machine"]
 ---
 
@@ -36,9 +36,11 @@ tags: ["machine"]
 | Price when new | $25, 150 marks |
 | Rarity (Lexikon's scale) | 6 |
 
-## Patents (0)
+## Patents (1)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US755545](../patents/US755545.md) | 1904 | Quentell, William P; Judge, Franklin | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1904, machine 1903; assignee = maker; both wheel |
 
 ## Same maker
 

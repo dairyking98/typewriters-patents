@@ -1,6 +1,6 @@
 # Sholes
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Remington 1](../machines/remington-1.md) (1877)
 - [Rem-Sho 10, 11](../machines/rem-sho-10-11.md) (1905)

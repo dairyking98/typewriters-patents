@@ -9,4 +9,4 @@
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
-| [DE836042](../patents/DE836042.md) | 1949-04-26 | W, Kuester & Co K G | typewriter |  |
+| [DE836042](../patents/DE836042.md) | 1949-04-26 |  | typewriter |  |

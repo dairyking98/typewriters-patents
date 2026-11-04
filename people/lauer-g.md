@@ -1,9 +1,5 @@
 # Lauer, Gustav
 
-## Assigned to
-
-- [GUSTAV LAUER](../companies/lauer.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

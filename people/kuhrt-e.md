@@ -2,7 +2,6 @@
 
 ## Assigned to
 
-- [Kührt & Riegelmann GmbH](../companies/kuhrt.md) (1)
 - [MAUSER WERKE AG](../companies/mauser.md) (1)
 
 ## Patents (2)

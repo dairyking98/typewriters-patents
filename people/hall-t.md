@@ -1,6 +1,6 @@
 # Hall, Thomas
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Century Index](../machines/century-index.md) (1889)
 - [Hall 1](../machines/hall-1.md) (1880)

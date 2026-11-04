@@ -1,6 +1,6 @@
 # Alisow, M. J
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Alisow](../machines/alisow.md) (1872)
 

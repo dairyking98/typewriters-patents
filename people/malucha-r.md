@@ -1,9 +1,5 @@
 # Malucha, Robert
 
-## Assigned to
-
-- [ROBERT MALUCHA](../companies/malucha.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

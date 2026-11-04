@@ -34,11 +34,12 @@ tags: ["machine"]
 | Price when new | $50, 252 marks |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (2)
+## Patents (3)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US345836](../patents/US345836.md) | 1886 | Fitch, Eugene | Type-Writing Machine | medium | inventor = designer; patent 1886, machine 1888; both typebar |
+| [US570389](../patents/US570389.md) | 1896 | Fitch, Eugene | Type-Writing Machine | medium | inventor = designer; patent 1896, machine 1888; granted well after the machine; both typebar |
 | [US366577](../patents/US366577.md) | 1887 | Fitch, Eugene | Type-Writing Machine | low | inventor = designer; patent 1887, machine 1888 |
 
 ## Sources

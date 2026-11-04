@@ -1,5 +1,9 @@
 # Radermacher, August
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Printing mechanisms for cash registers (1929-32), not typewriters.
+
 ## Assigned to
 
 - [FRIED KRUPP AKT GES](../companies/fried.md) (4)

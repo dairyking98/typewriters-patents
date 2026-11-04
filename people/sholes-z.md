@@ -1,6 +1,6 @@
 # Sholes, Zalmon G
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Rem-Sho 1](../machines/rem-sho-1.md) (1896)
 - [Rem-Sho 2](../machines/rem-sho-2.md) (1897)
@@ -16,10 +16,10 @@
 - [Remington Typewriter Comp](../companies/remington.md) (8)
 - [Union Typewriter Comp](../companies/union.md) (5)
 - [Sholes Standard Typewriter Comp](../companies/sholes.md) (4)
+- [Lawrence Manufacturing Comp. Ltd](../companies/lawrence.md) (2)
 - [Zalmon G. Sholes Typewriter Comp](../companies/zalmon.md) (1)
-- [Lawrence Manufacturing Comp. Ltd](../companies/lawrence.md) (1)
 
-## Patents (21)
+## Patents (22)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -39,6 +39,7 @@
 | [US881350](../patents/US881350.md) | 1908-03-10 | Type-Writing Machine |  | -6.7 |
 | [US983941](../patents/US983941.md) | 1911-02-14 | Type-Writing Machine | typebar | 0.0 |
 | [US1029324](../patents/US1029324.md) | 1912-06-11 | Type-Writer | typebar | 0.0 |
+| [US1111868](../patents/US1111868.md) | 1914-09-29 | Type-Writer |  | 0.0 |
 | [US1112851](../patents/US1112851.md) | 1914-10-06 | Type-Writer |  | 0.0 |
 | [US1162194](../patents/US1162194.md) | 1915-11-30 | Type-Writing Machine | typebar | 0.0 |
 | [US1165546](../patents/US1165546.md) | 1915-12-28 | Ribbon-Shift for Type-Writers |  | 0.0 |

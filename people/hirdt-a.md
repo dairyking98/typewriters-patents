@@ -1,9 +1,5 @@
 # Hirdt, August
 
-## Assigned to
-
-- [August Hirdt](../companies/hirdt.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

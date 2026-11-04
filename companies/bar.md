@@ -7,8 +7,8 @@ Name variants: The Bar-Lock Typewriter Comp. Ltd; BAR LOCK TYPEWRITER COMPANY LT
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Bar-Lock 15](../machines/bar-lock-15.md) | 1911 | full keyboard (one key per character) | typebar | 32 |
-| [Bar-Lock 16, 17](../machines/bar-lock-16-17.md) | 1921 | QWERTY-type keyboard | typebar | 5 |
+| [Bar-Lock 15](../machines/bar-lock-15.md) | 1911 | full keyboard (one key per character) | typebar | 33 |
+| [Bar-Lock 16, 17](../machines/bar-lock-16-17.md) | 1921 | QWERTY-type keyboard | typebar | 6 |
 | [Bar-Let 1](../machines/bar-let-1.md) | 1930 | QWERTY-type keyboard | typebar | 0 |
 | [Bar-Lock Portable](../machines/bar-lock-portable.md) | 1930 | QWERTY-type keyboard | typebar | 4 |
 | [Bar-Lock 18](../machines/bar-lock-18.md) | 1932 | QWERTY-type keyboard | typebar | 2 |

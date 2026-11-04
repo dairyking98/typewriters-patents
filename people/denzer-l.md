@@ -1,9 +1,5 @@
 # Denzer, Ludwig
 
-## Assigned to
-
-- [Karl Ludwig Dipl Ing](../companies/ludwig.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

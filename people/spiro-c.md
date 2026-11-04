@@ -1,6 +1,6 @@
 # Spiro, Charles
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Bar-Lock 4, 5](../machines/bar-lock-4-5.md) (1893)
 - [Bar-Lock 6](../machines/bar-lock-6.md) (1896)
@@ -19,7 +19,7 @@
 - [Visigraph](../machines/visigraph.md) (1910)
 - [C.Spiro Manufactoring Co u.a machine, ?](../machines/c-spiro-manufactoring-co-u-a-x.md) (?)
 
-## Patents (66)
+## Patents (67)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -78,6 +78,7 @@
 | [US918790](../patents/US918790.md) | 1909-04-20 | Type-Bar Movement | typebar | 0.0 |
 | [US935280](../patents/US935280.md) | 1909-09-28 | Ribbon Shifting Mechanism |  | 0.0 |
 | [US953559](../patents/US953559.md) | 1910-03-29 | Type-Writer-Carriage Mechanism |  | 0.0 |
+| [US953560](../patents/US953560.md) | 1910-03-29 | Tabulating Mechanism for Type-Writers |  | -0.2 |
 | [US987761](../patents/US987761.md) | 1911-03-28 | Back-Spacing Mechanism |  | 0.0 |
 | [US987762](../patents/US987762.md) | 1911-03-28 | Type-Bar Mechanism | typebar | -0.5 |
 | [US987763](../patents/US987763.md) | 1911-03-28 | Line-Spacing Mechanism |  | 0.0 |

@@ -1,6 +1,6 @@
 # Felbel
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Monarch 1](../machines/monarch-1.md) (1904)
 - [Monarch 2](../machines/monarch-2.md) (1904)

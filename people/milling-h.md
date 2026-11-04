@@ -1,9 +1,5 @@
 # Milling, Hans
 
-## Assigned to
-
-- [HANS MILLING](../companies/milling.md) (4)
-
 ## Patents (4)
 
 | Patent | Date | Title | Carrier | Index score |

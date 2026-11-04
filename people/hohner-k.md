@@ -1,9 +1,5 @@
 # Hohner, Karl
 
-## Assigned to
-
-- [KARL HOHNER](../companies/hohner.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

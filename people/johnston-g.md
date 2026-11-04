@@ -1,5 +1,9 @@
 # Johnston, George W
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Assigned to
 
 - [Octavius Knight + Harry E. Knight](../companies/octavius.md) (2)

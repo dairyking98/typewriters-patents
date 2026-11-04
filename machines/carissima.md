@@ -22,7 +22,7 @@ tags: ["machine/index"]
 | | |
 |---|---|
 | Year | 1934 |
-| Designer | [Knaur-Hübel, Edgar Hoffmann Hersteller. Th](../people/knaur-hubel-e.md), [Denk](../people/denk.md), [Leipzig](../people/leipzig.md) |
+| Designer | [Knaur-Hübel, Edgar Hoffmann Th](../people/knaur-hubel-e.md), [Denk](../people/denk.md), [Leipzig](../people/leipzig.md) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | index |
 | Type carrier | type wheel |

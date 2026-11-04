@@ -23,7 +23,7 @@ tags: ["machine/index"]
 | | |
 |---|---|
 | Year | 1927 |
-| Maker | [Karl Dietrich](../companies/dietrich.md) |
+| Maker | Karl Dietrich |
 | Designer | [Dietrich, Karl](../people/dietrich-k.md) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | index |
@@ -36,15 +36,12 @@ tags: ["machine/index"]
 | Price when new | 42 marks |
 | Rarity (Lexikon's scale) | 8-9 |
 
-## Patents (1)
+## Patents (2)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [DE440774](../patents/DE440774.md) | 1927 | Dietrich, Karl | Type ruler typewriter | low | inventor = designer; patent 1927, machine 1927; assignee = maker; carrier differs (typebar vs individual) |
-
-## Same maker
-
-[Karli 2 Zweireihig (1928)](../machines/karli-2-zweireihig.md)
+| [DE440774](../patents/DE440774.md) | 1927 | Dietrich, Karl | Type ruler typewriter | low | inventor = designer; patent 1927, machine 1927; carrier differs (typebar vs individual) |
+| [DE596723](../patents/DE596723.md) | 1934 | Dietrich, Karl | Selbstkassierender, als Zusatzgeraet an Schreibmaschinen anbringbarer Sperrautomat | low | inventor = designer; patent 1934, machine 1927; granted well after the machine |
 
 ## Sources
 

@@ -34,9 +34,11 @@ tags: ["machine/index"]
 | Price when new | $2 |
 | Rarity (Lexikon's scale) | 8-9 |
 
-## Patents (0)
+## Patents (1)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US437959](../patents/US437959.md) | 1890 | Wynn, Arthur Ernest | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1890, machine 1887 |
 
 ## Elsewhere on the web
 

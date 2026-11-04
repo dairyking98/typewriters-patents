@@ -1,9 +1,5 @@
 # Berger, Richard
 
-## Assigned to
-
-- [RICHARD BERGER DR ING](../companies/berger.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

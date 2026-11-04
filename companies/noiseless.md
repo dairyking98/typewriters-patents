@@ -1,27 +1,27 @@
 # Noiseless Typewriter Comp
 
-Name variants: The Noiseless Typewriter Comp; Noiseless Typewriter Co; NOISELESS TYPEWRITER COMPANY I
+Name variants: The Noiseless Typewriter Comp; Noiseless Typewriter Co; NOISELESS TYPEWRITER COMPANY I; The Noiseless Typewriter Company
 
 
 ## Machines (4)
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Noiseless 1](../machines/noiseless-1.md) | 1915 | QWERTY-type keyboard |  | 12 |
+| [Noiseless 1](../machines/noiseless-1.md) | 1915 | QWERTY-type keyboard |  | 16 |
 | [Noiseless 4](../machines/noiseless-4.md) | 1917 | QWERTY-type keyboard |  | 0 |
 | [Noiseless Portable](../machines/noiseless-portable.md) | 1921 | QWERTY-type keyboard | typebar | 0 |
 | [Noiseless 5](../machines/noiseless-5.md) | 1923 | QWERTY-type keyboard |  | 0 |
 
 ## Inventors
 
-[Anderson, Nils H](../people/anderson-n.md) (14), [Ronchetti, Joseph Albert](../people/ronchetti-j.md) (12), [Lorenz, William A](../people/lorenz-w.md) (9), [Kidder, W. P](../people/kidder-w.md) (5), [Lorenz, Edward H](../people/lorenz-e.md) (4), [Kidder - Sponsel, Wellington P. - Charles W](../people/kidder-sponsel-w.md) (2), [Sponsel, Charles W](../people/sponsel-c.md) (2), [Small, William A](../people/small-w.md) (1), [Westin, Daniel Bror](../people/westin-d.md) (1), [Blair, Robert S](../people/blair-r.md) (1), [Bishop, Ernest B](../people/bishop-e.md) (1), [Clark, Edward L. C](../people/clark-e.md) (1)
+[Anderson, Nils H](../people/anderson-n.md) (14), [Ronchetti, Joseph Albert](../people/ronchetti-j.md) (12), [Lorenz, William A](../people/lorenz-w.md) (9), [Kidder, Wellington Parker](../people/kidder-w.md) (7), [Sponsel, Charles W](../people/sponsel-c.md) (4), [Lorenz, Edward H](../people/lorenz-e.md) (4), [Small, William A](../people/small-w.md) (1), [Westin, Daniel Bror](../people/westin-d.md) (1), [Blair, Robert S](../people/blair-r.md) (1), [Bishop, Ernest B](../people/bishop-e.md) (1), [Clark, Edward L. C](../people/clark-e.md) (1)
 
-## Patents assigned (55)
+## Patents assigned (57)
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
 | [US811800](../patents/US811800.md) | 1906-02-06 | Small, William A. | Roller for Type-Writers |  |
-| [US981657](../patents/US981657.md) | 1911-01-17 | Kidder - Sponsel, Wellington P. - Charles W. | Stop for Univaral Bars of Type-Writing Machines |  |
+| [US981657](../patents/US981657.md) | 1911-01-17 | Kidder, Wellington Parker; Sponsel, Charles W | Stop for Univaral Bars of Type-Writing Machines |  |
 | [US1013084](../patents/US1013084.md) | 1911-12-26 | Westin, Daniel Bror | Platen-Shifting Mechanism for Type-Writers | sliding bars |
 | [US1046205](../patents/US1046205.md) | 1912-12-03 | Lorenz, William A. | Type-Writing Machine | typebar |
 | [US1046229](../patents/US1046229.md) | 1912-12-03 | Sponsel, Charles W. | Type-Writing Machine | individual type |
@@ -36,7 +36,7 @@ Name variants: The Noiseless Typewriter Comp; Noiseless Typewriter Co; NOISELESS
 | [US1082537](../patents/US1082537.md) | 1913-12-30 | Lorenz, Edward H. | Type-Writing Machine |  |
 | [US1082538](../patents/US1082538.md) | 1913-12-30 | Lorenz, Edward H. | Type-Writing Machine | typebar |
 | [US1084385](../patents/US1084385.md) | 1914-01-13 | Anderson, Nils H. | Type-Writing Machine |  |
-| [US1084347](../patents/US1084347.md) | 1914-01-13 | Kidder - Sponsel, Wellington P. - Charles W. | Carriage-Shifting Mechanism for Type-Writing Machines | sliding bars |
+| [US1084347](../patents/US1084347.md) | 1914-01-13 | Kidder, Wellington Parker; Sponsel, Charles W | Carriage-Shifting Mechanism for Type-Writing Machines | sliding bars |
 | [US1094816](../patents/US1094816.md) | 1914-04-28 | Ronchetti, Joseph Albert | Type-Writing Machine | typebar |
 | [US1103158](../patents/US1103158.md) | 1914-07-14 | Ronchetti, Joseph Albert | Platen-Shifting Mechanism for Type-Writers | sliding bars |
 | [US1104359](../patents/US1104359.md) | 1914-07-21 | Kidder, Wellington Parker | Ribbon-Reversing Mechanism for Type-Writers |  |
@@ -73,5 +73,7 @@ Name variants: The Noiseless Typewriter Comp; Noiseless Typewriter Co; NOISELESS
 | [US1164622](../patents/US1164622.md) | 1915-12-21 | Anderson, Nils H. | Type-Writing Machine |  |
 | [US1164942](../patents/US1164942.md) | 1915-12-21 | Kidder, Wellington Parker | Type-Writing Machine |  |
 | [US1164945](../patents/US1164945.md) | 1915-12-21 | Lorenz, William A. | Type-Writing Machine |  |
+| [JP43117](../patents/JP43117.md) | 1921-12-21 |  | Typewriter |  |
+| [JP64651](../patents/JP64651.md) | 1921-12-22 |  | Frame-shifting mechanism in a typewriter |  |
 | [DE411804](../patents/DE411804.md) | 1925-04-04 |  | Type lever typewriter | typebar |
 | [DE442268](../patents/DE442268.md) | 1927-03-28 |  | typewriter |  |

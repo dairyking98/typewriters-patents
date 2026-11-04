@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | about $100 |
 | Rarity (Lexikon's scale) | 5-6* |
 
-## Patents (38)
+## Patents (41)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -68,6 +68,7 @@ tags: ["machine"]
 | [US902263](../patents/US902263.md) | 1908 | Spiro, Charles | Margin-Stop | low | inventor = designer; patent 1908, machine 1910 |
 | [US935280](../patents/US935280.md) | 1909 | Spiro, Charles | Ribbon Shifting Mechanism | low | inventor = designer; patent 1909, machine 1910 |
 | [US953559](../patents/US953559.md) | 1910 | Spiro, Charles | Type-Writer-Carriage Mechanism | low | inventor = designer; patent 1910, machine 1910 |
+| [US953560](../patents/US953560.md) | 1910 | Spiro, Charles; Spiro, Walter Jesse | Tabulating Mechanism for Type-Writers | low | inventor = designer; patent 1910, machine 1910 |
 | [US987761](../patents/US987761.md) | 1911 | Spiro, Charles | Back-Spacing Mechanism | low | inventor = designer; patent 1911, machine 1910 |
 | [US987763](../patents/US987763.md) | 1911 | Spiro, Charles | Line-Spacing Mechanism | low | inventor = designer; patent 1911, machine 1910 |
 | [US987764](../patents/US987764.md) | 1911 | Spiro, Charles | Platen-Shifting Mechanism | low | inventor = designer; patent 1911, machine 1910 |
@@ -76,6 +77,8 @@ tags: ["machine"]
 | [US987767](../patents/US987767.md) | 1911 | Spiro, Charles | Carriage Control Mechanism | low | inventor = designer; patent 1911, machine 1910 |
 | [US990917](../patents/US990917.md) | 1911 | Spiro, Charles | Ribbon Mechanism | low | inventor = designer; patent 1911, machine 1910 |
 | [US1072784](../patents/US1072784.md) | 1913 | Spiro, Charles | Type-Bar Action | low | inventor = designer; patent 1913, machine 1910 |
+| [US1151059](../patents/US1151059.md) | 1915 | Spiro, Charles | Platen-Release Mechanism | low | inventor = designer; patent 1915, machine 1910; granted well after the machine |
+| [US1160665](../patents/US1160665.md) | 1915 | Spiro, Charles | Stenographic Type-Writer | low | inventor = designer; patent 1915, machine 1910; granted well after the machine |
 
 ## Sources
 

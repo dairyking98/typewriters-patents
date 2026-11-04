@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | 18 £ 18s. |
 | Rarity (Lexikon's scale) | 8-9 |
 
-## Patents (8)
+## Patents (9)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -46,6 +46,7 @@ tags: ["machine"]
 | [US555443](../patents/US555443.md) | 1896 | Granville, Bernard | Type-Writing Machine | low | inventor = designer; patent 1896, machine 1896 |
 | [US570433](../patents/US570433.md) | 1896 | Granville, Bernard | Type-Writer | low | inventor = designer; patent 1896, machine 1896; carrier differs (individual vs typebar) |
 | [US652207](../patents/US652207.md) | 1900 | Granville, Bernard | Type-Writer | low | inventor = designer; patent 1900, machine 1896; carrier differs (individual vs typebar) |
+| [US672849](../patents/US672849.md) | 1901 | Granville, Bernard | Type-Writer | low | inventor = designer; patent 1901, machine 1896; granted well after the machine; carrier differs (individual vs typebar) |
 
 ## Elsewhere on the web
 

@@ -1,5 +1,11 @@
 # Moorrees, Herman P
 
+## Machine
+
+An engineer whose patents went into another maker's machines: [Remington 10](../machines/remington-10.md). Moorrees' tabulator and stop patents were assigned to the Union Typewriter Co, so they went into Remington models around 1908-09.
+
+Sources: [Patent assignee data](https://patents.google.com/patent/US876379)
+
 ## Assigned to
 
 - [Union Typewriter Comp](../companies/union.md) (3)

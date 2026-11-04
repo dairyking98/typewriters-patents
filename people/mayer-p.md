@@ -1,9 +1,5 @@
 # Mayer, Paul O
 
-## Assigned to
-
-- [Mayer Fritz](../companies/mayer.md) (1)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

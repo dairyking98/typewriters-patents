@@ -1,9 +1,5 @@
 # Melcher, Eduard
 
-## Assigned to
-
-- [EDUARD BERNEBURG](../companies/eduard.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,9 +1,5 @@
 # Johansson, Karl Albin Abraham
 
-## Assigned to
-
-- [KARL ALBIN ABRAHAM JOHANSSON](../companies/albin.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

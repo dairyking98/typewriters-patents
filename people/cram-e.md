@@ -1,5 +1,9 @@
 # Cram, Edwin B
 
+## Machine
+
+Their machine is in the library: [Cram](../machines/cram.md). His typewriter is already in the library as the Cram; his later patents were adding-machine attachments and typewriter parts.
+
 ## Assigned to
 
 - [New York Adding Typewriter Comp](../companies/new-york.md) (7)

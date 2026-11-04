@@ -1,5 +1,9 @@
 # McKinley, Carl
 
+## Machines designed
+
+- [Mc Kinley](../machines/mc-kinley.md) (1880)
+
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

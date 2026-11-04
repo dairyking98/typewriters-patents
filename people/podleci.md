@@ -1,6 +1,6 @@
 # Podleci
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Pettypet](../machines/pettypet.md) (1930)
 

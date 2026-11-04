@@ -1,6 +1,6 @@
 # Schapiro, A
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Schapiro](../machines/schapiro.md) (?)
 

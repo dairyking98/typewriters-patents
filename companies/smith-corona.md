@@ -7,7 +7,7 @@ Name variants: L C SMITH & CORONA TYPEWRITERS; L.C. Smith & Corona Typewr. Co; L
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Corona 4](../machines/corona-4.md) | 1924 | QWERTY-type keyboard | typebar | 36 |
+| [Corona 4](../machines/corona-4.md) | 1924 | QWERTY-type keyboard | typebar | 38 |
 | [L. C. Smith 8/10](../machines/l-c-smith-8-10.md) | 1928 | QWERTY-type keyboard | typebar | 0 |
 | [Corona Sterling](../machines/corona-sterling.md) | 1932 | QWERTY-type keyboard | typebar | 2 |
 | [Corona Silent](../machines/corona-silent.md) | 1934 | QWERTY-type keyboard | typebar | 0 |
@@ -31,7 +31,7 @@ Name variants: L C SMITH & CORONA TYPEWRITERS; L.C. Smith & Corona Typewr. Co; L
 | [DE642796](../patents/DE642796.md) | 1937-03-16 | Typewriters, L C Smith & Corona | Paper trolley switching device on typewriters or the like. |  |
 | [DE642795](../patents/DE642795.md) | 1937-03-18 | Typewriters, L C Smith & Corona | Papierwagenschaltvorrichtung an Schreibmaschinen o. dgl. |  |
 | [DE645558](../patents/DE645558.md) | 1937-05-29 | Typewriters, L C Smith & Corona | Typewriter in which the type levers are mounted in an inclined, low-lying &hellip; | typebar |
-| [DE666270](../patents/DE666270.md) | 1938-10-14 | W, Colon Glenn | Vorrichtung zur loesbaren Befestigung einer Schreibmaschine o. dgl. an einer Unterlage |  |
+| [DE666270](../patents/DE666270.md) | 1938-10-14 |  | Vorrichtung zur loesbaren Befestigung einer Schreibmaschine o. dgl. an einer Unterlage |  |
 | [DE670149](../patents/DE670149.md) | 1939-01-12 | Gabrielson, Carl | Device for coloring ribbons for typewriters u. like |  |
 | [DE671886](../patents/DE671886.md) | 1939-02-15 | Typewriters, L C Smith & Corona | Line switching device on typewriters or the like. |  |
 | [DE673019](../patents/DE673019.md) | 1939-03-14 | Typewriters, L C Smith & Corona | Device for applying paint to a tape for typewriters or the like. |  |

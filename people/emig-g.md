@@ -1,13 +1,9 @@
 # Emig, Georg
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Gerda 1](../machines/gerda-1.md) (1919)
 - [Gerda 2](../machines/gerda-2.md) (1921)
-
-## Assigned to
-
-- [GEORG EMIG; WALTER OEHMKE](../companies/emig.md) (1)
 
 ## Patents (1)
 

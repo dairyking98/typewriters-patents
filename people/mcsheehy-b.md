@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [Stephen T. Smith + Henry H. Unz](../companies/stephen.md) (1)
+- [Stephen T. Williams & Staff Ltd](../companies/stephen-williams.md) (1)
 
 ## Patents (1)
 

@@ -3,7 +3,7 @@
 
 ## Inventors
 
-[Pegna, Raffaello La](../people/pegna-r.md) (1)
+[La Pegna, Raffaello](../people/la-pegna-r.md) (1)
 
 ## Patents assigned (1)
 

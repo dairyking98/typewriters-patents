@@ -1,5 +1,9 @@
 # Corr, James
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Assigned to
 
 - [Union Typewriter Comp](../companies/union.md) (2)

@@ -20,7 +20,7 @@ Name variants: Ibm Deutschland; IBM; IBM Deutschland Internationale Büro Maschi
 
 ## Inventors
 
-[Deutschland, Ibm](../people/deutschland-i.md) (23), [Tauschek, Gustav](../people/tauschek-g.md) (1), [&Hellip, Ibm Deutschland Internationale Büro Maschinen Gesellschaft M.B.H. Sindelfingen](../people/hellip-i.md) (1)
+[Tauschek, Gustav](../people/tauschek-g.md) (1)
 
 ## Patents assigned (41)
 
@@ -43,27 +43,27 @@ Name variants: Ibm Deutschland; IBM; IBM Deutschland Internationale Büro Maschi
 | [DE662019](../patents/DE662019.md) | 1938-07-02 |  | Kraftangetriebene Schreibmaschine |  |
 | [DE674247](../patents/DE674247.md) | 1939-04-13 |  | Druckende Tabellier- oder Geschaeftsmaschine |  |
 | [DE676015](../patents/DE676015.md) | 1939-05-24 |  | Typewriter system for the simultaneous production of scheme letters under &hellip; |  |
-| [DE923944](../patents/DE923944.md) | 1942-12-14 | Deutschland, Ibm | Paper tape circuit for printing punch card machines |  |
-| [DE920039](../patents/DE920039.md) | 1944-12-04 | Deutschland, Ibm | Scanning and printing device for card-controlled booking machines |  |
-| [DE974970](../patents/DE974970.md) | 1945-08-09 | Deutschland, Ibm | Program-controlled drive for forms to be labeled in alphabetical tabulating or &hellip; |  |
-| [DE965087](../patents/DE965087.md) | 1945-09-05 | Deutschland, Ibm | Arrangement for column-wise punching of payment cards |  |
-| [DE974314](../patents/DE974314.md) | 1945-12-21 | Deutschland, Ibm | Additional device for power-driven typewriters to automatically write down &hellip; |  |
-| [DE974383](../patents/DE974383.md) | 1946-01-24 | Deutschland, Ibm | Arrangement for the independent production of documents using a typewriter |  |
-| [DE1001518](../patents/DE1001518.md) | 1946-11-06 | Deutschland, Ibm | Printing device for point-by-point composition of signals or characters |  |
-| [DE1011190](../patents/DE1011190.md) | 1947-03-04 | Deutschland, Ibm | Form setup controlled by payment cards |  |
-| [DE846698](../patents/DE846698.md) | 1947-05-29 | Deutschland, Ibm | Device for guiding and aligning writing pads on writing rollers |  |
-| [DE968905](../patents/DE968905.md) | 1947-06-05 | Deutschland, Ibm | Type lever movement device for writing works of business machines | typebar |
-| [DE893653](../patents/DE893653.md) | 1947-06-25 | Deutschland, Ibm | Device for type basket switching for type lever writing units |  |
-| [DE907225](../patents/DE907225.md) | 1948-05-27 | Deutschland, Ibm | Arrangement for feeding two paper webs |  |
-| [DE940497](../patents/DE940497.md) | 1948-05-27 | Deutschland, Ibm | Feed and pre-plug device for printing business machines, especially for &hellip; |  |
-| [DE975956](../patents/DE975956.md) | 1948-07-08 | Deutschland, Ibm | Switching device on printing office machines with type lever gears, especially &hellip; |  |
-| [DE889699](../patents/DE889699.md) | 1948-09-20 | Deutschland, Ibm | Printing device for punched card machines, preferably card punching machines |  |
-| [DE839130](../patents/DE839130.md) | 1948-11-25 | Deutschland, Ibm | Printing unit for machines controlled by punch cards | wheel / cylinder (face on periphery) |
-| [DE892079](../patents/DE892079.md) | 1949-02-06 | &Hellip, Ibm Deutschland Internationale Büro Maschinen Gesellschaft M.B.H. Sindelfingen | Process for the tested punching of punch cards |  |
-| [DE857450](../patents/DE857450.md) | 1949-02-23 | Deutschland, Ibm | Ribbon transport and switching device, preferably for evaluation or printing &hellip; |  |
-| [DE871085](../patents/DE871085.md) | 1949-03-01 | Deutschland, Ibm | Arrangement for setting the printing device on business machines | wheel / cylinder (face on periphery) |
-| [DE850300](../patents/DE850300.md) | 1949-06-26 | Deutschland, Ibm | Edge limiting device on typewriters and similar machines |  |
-| [DE867760](../patents/DE867760.md) | 1949-08-02 | Deutschland, Ibm | Printing device for calculating and accounting machines | wheel / cylinder (face on periphery) |
-| [DE842796](../patents/DE842796.md) | 1949-08-19 | Deutschland, Ibm | Automatic ribbon reversal device for writing and printing units |  |
-| [DE898304](../patents/DE898304.md) | 1950-08-19 | Deutschland, Ibm | Printing device controlled by recording media or keys |  |
-| [DE904537](../patents/DE904537.md) | 1950-12-28 | Deutschland, Ibm | Shorthand typewriter with keys grouped together |  |
+| [DE923944](../patents/DE923944.md) | 1942-12-14 |  | Paper tape circuit for printing punch card machines |  |
+| [DE920039](../patents/DE920039.md) | 1944-12-04 |  | Scanning and printing device for card-controlled booking machines |  |
+| [DE974970](../patents/DE974970.md) | 1945-08-09 |  | Program-controlled drive for forms to be labeled in alphabetical tabulating or &hellip; |  |
+| [DE965087](../patents/DE965087.md) | 1945-09-05 |  | Arrangement for column-wise punching of payment cards |  |
+| [DE974314](../patents/DE974314.md) | 1945-12-21 |  | Additional device for power-driven typewriters to automatically write down &hellip; |  |
+| [DE974383](../patents/DE974383.md) | 1946-01-24 |  | Arrangement for the independent production of documents using a typewriter |  |
+| [DE1001518](../patents/DE1001518.md) | 1946-11-06 |  | Printing device for point-by-point composition of signals or characters |  |
+| [DE1011190](../patents/DE1011190.md) | 1947-03-04 |  | Form setup controlled by payment cards |  |
+| [DE846698](../patents/DE846698.md) | 1947-05-29 |  | Device for guiding and aligning writing pads on writing rollers |  |
+| [DE968905](../patents/DE968905.md) | 1947-06-05 |  | Type lever movement device for writing works of business machines | typebar |
+| [DE893653](../patents/DE893653.md) | 1947-06-25 |  | Device for type basket switching for type lever writing units |  |
+| [DE907225](../patents/DE907225.md) | 1948-05-27 |  | Arrangement for feeding two paper webs |  |
+| [DE940497](../patents/DE940497.md) | 1948-05-27 |  | Feed and pre-plug device for printing business machines, especially for &hellip; |  |
+| [DE975956](../patents/DE975956.md) | 1948-07-08 |  | Switching device on printing office machines with type lever gears, especially &hellip; |  |
+| [DE889699](../patents/DE889699.md) | 1948-09-20 |  | Printing device for punched card machines, preferably card punching machines |  |
+| [DE839130](../patents/DE839130.md) | 1948-11-25 |  | Printing unit for machines controlled by punch cards | wheel / cylinder (face on periphery) |
+| [DE892079](../patents/DE892079.md) | 1949-02-06 |  | Process for the tested punching of punch cards |  |
+| [DE857450](../patents/DE857450.md) | 1949-02-23 |  | Ribbon transport and switching device, preferably for evaluation or printing &hellip; |  |
+| [DE871085](../patents/DE871085.md) | 1949-03-01 |  | Arrangement for setting the printing device on business machines | wheel / cylinder (face on periphery) |
+| [DE850300](../patents/DE850300.md) | 1949-06-26 |  | Edge limiting device on typewriters and similar machines |  |
+| [DE867760](../patents/DE867760.md) | 1949-08-02 |  | Printing device for calculating and accounting machines | wheel / cylinder (face on periphery) |
+| [DE842796](../patents/DE842796.md) | 1949-08-19 |  | Automatic ribbon reversal device for writing and printing units |  |
+| [DE898304](../patents/DE898304.md) | 1950-08-19 |  | Printing device controlled by recording media or keys |  |
+| [DE904537](../patents/DE904537.md) | 1950-12-28 |  | Shorthand typewriter with keys grouped together |  |

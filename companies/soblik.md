@@ -1,5 +1,13 @@
 # Soblik Schreibmaschinen Gesellschaft m. b. H
 
+Name variants: The Soblik Schreibmaschinen Gesellschaft m. b. H; Soblik Schreibmaschinen GmbH
+
+
+## Machines (1)
+
+| Machine | Year | Selection | Carrier | Patents linked |
+|---|---|---|---|---|
+| [Soblik Pneumatic](../machines/soblik-pneumatic.md) | 1912 |  | type wheel | 10 |
 
 ## Inventors
 

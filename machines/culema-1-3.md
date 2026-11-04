@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "double shift"
 characters: "90"
-patents: 0
+patents: 3
 tags: ["machine"]
 ---
 
@@ -34,9 +34,17 @@ tags: ["machine"]
 | Price when new | 240 / 300 marks |
 | Rarity (Lexikon's scale) | 5-6 |
 
-## Patents (0)
+## Patents (7)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [DE324221](../patents/DE324221.md) | 1920 |  | typewriter | confirmed | Geb, Lehmann's patent for this machine (collector sources, medium confidence) |
+| [DE359609](../patents/DE359609.md) | 1922 |  | typewriter | confirmed | Geb, Lehmann's patent for this machine (collector sources, medium confidence) |
+| [DE364328](../patents/DE364328.md) | 1922 |  | typewriter | confirmed | Geb, Lehmann's patent for this machine (collector sources, medium confidence) |
+| [DE390128](../patents/DE390128.md) | 1924 | Lehmann, Curt | Typewriter frame | low | inventor = designer; patent 1924, machine 1919; granted well after the machine |
+| [DE415101](../patents/DE415101.md) | 1925 | Lehmann, Curt | Key with interchangeable character button | low | inventor = designer; patent 1925, machine 1919; granted well after the machine |
+| [DE420859](../patents/DE420859.md) | 1925 | Lehmann, Curt | Typewriter with a foldable paper roll frame | low | inventor = designer; patent 1925, machine 1919; granted well after the machine |
+| [DE448334](../patents/DE448334.md) | 1927 | Lehmann, Curt | Typewriter with exchangeable type lever basket | low | inventor = designer; patent 1927, machine 1919; granted well after the machine |
 
 ## Sources
 

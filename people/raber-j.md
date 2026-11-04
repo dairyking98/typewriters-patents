@@ -1,5 +1,9 @@
 # Raber, Joseph
 
+## Machine
+
+An engineer whose patents went into another maker's machines.
+
 ## Assigned to
 
 - [Dalton Adding Machine Comp](../companies/dalton.md) (7)

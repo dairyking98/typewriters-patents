@@ -1,9 +1,5 @@
 # Knotz, Alois
 
-## Assigned to
-
-- [ALOIS KNOTZ](../companies/alois.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

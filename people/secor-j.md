@@ -1,6 +1,6 @@
 # Secor, Jerome B
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Secor 2](../machines/secor-2.md) (1908)
 

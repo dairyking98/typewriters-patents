@@ -1,5 +1,9 @@
 # Kauffman, William J
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Assigned to
 
 - [Kauffman Typewriter Comp](../companies/kauffman.md) (3)

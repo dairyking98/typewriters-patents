@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | about $100 |
 | Rarity (Lexikon's scale) | 6-7 |
 
-## Patents (36)
+## Patents (44)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -74,6 +74,14 @@ tags: ["machine"]
 | [US543112](../patents/US543112.md) | 1895 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1895, machine 1893 |
 | [US544599](../patents/US544599.md) | 1895 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1895, machine 1893 |
 | [US545637](../patents/US545637.md) | 1895 | Spiro, Charles | Teletyper | low | inventor = designer; patent 1895, machine 1893 |
+| [US619027](../patents/US619027.md) | 1899 | Spiro, Charles | Type-Writer-Ribbon Feed Mechanism | low | inventor = designer; patent 1899, machine 1893; granted well after the machine |
+| [US620808](../patents/US620808.md) | 1899 | Spiro, Charles | Type-Writer | low | inventor = designer; patent 1899, machine 1893; granted well after the machine |
+| [US631412](../patents/US631412.md) | 1899 | Spiro, Charles | Type-Bar Bracket | low | inventor = designer; patent 1899, machine 1893; granted well after the machine |
+| [US631413](../patents/US631413.md) | 1899 | Spiro, Charles | Ribbon-Feed Mechanism for Type-Writers | low | inventor = designer; patent 1899, machine 1893; granted well after the machine |
+| [US686158](../patents/US686158.md) | 1901 | Spiro, Charles | Type-Writer | low | inventor = designer; patent 1901, machine 1893; granted well after the machine |
+| [US676591](../patents/US676591.md) | 1901 | Spiro, Charles | Tabulating-Mechanism for Type-Writing Machines | low | inventor = designer; patent 1901, machine 1893; granted well after the machine |
+| [US681892](../patents/US681892.md) | 1901 | Spiro, Charles | Ribbon-Shifting Mechanism | low | inventor = designer; patent 1901, machine 1893; granted well after the machine |
+| [US687867](../patents/US687867.md) | 1901 | Spiro, Charles | Type-Bar-Shifting Mechanism | low | inventor = designer; patent 1901, machine 1893; granted well after the machine |
 
 ## Sources
 

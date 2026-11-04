@@ -1,8 +1,12 @@
 # Wolff, Robert
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Patents are for typewriter platens, carriage switching and type-lever tools, none for a whole machine.
+
 ## Assigned to
 
-- [ROBERT WOLFF DR](../companies/wolff.md) (7)
+- [WOLFF ROBERT](../companies/wolff.md) (1)
 
 ## Patents (8)
 

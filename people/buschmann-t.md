@@ -2,8 +2,7 @@
 
 ## Assigned to
 
-- [WANDERER WERKE VORM WINKLHOFER](../companies/wanderer.md) (12)
-- [Firm of  Peter Weil & Co](../companies/firm.md) (1)
+- [WANDERER WERKE VORM WINKLHOFER](../companies/wanderer.md) (13)
 
 ## Patents (13)
 

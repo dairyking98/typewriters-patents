@@ -1,5 +1,9 @@
 # Kennedy, James W
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Assigned to
 
 - [Kennedy Typewriter Comp](../companies/kennedy.md) (4)

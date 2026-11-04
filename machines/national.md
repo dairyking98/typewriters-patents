@@ -11,7 +11,7 @@ strike: "understrike (blind)"
 inking: "ribbon"
 shift: "double shift"
 characters: "81"
-patents: 4
+patents: 5
 tags: ["machine"]
 ---
 
@@ -31,7 +31,7 @@ tags: ["machine"]
 | Sales | very few |
 | Price when new | $60, 330 marks 7-8 6 |
 
-## Patents (5)
+## Patents (9)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -39,7 +39,11 @@ tags: ["machine"]
 | [US472836](../patents/US472836.md) | 1892 | Unz, Henry H. | Type-Writing Machine | high | inventor = designer; patent 1892, machine 1889; assignee = maker |
 | [US490235](../patents/US490235.md) | 1893 | Unz, Henry H. | Type-Writing Machine | high | inventor = designer; patent 1893, machine 1889; assignee = maker |
 | [US507189](../patents/US507189.md) | 1893 | Unz, Henry H. | Manifolding Device for Type-Writers | high | inventor = designer; patent 1893, machine 1889; assignee = maker |
+| [US560244](../patents/US560244.md) | 1896 | Unz, Henry H. | Type-Writing Machine | high | inventor = designer; patent 1896, machine 1889; granted well after the machine; assignee = maker |
 | [US400146](../patents/US400146.md) | 1889 | Unz, Henry H. | Type-Writing Machine | medium | inventor = designer; patent 1889, machine 1889; both typebar |
+| [US554099](../patents/US554099.md) | 1896 | Unz, Henry H. | Washer | medium | inventor = designer; patent 1896, machine 1889; granted well after the machine; both typebar |
+| [US569255](../patents/US569255.md) | 1896 | Unz, Henry H. | Type-Writing Machine | low | inventor = designer; patent 1896, machine 1889; granted well after the machine |
+| [US570522](../patents/US570522.md) | 1896 | Unz, Henry H. | Type-Writing Machine | low | inventor = designer; patent 1896, machine 1889; granted well after the machine |
 
 ## Elsewhere on the web
 

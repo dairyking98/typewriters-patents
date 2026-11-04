@@ -1,5 +1,9 @@
 # Barker, England J
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Patents (9)
 
 | Patent | Date | Title | Carrier | Index score |

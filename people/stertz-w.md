@@ -1,9 +1,5 @@
 # Stertz, Walter
 
-## Assigned to
-
-- [WALTER STERTZ](../companies/stertz.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

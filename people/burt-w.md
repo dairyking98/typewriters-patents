@@ -1,6 +1,6 @@
 # Burt, Wiliam A
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Burt](../machines/burt.md) (1829)
 

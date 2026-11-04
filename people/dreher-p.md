@@ -1,5 +1,9 @@
 # Dreher, Phillip Jacob
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own.
+
 ## Patents (6)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,6 +1,6 @@
 # Wheatstone, Charles
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Wheatstone](../machines/wheatstone.md) (1856)
 

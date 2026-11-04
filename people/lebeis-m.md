@@ -1,5 +1,9 @@
 # Lebeis, Martin
 
+## Machine
+
+No machine built to these patents is known.
+
 ## Assigned to
 
 - [MARTIN LEBEIS](../companies/martin.md) (5)

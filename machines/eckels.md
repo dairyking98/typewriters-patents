@@ -35,9 +35,13 @@ tags: ["machine"]
 | Sales | wahrscheinl. nicht Pre;'s |
 | Price when new | none listed |
 
-## Patents (0)
+## Patents (3)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US466490](../patents/US466490.md) | 1892 | Eckels, George M. | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1892, machine 1892 |
+| [US544571](../patents/US544571.md) | 1895 | Eckels, George M. | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1895, machine 1892 |
+| [US544572](../patents/US544572.md) | 1895 | Eckels, George M. | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1895, machine 1892 |
 
 ## Sources
 

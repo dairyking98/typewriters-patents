@@ -1,5 +1,9 @@
 # Toepper, Richard
 
+## Machine
+
+No machine built to these patents is known.
+
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

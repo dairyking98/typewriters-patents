@@ -21,7 +21,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1909 |
-| Maker | [Dt.-Am. Masch.- fabrik vorm. G. Krebs](../companies/dt.md) |
+| Maker | [Dt.-Am. Masch.- fabrik vorm. G. Krebs](../companies/dt-am-de.md) |
 | Designer | [Schliephack](../people/schliephack.md), [Herlt](../people/herlt.md) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | QWERTY-type keyboard |
@@ -34,13 +34,15 @@ tags: ["machine"]
 | Price when new | 40.- marks |
 | Rarity (Lexikon's scale) | 4 - 5 |
 
-## Patents (0)
+## Patents (1)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US698114](../patents/US698114.md) | 1902 | Herlt, Frank | Machine for Teaching Type-Writing | low | inventor surname = designer; the only inventor of that surname in those years; patent 1902, machine 1909 |
 
 ## Same maker
 
-[Kanzler 1 (1903)](../machines/kanzler-1.md), [Kanzler 2 (1904)](../machines/kanzler-2.md), [Dea 1 (1908)](../machines/dea-1.md), [Liliput Minima (1908)](../machines/liliput-minima.md), [Helios 1, 2 (1909)](../machines/helios-1-2.md), [Liliput Excelsior (1909)](../machines/liliput-excelsior.md), [Minerva 1 (1909)](../machines/minerva-1.md), [Triumph 1 (1910)](../machines/triumph-1.md), [Minerva 2 (1912)](../machines/minerva-2.md), [Minerva 3 (1913)](../machines/minerva-3.md), [Minerva 4 (1914)](../machines/minerva-4.md)
+[Dea 1 (1908)](../machines/dea-1.md)
 
 ## Sources
 

@@ -1,5 +1,9 @@
 # Armstrong, Frank H
 
+## Machine
+
+No machine built to these patents is known.
+
 ## Patents (9)
 
 | Patent | Date | Title | Carrier | Index score |

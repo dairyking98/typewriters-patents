@@ -2,8 +2,8 @@
 
 ## Assigned to
 
-- [MAXIMILIAN GRAFF](../companies/maximilian.md) (2)
 - [MARGARETE WEBER GEB ALBRECHT; OSWALD WEBER](../companies/margarete.md) (1)
+- [MAXIMILIAN CLAUSS ROHRWACHER; WOLFGANG FRITZ ROHRWACHER; MARGARETE RUTH ROHRWACHER](../companies/maximilian-clauss.md) (1)
 
 ## Patents (3)
 

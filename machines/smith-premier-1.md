@@ -32,10 +32,11 @@ tags: ["machine"]
 | Price when new | $100, 450 marks |
 | Rarity (Lexikon's scale) | 4-5 |
 
-## Patents (8)
+## Patents (11)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [US503735](../patents/US503735.md) | 1893 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1893, machine 1888; granted well after the machine; both typebar |
 | [US376180](../patents/US376180.md) | 1888 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1888, machine 1888 |
 | [US406873](../patents/US406873.md) | 1889 | Brown, Alexander T. | Cleaner for Type-Writing Machines | low | inventor = designer; patent 1889, machine 1888 |
 | [US411421](../patents/US411421.md) | 1889 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1889, machine 1888 |
@@ -44,6 +45,8 @@ tags: ["machine"]
 | [US436333](../patents/US436333.md) | 1890 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1890, machine 1888 |
 | [US445350](../patents/US445350.md) | 1891 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1888 |
 | [US465451](../patents/US465451.md) | 1891 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1888 |
+| [US503736](../patents/US503736.md) | 1893 | Brown, Alexander T. | Ribbon Mechanism for Type-Writing Machines | low | inventor = designer; patent 1893, machine 1888; granted well after the machine |
+| [US528142](../patents/US528142.md) | 1894 | Brown, Alexander T. | Type-Writer Inking-Ribbon | low | inventor = designer; patent 1894, machine 1888; granted well after the machine |
 
 ## Same maker
 

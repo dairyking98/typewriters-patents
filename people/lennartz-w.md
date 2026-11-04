@@ -1,8 +1,8 @@
 # Lennartz, Walter
 
-## Assigned to
+## Machine
 
-- [Walter Lennartz](../companies/lennartz.md) (5)
+The patents are for parts and attachments, not a machine of their own. Pads for holding carbon sheets and postcards in the typewriter (1942-49).
 
 ## Patents (5)
 

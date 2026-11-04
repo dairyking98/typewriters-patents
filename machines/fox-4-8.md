@@ -12,7 +12,7 @@ strike: "understrike (blind)"
 inking: "ribbon"
 shift: "single shift"
 characters: "88"
-patents: 1
+patents: 14
 tags: ["machine"]
 ---
 
@@ -33,13 +33,30 @@ tags: ["machine"]
 | Sales | sold well |
 | Price when new | $100, 450 marks |
 
-## Patents (3)
+## Patents (20)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [US614943](../patents/US614943.md) | 1898 | Fox, William R; Barrett, Glenn J | Type-Writing Machine | high | inventor = designer; patent 1898, machine 1902; assignee = maker; both typebar |
+| [US633827](../patents/US633827.md) | 1899 | Fox, William R; Barrett, Glenn J | Type-Writing Machine | high | inventor = designer; patent 1899, machine 1902; assignee = maker |
+| [US633826](../patents/US633826.md) | 1899 | Fox, William R; Barrett, Glenn J | Electrically-Operated Type-Writer | high | inventor = designer; patent 1899, machine 1902; assignee = maker; both typebar |
+| [US656785](../patents/US656785.md) | 1900 | Fox, William R; Barrett, Glenn J; Ray, Albert D | Type-Writing Machine | high | inventor = designer; patent 1900, machine 1902; assignee = maker |
+| [US672523](../patents/US672523.md) | 1901 | Fox, William R; Barrett, Glenn J | Type-Writer | high | inventor = designer; patent 1901, machine 1902; assignee = maker |
 | [US697430](../patents/US697430.md) | 1902 | Barrett, Glenn J. | Type-Writing Machine | high | inventor = designer; patent 1902, machine 1902; assignee = maker |
+| [US727340](../patents/US727340.md) | 1903 | Fox, William R; Barrett, Glenn J | Escapement Mechanism for Type-Writers | high | inventor = designer; patent 1903, machine 1902; assignee = maker |
+| [US771620](../patents/US771620.md) | 1904 | Fox, William R; Barrett, Glenn J | Type-Writing Machine | high | inventor = designer; patent 1904, machine 1902; assignee = maker |
+| [US775269](../patents/US775269.md) | 1904 | Fox, William R; Barrett, Glenn J | Carriage-Feed Mechanism for Type-Writers | high | inventor = designer; patent 1904, machine 1902; assignee = maker |
+| [US775270](../patents/US775270.md) | 1904 | Fox, William R; Barrett, Glenn J | Scale and Pointer Mechanism for Type-Writing Machines | high | inventor = designer; patent 1904, machine 1902; assignee = maker |
+| [US781197](../patents/US781197.md) | 1905 | Fox, William R; Barrett, Glenn J | Line-Spacing Mechanism for Type-Writing Machines | high | inventor = designer; patent 1905, machine 1902; assignee = maker |
+| [US793780](../patents/US793780.md) | 1905 | Fox, William R; Barrett, Glenn J | Paper-Feeding Mechanism for Type-Writers | high | inventor = designer; patent 1905, machine 1902; assignee = maker |
+| [US800733](../patents/US800733.md) | 1905 | Fox, William R; Barrett, Glenn J | Key-Lever for Type-Writers | high | inventor = designer; patent 1905, machine 1902; assignee = maker |
+| [US837554](../patents/US837554.md) | 1906 | Fox, William R; Barrett, Glenn J | Ribbon-Mechanism for Type-Writers | high | inventor = designer; patent 1906, machine 1902; assignee = maker |
+| [US670477](../patents/US670477.md) | 1901 | Fox, William R; Barrett, Glenn J | Type-Writing Machine | medium | inventor = designer; patent 1901, machine 1902; both typebar |
 | [US545035](../patents/US545035.md) | 1895 | Barrett, Glenn J. | Type-Writing Machine Attachment | low | inventor = designer; patent 1895, machine 1902 |
+| [US706749](../patents/US706749.md) | 1902 | Fox, William R; Barrett, Glenn J | Type-Writing Machine | low | inventor = designer; patent 1902, machine 1902 |
 | [US835494](../patents/US835494.md) | 1906 | Barrett, Glenn J. | Pointer for Type-Writers | low | inventor = designer; patent 1906, machine 1902 |
+| [US852427](../patents/US852427.md) | 1907 | Fox, William R; Barrett, Glenn J | Carriage-Stop Mechanism for Type-Writing Machines | low | inventor = designer; patent 1907, machine 1902; granted well after the machine |
+| [US902131](../patents/US902131.md) | 1908 | Barrett, Glenn J. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1902; granted well after the machine |
 
 ## Same maker
 

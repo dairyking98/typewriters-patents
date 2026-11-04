@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "double shift"
 characters: "90"
-patents: 0
+patents: 3
 tags: ["machine"]
 ---
 
@@ -34,10 +34,13 @@ tags: ["machine"]
 | Price when new | 240 / 300 marks |
 | Rarity (Lexikon's scale) | 6-7 |
 
-## Patents (4)
+## Patents (7)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [DE324221](../patents/DE324221.md) | 1920 |  | typewriter | confirmed | Geb, Lehmann's patent for this machine (collector sources, medium confidence) |
+| [DE359609](../patents/DE359609.md) | 1922 |  | typewriter | confirmed | Geb, Lehmann's patent for this machine (collector sources, medium confidence) |
+| [DE364328](../patents/DE364328.md) | 1922 |  | typewriter | confirmed | Geb, Lehmann's patent for this machine (collector sources, medium confidence) |
 | [DE390128](../patents/DE390128.md) | 1924 | Lehmann, Curt | Typewriter frame | low | inventor = designer; patent 1924, machine 1925 |
 | [DE415101](../patents/DE415101.md) | 1925 | Lehmann, Curt | Key with interchangeable character button | low | inventor = designer; patent 1925, machine 1925 |
 | [DE420859](../patents/DE420859.md) | 1925 | Lehmann, Curt | Typewriter with a foldable paper roll frame | low | inventor = designer; patent 1925, machine 1925 |

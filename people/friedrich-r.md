@@ -1,9 +1,5 @@
 # Friedrich, Richard
 
-## Assigned to
-
-- [RICHARD FRIEDRICH](../companies/richard.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,6 +1,6 @@
 # Oliver, Thomas
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Oliver 1](../machines/oliver-1.md) (1893)
 - [Oliver 3](../machines/oliver-3.md) (1902)

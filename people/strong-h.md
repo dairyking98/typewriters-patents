@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [Harold M. van Hoesen](../companies/harold.md) (1)
+- [HAROLD VEZEY STRONG; RADO HAGYI RISTIC](../companies/harold-vezey.md) (1)
 
 ## Patents (1)
 

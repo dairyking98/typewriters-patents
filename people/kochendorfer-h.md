@@ -1,6 +1,6 @@
 # Kochendörfer, H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Kochendörfer Elektric](../machines/kochendorfer-elektric.md) (1901)
 - [Imperial (Dt.)](../machines/imperial-dt.md) (1900)

@@ -1,9 +1,5 @@
 # Steinitz, Otto
 
-## Assigned to
-
-- [OTTO STEINITZ DR ING](../companies/steinitz.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

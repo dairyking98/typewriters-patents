@@ -1,9 +1,12 @@
 # Dudley, George W
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Alphabet attachments for adding machines, a book carriage and a tabulator (1897-1913), assigned to Numerograph.
+
 ## Assigned to
 
 - [Numerograph Manufacturing Comp](../companies/numerograph.md) (2)
-- [Oscar Woodward](../companies/woodward.md) (1)
 
 ## Patents (5)
 

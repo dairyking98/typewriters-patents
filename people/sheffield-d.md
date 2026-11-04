@@ -1,6 +1,6 @@
 # Sheffield, D. Z
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Chinese (A)](../machines/chinese-a.md) (1899)
 

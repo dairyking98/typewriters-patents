@@ -1,9 +1,5 @@
 # Gumprecht, William L
 
-## Assigned to
-
-- [Underwood Typewriter Comp](../companies/underwood.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

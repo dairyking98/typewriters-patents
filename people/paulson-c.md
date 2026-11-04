@@ -1,6 +1,6 @@
 # Paulson, Charles J
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Eagle](../machines/eagle.md) (1902)
 - [Sterling 1](../machines/sterling-1.md) (1905)
@@ -10,7 +10,7 @@
 
 - [Sterling Typewriter Comp](../companies/sterling.md) (2)
 
-## Patents (8)
+## Patents (9)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -22,3 +22,4 @@
 | [US872447](../patents/US872447.md) | 1907-12-03 | Ribbon-Shift for Type-Writers |  | 0.0 |
 | [US1025204](../patents/US1025204.md) | 1912-05-07 | Type-Writer |  | 0.0 |
 | [US1050997](../patents/US1050997.md) | 1913-01-21 | Ribbon Attachment fro Type-Writers |  | -20.0 |
+| [US1150382](../patents/US1150382.md) | 1915-08-17 | Type-Writing Machine | wheel / cylinder (face on periphery) | -0.4 |

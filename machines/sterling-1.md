@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "double shift"
 characters: "84"
-patents: 0
+patents: 2
 tags: ["machine"]
 ---
 
@@ -36,10 +36,12 @@ tags: ["machine"]
 | Price when new | about $50 |
 | Rarity (Lexikon's scale) | 8-9 |
 
-## Patents (6)
+## Patents (8)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [US1025204](../patents/US1025204.md) | 1912 | Paulson, Charles J. | Type-Writer | high | inventor = designer; patent 1912, machine 1905; granted well after the machine; assignee = maker |
+| [US1050997](../patents/US1050997.md) | 1913 | Paulson, Charles J. | Ribbon Attachment fro Type-Writers | high | inventor = designer; patent 1913, machine 1905; granted well after the machine; assignee = maker |
 | [US703082](../patents/US703082.md) | 1902 | Paulson, Charles J. | Type-Writer | low | inventor = designer; patent 1902, machine 1905 |
 | [US727552](../patents/US727552.md) | 1903 | Paulson, Charles J. | Type-Writer | low | inventor = designer; patent 1903, machine 1905; carrier differs (wheel vs plate) |
 | [US738234](../patents/US738234.md) | 1903 | Paulson, Charles J. | Type-Writer | low | inventor = designer; patent 1903, machine 1905 |

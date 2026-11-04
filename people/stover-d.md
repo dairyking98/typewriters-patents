@@ -1,5 +1,11 @@
 # Stover, Daniel C
 
+## Machine
+
+No machine built to these patents is known.
+
+Sources: [Google Patents US409073](https://patentimages.storage.googleapis.com/c9/d7/a7/3dd8e4a99ea242/US409073.pdf) · [Wikipedia D. C. Stover](https://en.wikipedia.org/wiki/D._C._Stover)
+
 ## Patents (4)
 
 | Patent | Date | Title | Carrier | Index score |

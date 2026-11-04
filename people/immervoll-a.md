@@ -1,8 +1,8 @@
 # Immervoll, Albert
 
-## Assigned to
+## Machine
 
-- [ALBERT IMMERVOLL](../companies/immervoll.md) (5)
+The patents are for parts and attachments, not a machine of their own. German patents 1922-23 for type-lever guide, carriage, decimal tab and ribbon switching; one covers a machine with switchable segment but no maker found.
 
 ## Patents (5)
 

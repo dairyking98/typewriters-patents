@@ -1,6 +1,6 @@
 # Donne
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [English](../machines/english.md) (1890)
 - [North](../machines/north.md) (1892)

@@ -1,9 +1,5 @@
 # Langenegger, Adolf
 
-## Assigned to
-
-- [ADOLF REISSER](../companies/adolf.md) (4)
-
 ## Patents (4)
 
 | Patent | Date | Title | Carrier | Index score |

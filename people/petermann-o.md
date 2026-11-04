@@ -1,6 +1,6 @@
 # Petermann, Otto
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Corona 3](../machines/corona-3.md) (1912)
 - [Corona 4](../machines/corona-4.md) (1924)
@@ -9,11 +9,10 @@
 
 ## Assigned to
 
-- [Corona Typewriter Comp. Inc](../companies/corona.md) (23)
-- [Standard Typewriter Comp](../companies/standard.md) (11)
-- [OTTO PETERMANN](../companies/petermann.md) (1)
+- [Corona Typewriter Comp. Inc](../companies/corona.md) (24)
+- [Standard Typewriter Comp](../companies/standard.md) (12)
 
-## Patents (36)
+## Patents (38)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -29,6 +28,7 @@
 | [US1087459](../patents/US1087459.md) | 1914-02-17 | Bar Mechanism for Type-Writing Machines | typebar | -0.6 |
 | [US1089345](../patents/US1089345.md) | 1914-03-03 | Type-Writing Machine |  | -1.3 |
 | [US1088924](../patents/US1088924.md) | 1914-03-03 | Carriage for Type-Writing Machines |  | -2.0 |
+| [US1094560](../patents/US1094560.md) | 1914-04-28 | Type-Writing Machine |  | -4.9 |
 | [US1113576](../patents/US1113576.md) | 1914-10-13 | Type-Writing Machine |  | -3.4 |
 | [US1116476](../patents/US1116476.md) | 1914-11-10 | Type-Writing Machine |  | 0.0 |
 | [US1121034](../patents/US1121034.md) | 1914-12-15 | Type-Writing Machine |  | -4.0 |
@@ -45,6 +45,7 @@
 | [US1121039](../patents/US1121039.md) | 1914-12-15 | Platen-Shift | sliding bars | -0.8 |
 | [US1121040](../patents/US1121040.md) | 1914-12-15 | Escapement Mechanism for Type-Writing Machines |  | -1.7 |
 | [US1121041](../patents/US1121041.md) | 1914-12-15 | Platen-Shift for Type-Writing Machines | sliding bars | -0.2 |
+| [US1130510](../patents/US1130510.md) | 1915-03-02 | Paper-Feed |  | 0.0 |
 | [US1137115](../patents/US1137115.md) | 1915-04-27 | Type-Writing Machine |  | 0.0 |
 | [US1140848](../patents/US1140848.md) | 1915-05-25 | Escapement Mechanism for Type-Writing Machines |  | -5.1 |
 | [US1144238](../patents/US1144238.md) | 1915-06-22 | Keyboard for Type-Writing Machines | typebar | -34.0 |

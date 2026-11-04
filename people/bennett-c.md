@@ -1,6 +1,6 @@
 # Bennett, Charles A
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Bennett](../machines/bennett.md) (1910)
 

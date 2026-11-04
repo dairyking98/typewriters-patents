@@ -1,6 +1,6 @@
 # Pellaton, G
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Pellaton](../machines/pellaton.md) (1932)
 

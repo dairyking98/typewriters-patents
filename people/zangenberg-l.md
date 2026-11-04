@@ -1,9 +1,5 @@
 # Zangenberg, Ludwig Walther
 
-## Assigned to
-
-- [Karl Ludwig Dipl Ing](../companies/ludwig.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

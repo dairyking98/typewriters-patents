@@ -1,6 +1,6 @@
 # Günther
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Gisela](../machines/gisela.md) (1921)
 

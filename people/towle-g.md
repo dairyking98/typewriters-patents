@@ -1,5 +1,9 @@
 # Towle, George C
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Assigned to
 
 - [Pope Manufacturing Comp](../companies/pope.md) (2)

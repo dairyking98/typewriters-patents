@@ -34,13 +34,15 @@ tags: ["machine"]
 | Price when new | about 550 marks |
 | Rarity (Lexikon's scale) | 7-8 |
 
-## Patents (18)
+## Patents (43)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US503735](../patents/US503735.md) | 1893 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1893, machine 1900; both typebar |
 | [US653905](../patents/US653905.md) | 1900 | Brown, Alexander T. | Type-Writing-Machine | medium | inventor = designer; patent 1900, machine 1900; both typebar |
 | [US777071](../patents/US777071.md) | 1904 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1904, machine 1900; both typebar |
+| [US903443](../patents/US903443.md) | 1908 | Brown, Alexander T; Barr, John H | Type-Writing Machine | medium | inventor = designer; patent 1908, machine 1900; granted well after the machine; both typebar |
+| [US907730](../patents/US907730.md) | 1908 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1908, machine 1900; granted well after the machine; both typebar |
 | [US376180](../patents/US376180.md) | 1888 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1888, machine 1900 |
 | [US406873](../patents/US406873.md) | 1889 | Brown, Alexander T. | Cleaner for Type-Writing Machines | low | inventor = designer; patent 1889, machine 1900 |
 | [US411421](../patents/US411421.md) | 1889 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1889, machine 1900 |
@@ -56,6 +58,29 @@ tags: ["machine"]
 | [US648100](../patents/US648100.md) | 1900 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1900, machine 1900 |
 | [USD33736](../patents/USD33736.md) | 1900 | Brown, Alexander T. | Design for a Type-Bar for Type-Writing Machines | low | inventor = designer; patent 1900, machine 1900 |
 | [US752883](../patents/US752883.md) | 1904 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1904, machine 1900 |
+| [US779407](../patents/US779407.md) | 1905 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1905, machine 1900; granted well after the machine |
+| [US783415](../patents/US783415.md) | 1905 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1905, machine 1900; granted well after the machine |
+| [US784380](../patents/US784380.md) | 1905 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1905, machine 1900; granted well after the machine |
+| [US789407](../patents/US789407.md) | 1905 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1905, machine 1900; granted well after the machine |
+| [US791670](../patents/US791670.md) | 1905 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1905, machine 1900; granted well after the machine |
+| [US794923](../patents/US794923.md) | 1905 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1905, machine 1900; granted well after the machine |
+| [US799627](../patents/US799627.md) | 1905 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1905, machine 1900; granted well after the machine |
+| [US808598](../patents/US808598.md) | 1905 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1905, machine 1900; granted well after the machine |
+| [US836858](../patents/US836858.md) | 1906 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1906, machine 1900; granted well after the machine |
+| [US837031](../patents/US837031.md) | 1906 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1906, machine 1900; granted well after the machine |
+| [US837032](../patents/US837032.md) | 1906 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1906, machine 1900; granted well after the machine |
+| [US849829](../patents/US849829.md) | 1907 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1907, machine 1900; granted well after the machine |
+| [US852374](../patents/US852374.md) | 1907 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1907, machine 1900; granted well after the machine |
+| [US855832](../patents/US855832.md) | 1907 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1907, machine 1900; granted well after the machine |
+| [US862536](../patents/US862536.md) | 1907 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1907, machine 1900; granted well after the machine |
+| [US862703](../patents/US862703.md) | 1907 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1907, machine 1900; granted well after the machine |
+| [US882993](../patents/US882993.md) | 1908 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1900; granted well after the machine |
+| [US885716](../patents/US885716.md) | 1908 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1900; granted well after the machine |
+| [US886759](../patents/US886759.md) | 1908 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1900; granted well after the machine |
+| [US887584](../patents/US887584.md) | 1908 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1900; granted well after the machine |
+| [US889102](../patents/US889102.md) | 1908 | Brown, Alexander T; Briggs, Arthur J | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1900; granted well after the machine |
+| [US903442](../patents/US903442.md) | 1908 | Brown, Alexander T; Tomlinson, Charles E | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1900; granted well after the machine |
+| [US903444](../patents/US903444.md) | 1908 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1900; granted well after the machine |
 
 ## Same maker
 

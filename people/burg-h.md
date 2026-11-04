@@ -1,8 +1,10 @@
 # Burg, Hubert
 
-## Assigned to
+## Machine
 
-- [HUBERT BURG](../companies/hubert.md) (6)
+No machine built to these patents is known.
+
+Sources: [Google Patents](https://patents.google.com/patent/AT25405B/de)
 
 ## Patents (10)
 

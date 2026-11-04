@@ -1,5 +1,11 @@
 # Arnold, Horace L
 
+## Machine
+
+No machine of theirs has been found yet.
+
+Sources: [Wikipedia Horace Lucian Arnold](https://en.wikipedia.org/wiki/Horace_Lucian_Arnold) · [Edison Papers](https://edisondigital.rutgers.edu/document/D8905AKK)
+
 ## Assigned to
 
 - [Union Typewriter Comp](../companies/union.md) (2)

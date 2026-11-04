@@ -1,5 +1,11 @@
 # Moore, Charles T
 
+## Machine
+
+No machine of theirs has been found yet. A possible lead: Moore type-writing machine (1895), not confirmed.
+
+Sources: [oz.Typewriter](https://oztypewriter.blogspot.ch/2013/01/on-this-day-in-typewriter-history_7117.html) · [circuitousroot](https://circuitousroot.com/artifice/letters/press/noncastcomp/moore/index.html)
+
 ## Assigned to
 
 - [Capital Type Writing Machine Comp](../companies/capital.md) (1)

@@ -1,9 +1,14 @@
-# Van Fleet, Fred
+# van Fleet, Fred
 
-## Patents (6)
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Seven patents 1890-96, six for type-cleaning brushes and devices plus one 1890 'Type-Writer' patent. Accessory inventor.
+
+## Patents (7)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
+| [US425589](../patents/US425589.md) | 1890-04-15 | Type-Writer |  | -0.6 |
 | [US447141](../patents/US447141.md) | 1891-02-24 | Type-Cleaning Brush for Type-Writing Machines |  | 0.0 |
 | [US450126](../patents/US450126.md) | 1891-04-07 | Type-Cleaning Brush for Type-Writing Machines |  | 0.0 |
 | [US457684](../patents/US457684.md) | 1891-08-11 | Type-Cleaning Brush for Type-Writing Machines |  | 0.0 |

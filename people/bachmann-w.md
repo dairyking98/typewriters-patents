@@ -1,9 +1,5 @@
 # Bachmann, Wilhelm
 
-## Assigned to
-
-- [WILHELM BACHMANN](../companies/bachmann.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,5 +1,11 @@
 # Oppenheim, James
 
+## Machine
+
+An engineer whose patents went into another maker's machines: [Remington 7](../machines/remington-7.md), [Remington 8](../machines/remington-8.md). Oppenheim's column-stop and type-cleaner patents went to Wyckoff, Seamans & Benedict and Union Typewriter (Remington).
+
+Sources: [Patent assignee data](https://patents.google.com/patent/US767429)
+
 ## Assigned to
 
 - [Wyckoff](../companies/wyckoff.md) (1)

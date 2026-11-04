@@ -1,9 +1,5 @@
 # Glatz, Paul Albert
 
-## Assigned to
-
-- [Paul Albert Glatz](../companies/glatz.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

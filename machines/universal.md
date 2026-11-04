@@ -21,7 +21,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1907 |
 | Maker | wahrscheinl. nicht fabrikmäßig prod |
-| Designer | [Müller, Dr. Frank](../people/muller-d.md) |
+| Designer | [Müller, Franz Josef](../people/muller-f.md) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | QWERTY-type keyboard |
 | Characters | 84+ 48 |
@@ -31,9 +31,11 @@ tags: ["machine"]
 | Sales | hardly any |
 | Rarity (Lexikon's scale) | X * |
 
-## Patents (0)
+## Patents (1)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US921270](../patents/US921270.md) | 1909 | Müller, Franz Josef | Type-Writer | low | inventor = designer; patent 1909, machine 1907 |
 
 ## Elsewhere on the web
 

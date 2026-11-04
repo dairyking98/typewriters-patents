@@ -1,9 +1,5 @@
 # Borel, Charles
 
-## Assigned to
-
-- [CHARLES BOREL](../companies/borel.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

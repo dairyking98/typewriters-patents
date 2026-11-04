@@ -1,5 +1,9 @@
 # Hedlund, John
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Escapement rack drive and platen-turning patents (1904).
+
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

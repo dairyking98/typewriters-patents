@@ -1,6 +1,6 @@
 # Roebuck, A. E
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Woodstock 3](../machines/woodstock-3.md) (1914)
 - [Woodstock 4](../machines/woodstock-4.md) (1915)

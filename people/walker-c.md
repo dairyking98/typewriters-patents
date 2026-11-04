@@ -1,6 +1,6 @@
 # Walker, Charles W
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Yost 15 - 19](../machines/yost-15-19.md) (1908)
 - [Yost 20](../machines/yost-20.md) (1912)

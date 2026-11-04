@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "type element"
-description: "Gardner (1890): a type-element typewriter by KARL LIPP, England, Germany, France. Type cylinder, 84 characters, front strike, double shift. Sales: very few. Price when new: 250 marks."
+description: "Gardner (1890): a type-element typewriter by Schreibm.fabrik Karl Lipp, England, Germany, France. Type cylinder, 84 characters, front strike, double shift. Sales: very few. Price when new: 250 marks."
 year: 1890
-maker: "KARL LIPP"
+maker: "Schreibm.fabrik Karl Lipp"
 country: "England, Germany, France"
 index_machine: false
 selection: "Ideal (DHIATENSOR) keyboard"
@@ -22,7 +22,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1890 |
-| Maker | [KARL LIPP](../companies/lipp.md) |
+| Maker | [Schreibm.fabrik Karl Lipp](../companies/lipp.md) |
 | Designer | [Gardner, John](../people/gardner-j.md) |
 | Country | [England](../countries/england.md), [Germany](../countries/germany.md), [France](../countries/france.md) |
 | Selection | Ideal (DHIATENSOR) keyboard |
@@ -34,13 +34,14 @@ tags: ["machine"]
 | Price when new | 250 marks |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (3)
+## Patents (4)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US463859](../patents/US463859.md) | 1891 | Gardner, John | Type-Writing Machine | medium | inventor = designer; patent 1891, machine 1890; both wheel |
 | [US463860](../patents/US463860.md) | 1891 | Gardner, John | Type-Writing Machine | medium | inventor = designer; patent 1891, machine 1890; both wheel |
 | [US505547](../patents/US505547.md) | 1893 | Gardner, John | Type-Writing Machine | medium | inventor = designer; patent 1893, machine 1890; both wheel |
+| [US537606](../patents/US537606.md) | 1895 | Gardner, John | Type-Writing Machine | medium | inventor = designer; patent 1895, machine 1890; granted well after the machine; both wheel |
 
 ## Elsewhere on the web
 

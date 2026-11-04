@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [HUGO KORNHASS](../companies/hugo.md) (1)
+- [E H HUGO JUNKERS DR ING](../companies/hugo-junkers.md) (1)
 
 ## Patents (1)
 

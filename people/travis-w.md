@@ -1,6 +1,6 @@
 # Travis, William H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Travis](../machines/travis.md) (1905)
 

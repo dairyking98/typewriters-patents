@@ -1,9 +1,5 @@
 # Schmitz, Carl
 
-## Assigned to
-
-- [CARL SCHMITZ; HEINRICH DUVE](../companies/schmitz.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

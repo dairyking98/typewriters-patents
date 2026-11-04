@@ -32,7 +32,7 @@ None linked yet.
 
 ## Same maker
 
-[Olympia Plurotyp (1933)](../machines/olympia-plurotyp.md), [Olympia Filia B (1936)](../machines/olympia-filia-b.md), [Olympia Plana (1939)](../machines/olympia-plana.md), [Orbis / Olympia-Orbis (Progreß) (1948)](../machines/orbis-olympia-orbis-progre.md), [SG 1 (1953)](../machines/sg-1.md), [SF (1956)](../machines/sf.md), [SGE 10/20/30, Monika (1959)](../machines/sge-10-20-30-monika.md), [SF Traveller, Traveller de Luxe (1971)](../machines/sf-traveller-traveller-de-luxe.md), [Professional (1988)](../machines/professional.md)
+[Olympia Plurotyp (1933)](../machines/olympia-plurotyp.md), [Olympia Filia B (1936)](../machines/olympia-filia-b.md), [Olympia Plana (1939)](../machines/olympia-plana.md), [Orbis / Olympia-Orbis (Progreß) (1948)](../machines/orbis-olympia-orbis-progress.md), [SG 1 (1953)](../machines/sg-1.md), [SF (1956)](../machines/sf.md), [SGE 10/20/30, Monika (1959)](../machines/sge-10-20-30-monika.md), [SF Traveller, Traveller de Luxe (1971)](../machines/sf-traveller-traveller-de-luxe.md), [Professional (1988)](../machines/professional.md)
 
 ## Sources
 

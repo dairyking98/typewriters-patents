@@ -1,6 +1,6 @@
 # Grützmann, Heinr
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Orga Standard](../machines/orga-standard.md) (1921)
 - [Triumph 1](../machines/triumph-1.md) (1910)

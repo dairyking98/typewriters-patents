@@ -1,6 +1,6 @@
 # Pastor, Matias
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Hogar](../machines/hogar.md) (1921)
 

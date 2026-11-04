@@ -1,8 +1,12 @@
 # Völker, Jean
 
+## Machine
+
+Their machine is in the library: [Hassia](../machines/hassia.md), [Torpedo 2](../machines/torpedo-2.md). Jean Voelker & Co of Neu-Isenburg made the Hassia (1907); Peter Weil bought it in 1906 and his later patents (1907-08) are assigned to Weil (Torpedo).
+
 ## Assigned to
 
-- [Firm of  Peter Weil & Co](../companies/firm.md) (3)
+- [Firm of  Peter Weil & Co](../companies/peter-weil.md) (3)
 
 ## Patents (3)
 

@@ -1,5 +1,11 @@
 # Dyett, Frank J
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own.
+
+Sources: [Google Patents US896283](https://patentimages.storage.googleapis.com/06/3f/00/00910d24892f73/US896283.pdf)
+
 ## Patents (6)
 
 | Patent | Date | Title | Carrier | Index score |

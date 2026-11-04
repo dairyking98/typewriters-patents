@@ -1,8 +1,12 @@
 # Sjoberg, Carl J.A
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Probably Garvin Machine Co, judging by who the patents were assigned to.
+
 ## Assigned to
 
-- [Garvin Machine Comp](../companies/garvin.md) (2)
+- [Garvin Machine Co](../companies/garvin.md) (2)
 
 ## Patents (2)
 

@@ -1,9 +1,5 @@
 # Loewe, Richard
 
-## Assigned to
-
-- [LOEWE & SCHMIEDEL; MOEBELFABRIK](../companies/loewe.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

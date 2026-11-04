@@ -1,9 +1,5 @@
 # Rose, Leonard Farra
 
-## Assigned to
-
-- [LEONARD FARRA ROSE](../companies/leonard.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

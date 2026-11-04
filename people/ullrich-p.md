@@ -1,9 +1,5 @@
 # Ullrich, Paul
 
-## Assigned to
-
-- [PAUL ULLRICH](../companies/ullrich.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

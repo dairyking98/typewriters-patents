@@ -1,6 +1,6 @@
 # Larson, Swante P
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Larson](../machines/larson.md) (1894)
 

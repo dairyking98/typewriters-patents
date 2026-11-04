@@ -1,5 +1,9 @@
 # Gathright, Josiah B
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Column skip-key patents (1890-91).
+
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

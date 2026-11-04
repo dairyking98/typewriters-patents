@@ -1,6 +1,6 @@
 # Grützmann, Paul
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Kanzler 1](../machines/kanzler-1.md) (1903)
 - [Kanzler 2](../machines/kanzler-2.md) (1904)

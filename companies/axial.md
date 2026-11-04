@@ -1,5 +1,13 @@
 # Axial Type Writer Company
 
+Name variants: The Axial Type Writer Company; Axial Type-Writer Co
+
+
+## Machines (1)
+
+| Machine | Year | Selection | Carrier | Patents linked |
+|---|---|---|---|---|
+| [Axial](../machines/axial.md) | 1887 | index | type wheel | 2 |
 
 ## Inventors
 

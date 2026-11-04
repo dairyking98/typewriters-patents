@@ -11,7 +11,7 @@ strike: "front strike"
 inking: "ink pad"
 shift: "none"
 characters: "3118"
-patents: 0
+patents: 3
 tags: ["machine/index"]
 ---
 
@@ -32,9 +32,13 @@ tags: ["machine/index"]
 | Sales | sold well |
 | Price when new | 100 D marks |
 
-## Patents (0)
+## Patents (3)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [JP34078](../patents/JP34078.md) | 1918 | Shimada, Minokichi | Shimada-type kanji printing machine | confirmed | Shimada, Minokichi's patent for this machine (collector sources, high confidence) |
+| [JP33067](../patents/JP33067.md) | 1918 | Shimada, Minokichi | Shimada-type kanji printing machine | confirmed | Shimada, Minokichi's patent for this machine (collector sources, high confidence) |
+| [JP55053](../patents/JP55053.md) | 1919 | Shimada, Minokichi | Shimada-type printing machine | confirmed | Shimada, Minokichi's patent for this machine (collector sources, high confidence) |
 
 ## Same maker
 

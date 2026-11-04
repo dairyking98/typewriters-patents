@@ -1,9 +1,5 @@
 # Wolff, Alfred
 
-## Assigned to
-
-- [ALFRED WALLENSTEIN](../companies/alfred.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

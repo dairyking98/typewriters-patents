@@ -1,5 +1,11 @@
 # Dean, Seward A
 
+## Machine
+
+No machine of theirs has been found yet. A possible lead: Book Typewriter (1892), not confirmed.
+
+Sources: [Antikeychop wanted page](https://antikeychop.com/thebooktypewriter)
+
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

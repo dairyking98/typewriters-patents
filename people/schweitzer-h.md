@@ -1,6 +1,6 @@
 # Schweitzer, Heinr
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Electric Germania](../machines/electric-germania.md) (1900)
 - [Regina 2](../machines/regina-2.md) (1904)

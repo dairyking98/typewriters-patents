@@ -1,9 +1,5 @@
 # Arondel, Maurice Leon
 
-## Assigned to
-
-- [MAURICE LEON ARONDEL](../companies/maurice.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

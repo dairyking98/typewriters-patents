@@ -1,6 +1,6 @@
 # Ravizza, Guiseppe
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Ravizza](../machines/ravizza.md) (1867)
 

@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "Princess Standard (1965): a typebar typewriter by GEORG KELLER, Germany. Typebar."
+description: "Princess Standard (1965): a typebar typewriter by Keller & Knappich GmbH, Germany. Typebar."
 year: 1965
-maker: "GEORG KELLER"
+maker: "Keller & Knappich GmbH"
 country: "Germany"
 index_machine: false
 carrier: "typebar"
@@ -18,7 +18,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1965 |
-| Maker | [GEORG KELLER](../companies/keller.md) |
+| Maker | [Keller & Knappich GmbH](../companies/keller.md) |
 | Country | [Germany](../countries/germany.md) |
 | Type carrier | typebar |
 

@@ -1,9 +1,5 @@
 # Mandler, Eugen
 
-## Assigned to
-
-- [EUGEN HALLER](../companies/eugen.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

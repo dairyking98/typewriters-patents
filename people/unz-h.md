@@ -1,6 +1,6 @@
 # Unz, Henry H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [National](../machines/national.md) (1889)
 

@@ -1,5 +1,11 @@
 # Paul, John W
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Probably Pittsburg Writing Machine Co / Union Typewriter, judging by who the patents were assigned to.
+
+Sources: [oztypewriter](https://oztypewriter.blogspot.com/2011/08/on-this-day-in-typewriter-history-lxxvi.html)
+
 ## Assigned to
 
 - [Pittsburg Writing Machine Co](../companies/pittsburg.md) (2)

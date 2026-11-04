@@ -1,5 +1,9 @@
 # Nickerson, Charles S
 
+## Machines designed
+
+- [Nickerson Automatic](../machines/nickerson-automatic.md) (1909)
+
 ## Assigned to
 
 - [Nickerson Typewriter Comp](../companies/nickerson.md) (4)

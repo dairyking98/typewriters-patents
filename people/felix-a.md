@@ -1,6 +1,6 @@
 # Felix, Auguste
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Rooy](../machines/rooy.md) (1936)
 

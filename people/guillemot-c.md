@@ -1,6 +1,6 @@
 # Guillemot, Charles
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Guillemot](../machines/guillemot.md) (1859)
 

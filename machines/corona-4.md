@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | $60 |
 | Rarity (Lexikon's scale) | 2 |
 
-## Patents (36)
+## Patents (38)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -55,6 +55,7 @@ tags: ["machine"]
 | [US1081145](../patents/US1081145.md) | 1913 | Petermann, Otto | Type-Writing Machine | low | inventor = designer; patent 1913, machine 1924 |
 | [US1089345](../patents/US1089345.md) | 1914 | Petermann, Otto | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1924 |
 | [US1088924](../patents/US1088924.md) | 1914 | Petermann, Otto | Carriage for Type-Writing Machines | low | inventor = designer; patent 1914, machine 1924 |
+| [US1094560](../patents/US1094560.md) | 1914 | Hazen, Marshman W; Petermann, Otto | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1924 |
 | [US1113576](../patents/US1113576.md) | 1914 | Petermann, Otto | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1924 |
 | [US1116476](../patents/US1116476.md) | 1914 | Petermann, Otto | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1924 |
 | [US1121034](../patents/US1121034.md) | 1914 | Petermann, Otto | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1924 |
@@ -67,6 +68,7 @@ tags: ["machine"]
 | [US1121033](../patents/US1121033.md) | 1914 | Petermann, Otto | Feed Mechanism for Type-Writing Machines | low | inventor = designer; patent 1914, machine 1924 |
 | [US1121038](../patents/US1121038.md) | 1914 | Petermann, Otto | Ribbon Mechanism for Type-Writing Machines | low | inventor = designer; patent 1914, machine 1924 |
 | [US1121040](../patents/US1121040.md) | 1914 | Petermann, Otto | Escapement Mechanism for Type-Writing Machines | low | inventor = designer; patent 1914, machine 1924 |
+| [US1130510](../patents/US1130510.md) | 1915 | Hazen, Marshman W; Petermann, Otto | Paper-Feed | low | inventor = designer; patent 1915, machine 1924 |
 | [US1137115](../patents/US1137115.md) | 1915 | Petermann, Otto | Type-Writing Machine | low | inventor = designer; patent 1915, machine 1924 |
 | [US1140848](../patents/US1140848.md) | 1915 | Petermann, Otto | Escapement Mechanism for Type-Writing Machines | low | inventor = designer; patent 1915, machine 1924 |
 | [US1162507](../patents/US1162507.md) | 1915 | Petermann, Otto | Carriage for Type-Writing Machines | low | inventor = designer; patent 1915, machine 1924 |

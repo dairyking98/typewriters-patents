@@ -1,9 +1,5 @@
 # Noltenius, Friedrich
 
-## Assigned to
-
-- [FRIEDRICH NOLTENIUS DR](../companies/noltenius.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

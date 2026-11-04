@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [GEORG GUENTHER](../companies/guenther.md) (1)
+- [GUENTHER WAGNER FA](../companies/guenther.md) (1)
 
 ## Patents (1)
 

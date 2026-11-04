@@ -1,6 +1,6 @@
 # Helm
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Model 1 / 2 (bronze), AEG 3](../machines/model-1-2-bronze-aeg-3.md) (1912)
 - [Electric Mignon](../machines/electric-mignon.md) (1914)

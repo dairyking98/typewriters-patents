@@ -1,9 +1,5 @@
 # Michelsen, Carl
 
-## Assigned to
-
-- [CARL MICHELSEN](../companies/michelsen.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

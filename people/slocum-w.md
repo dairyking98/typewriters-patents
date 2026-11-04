@@ -1,12 +1,12 @@
 # Slocum, William H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Slocum](../machines/slocum.md) (1879)
 
 ## Assigned to
 
-- [Percy Eaton + Margaret M. Slocum](../companies/percy.md) (1)
+- [Percy Eaton + Margaret M. Slocum](../companies/percy-eaton.md) (1)
 
 ## Patents (3)
 

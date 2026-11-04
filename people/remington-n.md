@@ -1,6 +1,6 @@
 # Remington, Nachbau
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Manhattan B](../machines/manhattan-b.md) (1898)
 

@@ -7,7 +7,7 @@ Name variants: The Philadelphia Typewriter Comp; Philadelphia Typewriter Co
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Travis](../machines/travis.md) | 1905 | QWERTY-type keyboard | type wheel | 28 |
+| [Travis](../machines/travis.md) | 1905 | QWERTY-type keyboard | type wheel | 29 |
 
 ## Inventors
 

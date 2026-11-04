@@ -1,6 +1,6 @@
 # Etheridge, Herbert
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Bar-Lock 16, 17](../machines/bar-lock-16-17.md) (1921)
 - [Bar-Lock 18](../machines/bar-lock-18.md) (1932)

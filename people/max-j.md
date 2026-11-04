@@ -1,5 +1,9 @@
 # Max, Jacob
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Patents for cash registers and accounting machines (Anker), not a typewriter.
+
 ## Assigned to
 
 - [ANKER WERKE AG](../companies/anker.md) (5)

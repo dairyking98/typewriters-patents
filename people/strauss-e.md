@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [PAUL EMIL SCHOENFELDER](../companies/emil.md) (4)
+- [EMIL STRAUSS; FRIEDRICH BLUME; HAVEL GOERDEN](../companies/emil-strauss.md) (1)
 
 ## Patents (4)
 

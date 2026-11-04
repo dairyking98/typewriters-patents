@@ -2,7 +2,6 @@
 
 ## Assigned to
 
-- [HEINRICH GRUETZMANN](../companies/gruetzmann.md) (3)
 - [Nähmaschinenund Farräderfabrik Bernhard Stoewer Actiengesellschaft](../companies/nahmaschinenund.md) (1)
 
 ## Patents (4)

@@ -1,9 +1,5 @@
 # Mecha, Friedrich Deckel Praez S
 
-## Assigned to
-
-- [FRIEDRICH DECKEL PRAEZ S MECHA](../companies/deckel.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

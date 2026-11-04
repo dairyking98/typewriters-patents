@@ -1,6 +1,6 @@
 # Myers, Frederick
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Mercury 3](../machines/mercury-3.md) (1887)
 - [Myers](../machines/myers.md) (1887)

@@ -1,6 +1,6 @@
 # Hood, Peter
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Hood](../machines/hood.md) (1857)
 

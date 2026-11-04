@@ -1,9 +1,5 @@
 # Niessing, Franz
 
-## Assigned to
-
-- [FRANZ NIESSING](../companies/niessing.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

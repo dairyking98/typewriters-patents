@@ -1,6 +1,6 @@
 # Heam, M
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [English](../machines/english.md) (1890)
 

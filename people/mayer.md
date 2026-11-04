@@ -1,6 +1,6 @@
 # Mayer
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Kneist](../machines/kneist.md) (1893)
 

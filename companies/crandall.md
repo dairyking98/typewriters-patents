@@ -7,7 +7,7 @@ Name variants: The Crandall Type-Writer Comp; The Crandall Typewriter Comp; Cran
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Crandall No. 4](../machines/crandall-no-4.md) | 1881 | Ideal (DHIATENSOR) keyboard | type cylinder | 1 |
+| [Crandall No. 4](../machines/crandall-no-4.md) | 1881 | Ideal (DHIATENSOR) keyboard | type cylinder | 2 |
 
 ## Inventors
 

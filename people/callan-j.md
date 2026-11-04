@@ -1,9 +1,5 @@
 # Callan, John Gurney
 
-## Assigned to
-
-- [JOHN GURNEY CALLAN](../companies/gurney.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

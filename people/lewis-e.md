@@ -1,5 +1,9 @@
 # Lewis, Edward Z
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Five attachment patents 1897-1912 (manifolding platen, attachments), no machine.
+
 ## Patents (5)
 
 | Patent | Date | Title | Carrier | Index score |

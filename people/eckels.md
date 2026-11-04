@@ -1,6 +1,6 @@
 # Eckels
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Eckels](../machines/eckels.md) (1892)
 

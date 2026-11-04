@@ -1,6 +1,6 @@
 # Krüger, Johannes
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Olympia Portable](../machines/olympia-portable.md) (1931)
 - [Olympia Progress](../machines/olympia-progress.md) (1932)

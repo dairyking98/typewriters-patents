@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "index"
-description: "Gescha (1920): an index typewriter by MAX SCHMID, Germany. Type wheel, 65 characters, front strike, ribbon, single shift. Sales: a fair few."
+description: "Gescha (1920): an index typewriter by Gebr. Schmid, Germany. Type wheel, 65 characters, front strike, ribbon, single shift. Sales: a fair few."
 year: 1920
-maker: "MAX SCHMID"
+maker: "Gebr. Schmid"
 country: "Germany"
 index_machine: true
 selection: "index"
@@ -23,7 +23,7 @@ tags: ["machine/index"]
 | | |
 |---|---|
 | Year | 1920 |
-| Maker | [MAX SCHMID](../companies/schmid.md) |
+| Maker | [Gebr. Schmid](../companies/schmid.md) |
 | Designer | Firmeningenieure |
 | Country | [Germany](../countries/germany.md) |
 | Selection | index |

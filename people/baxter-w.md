@@ -1,5 +1,9 @@
 # Baxter, William, Jr
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

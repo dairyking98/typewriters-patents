@@ -1,9 +1,5 @@
 # Westermeier, Konrad
 
-## Assigned to
-
-- [KONRAD RIGE JAHN](../companies/konrad.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

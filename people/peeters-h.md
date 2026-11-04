@@ -1,8 +1,8 @@
 # Peeters, Henri
 
-## Assigned to
+## Machine
 
-- [HENRI PEETERS](../companies/henri.md) (6)
+The patents are for parts and attachments, not a machine of their own.
 
 ## Patents (6)
 

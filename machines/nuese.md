@@ -36,9 +36,11 @@ tags: ["machine"]
 | Price when new | none listed |
 | Rarity (Lexikon's scale) | X |
 
-## Patents (0)
+## Patents (1)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US1030005](../patents/US1030005.md) | 1912 | Meyer, Peter; Nuese, Karl | Type-Writing Machine | low | inventor = designer; patent 1912, machine 1904; granted well after the machine; carrier differs (wheel vs plate) |
 
 ## Sources
 

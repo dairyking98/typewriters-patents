@@ -1,6 +1,6 @@
 # Ingersoll, Robert H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Dollar Typewriter](../machines/dollar-typewriter.md) (1890)
 - [Ingersoll](../machines/ingersoll.md) (1892)

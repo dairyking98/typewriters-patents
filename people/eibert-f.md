@@ -1,9 +1,8 @@
 # Eibert, Fritz
 
-## Assigned to
+## Machine
 
-- [FRITZ EIBERT; HERMANN STARK](../companies/fritz.md) (6)
-- [Friedrich Eibert](../companies/eibert.md) (1)
+The patents are for parts and attachments, not a machine of their own. 1930-46 German patents on eraser stencil, silent carriage return, type-lever guide and switching gear; parts, no machine.
 
 ## Patents (7)
 

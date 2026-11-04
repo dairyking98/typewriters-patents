@@ -33,13 +33,15 @@ tags: ["machine"]
 | Sales | very many |
 | Price when new | 540 marks |
 
-## Patents (3)
+## Patents (5)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US1149293](../patents/US1149293.md) | 1915 | Roebuck, Alvah C. | Type-Writer | medium | inventor = designer; patent 1915, machine 1916; both typebar |
 | [US1146959](../patents/US1146959.md) | 1915 | Roebuck, Alvah C. | Type-Writing Machine | low | inventor = designer; patent 1915, machine 1916 |
 | [JP31868](../patents/JP31868.md) | 1916 | Roebuck, Alvah Curtis | Typewriter | low | inventor = designer; patent 1916, machine 1916 |
+| [DE376477](../patents/DE376477.md) | 1923 | Roebuck, Alvah Curtis | Line finder for typewriters | low | inventor = designer; patent 1923, machine 1916; granted well after the machine |
+| [DE377356](../patents/DE377356.md) | 1923 | Roebuck, Alvah Curtis | Table writer | low | inventor = designer; patent 1923, machine 1916; granted well after the machine |
 
 ## Same maker
 

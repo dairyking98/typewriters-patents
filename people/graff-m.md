@@ -1,8 +1,11 @@
 # Graff, Maximilian
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own.
+
 ## Assigned to
 
-- [MAXIMILIAN GRAFF](../companies/maximilian.md) (4)
 - [Maximiliano Graff](../companies/maximiliano.md) (1)
 
 ## Patents (5)

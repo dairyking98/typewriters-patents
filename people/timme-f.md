@@ -1,9 +1,5 @@
 # Timme, Fritz
 
-## Assigned to
-
-- [FRITZ EIBERT; HERMANN STARK](../companies/fritz.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

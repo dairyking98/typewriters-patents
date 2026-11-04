@@ -11,7 +11,7 @@ carrier: "type segment"
 strike: "front strike"
 inking: "ink roller"
 shift: "double shift"
-patents: 0
+patents: 3
 tags: ["machine"]
 ---
 
@@ -34,9 +34,13 @@ tags: ["machine"]
 | Price when new | $41, - |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (0)
+## Patents (3)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US441197](../patents/US441197.md) | 1890 | Schuckers, Jacobs W. | Type-Writing Machine | confirmed | Schuckers, Jacobs W's patent for this machine (collector sources, high confidence) |
+| [US441198](../patents/US441198.md) | 1890 | Schuckers, Jacobs W; Rehfuss, Martin O | Type-Writing Machine | confirmed | Schuckers, Jacobs W's patent for this machine (collector sources, high confidence) |
+| [US441257](../patents/US441257.md) | 1890 | Schuckers, Jacobs W. | Type-Writing Machine | confirmed | Schuckers, Jacobs W's patent for this machine (collector sources, high confidence) |
 
 ## Sources
 

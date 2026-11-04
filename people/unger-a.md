@@ -1,6 +1,6 @@
 # Unger, Alfred A
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Stylotype](../machines/stylotype.md) (1934)
 

@@ -1,14 +1,15 @@
 # Lasar, Godfrey H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Lasar](../machines/lasar.md) (1890)
 
-## Patents (21)
+## Patents (22)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
 | [US336725](../patents/US336725.md) | 1886-02-23 | Locking-Device for Key-Boards of Type-Writing Machines |  | -5.1 |
+| [US344933](../patents/US344933.md) | 1886-07-06 | Escapement for Type-Writers |  | 0.0 |
 | [US386139](../patents/US386139.md) | 1888-07-17 | Cover for Type-Writers |  | 0.0 |
 | [US415523](../patents/US415523.md) | 1889-11-19 | Type-Writing Machine |  | -1.5 |
 | [US415524](../patents/US415524.md) | 1889-11-19 | Type-Writing Machine |  | -4.5 |

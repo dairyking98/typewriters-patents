@@ -33,9 +33,12 @@ tags: ["machine"]
 | Sales | very few |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (0)
+## Patents (2)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US760676](../patents/US760676.md) | 1904 | Yetman, Charles E. | Ribbon-Mechanism for Type-Writing Machines | low | inventor = designer; patent 1904, machine 1896; granted well after the machine |
+| [US760719](../patents/US760719.md) | 1904 | Yetman, Charles E. | Type-Writing Machine | low | inventor = designer; patent 1904, machine 1896; granted well after the machine |
 
 ## Sources
 

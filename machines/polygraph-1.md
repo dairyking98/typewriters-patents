@@ -21,7 +21,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1903 |
 | Maker | [PolyphonMusikwerke](../companies/polyphonmusik.md) |
-| Designer | [Rießner, Paul](../people/rie-ner-p.md) |
+| Designer | [Rießner, Paul](../people/riessner-p.md) |
 | Country | [Germany](../countries/germany.md) |
 | Type carrier | typebar |
 | Characters | 102 |

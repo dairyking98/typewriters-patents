@@ -5,7 +5,7 @@ Name variants: The Dalton Adding Machine Comp; The Dalton Adding Machien Comp; D
 
 ## Inventors
 
-[Raber, Joseph](../people/raber-j.md) (7), [Clayton, William H](../people/clayton-w.md) (2), [Dorman - Clayton, Samuel G. - William H](../people/dorman-clayton-s.md) (1), [Brown, Byron E](../people/brown-b.md) (1), [Landsiedel, Harry](../people/landsiedel-h.md) (1), [Parham, William H](../people/parham-w.md) (1)
+[Raber, Joseph](../people/raber-j.md) (7), [Clayton, William H](../people/clayton-w.md) (3), [Dorman, Samuel G](../people/dorman-s.md) (1), [Brown, Byron E](../people/brown-b.md) (1), [Landsiedel, Harry](../people/landsiedel-h.md) (1), [Parham, William H](../people/parham-w.md) (1)
 
 ## Patents assigned (14)
 
@@ -17,7 +17,7 @@ Name variants: The Dalton Adding Machine Comp; The Dalton Adding Machien Comp; D
 | [US1005783](../patents/US1005783.md) | 1911-10-10 | Raber, Joseph | Escapement for Type-Writers and Recording-Machines |  |
 | [US1005784](../patents/US1005784.md) | 1911-10-10 | Raber, Joseph | Escapement for Type-Writers and Recording-Machines |  |
 | [US1049291](../patents/US1049291.md) | 1912-12-31 | Clayton, William H. | Type-Writing Machine |  |
-| [US1053943](../patents/US1053943.md) | 1913-02-18 | Dorman - Clayton, Samuel G. - William H. | Adding and Writing Machine | typebar |
+| [US1053943](../patents/US1053943.md) | 1913-02-18 | Dorman, Samuel G; Clayton, William H | Adding and Writing Machine | typebar |
 | [US1053480](../patents/US1053480.md) | 1913-02-18 | Clayton, William H. | Type-Writing Machine |  |
 | [US1056213](../patents/US1056213.md) | 1913-03-18 | Raber, Joseph | Type-Writer Line-Spacing Mechanism |  |
 | [US1064703](../patents/US1064703.md) | 1913-06-17 | Brown, Byron E. | Ribbon-Controlling Mechanism |  |

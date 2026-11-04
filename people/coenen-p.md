@@ -1,9 +1,5 @@
 # Coenen, Paul
 
-## Assigned to
-
-- [PAUL COENEN](../companies/coenen.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,6 +1,6 @@
 # Cox, R. C
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Official](../machines/official.md) (1901)
 

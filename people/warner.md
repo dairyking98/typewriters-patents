@@ -1,6 +1,6 @@
 # Warner
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Brady-Warner](../machines/brady-warner.md) (1878)
 

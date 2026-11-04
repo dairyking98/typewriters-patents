@@ -1,9 +1,5 @@
 # Jr, Karl Rabeck
 
-## Assigned to
-
-- [KARL RABECK JR](../companies/rabeck.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

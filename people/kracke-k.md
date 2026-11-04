@@ -1,9 +1,5 @@
 # Kracke, Karl
 
-## Assigned to
-
-- [KARL KRACKE](../companies/kracke.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

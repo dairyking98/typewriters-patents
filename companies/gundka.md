@@ -15,14 +15,14 @@ Name variants: GUNDKA WERK VEREINIGTE BLECH S; PAUL MUCHAJER; Gundka-Werk GmbH; 
 
 ## Inventors
 
-[Werk, Gundka](../people/werk-g.md) (2), [Fa, Guenther Wagner](../people/fa-g.md) (1)
+
 
 ## Patents assigned (5)
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
-| [DE413386](../patents/DE413386.md) | 1925-05-09 | Werk, Gundka | Typewriter frame made of sheet metal |  |
-| [DE417060](../patents/DE417060.md) | 1925-08-05 | S, Gundka Werk Vereinigte Blech | Type cylinder typewriter | wheel / cylinder (face on periphery) |
-| [DE428718](../patents/DE428718.md) | 1926-05-11 | Fa, Gundka Werk | Ribbon switching device for type cylinder typewriters |  |
-| [DE446207](../patents/DE446207.md) | 1927-06-27 | S, Gundka Werk Vereinigte Blech | Device for fine adjustment of the type cylinder of typewriters | wheel / cylinder (face on periphery) |
-| [DE446282](../patents/DE446282.md) | 1927-06-29 | Werk, Gundka | Type strips for the production of type cylinders | wheel / cylinder (face on periphery) |
+| [DE413386](../patents/DE413386.md) | 1925-05-09 |  | Typewriter frame made of sheet metal |  |
+| [DE417060](../patents/DE417060.md) | 1925-08-05 |  | Type cylinder typewriter | wheel / cylinder (face on periphery) |
+| [DE428718](../patents/DE428718.md) | 1926-05-11 |  | Ribbon switching device for type cylinder typewriters |  |
+| [DE446207](../patents/DE446207.md) | 1927-06-27 |  | Device for fine adjustment of the type cylinder of typewriters | wheel / cylinder (face on periphery) |
+| [DE446282](../patents/DE446282.md) | 1927-06-29 |  | Type strips for the production of type cylinders | wheel / cylinder (face on periphery) |

@@ -1,9 +1,5 @@
 # Burger, Michael
 
-## Assigned to
-
-- [MICHAEL BURGER](../companies/michael.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -11,7 +11,7 @@ carrier: "typebar"
 strike: "understrike (blind)"
 inking: "ribbon"
 characters: "75"
-patents: 0
+patents: 1
 tags: ["machine"]
 ---
 
@@ -32,13 +32,16 @@ tags: ["machine"]
 | Price when new | 260 / 350 marks |
 | Rarity (Lexikon's scale) | 8-9 |
 
-## Patents (16)
+## Patents (21)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [US635957](../patents/US635957.md) | 1899 | Fairfield, John M; Dodge, Edwin H | Escapement Mechanism | high | inventor = designer; patent 1899, machine 1894; granted well after the machine; assignee = maker |
 | [US389556](../patents/US389556.md) | 1888 | Fairfield, John M. | Type-Rest for Type-Writing Machines | medium | inventor = designer; patent 1888, machine 1894; both typebar |
+| [US420870](../patents/US420870.md) | 1890 | Fairfield, John M; Francis, Graham I | Type-Writing Machine | low | inventor = designer; patent 1890, machine 1894 |
 | [US456234](../patents/US456234.md) | 1891 | Fairfield, John M. | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1894 |
 | [US458675](../patents/US458675.md) | 1891 | Fairfield, John M. | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1894 |
+| [US465042](../patents/US465042.md) | 1891 | Fairfield, John M; Francis, Graham I | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1894 |
 | [US478228](../patents/US478228.md) | 1892 | Fairfield, John M. | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1894 |
 | [US536022](../patents/US536022.md) | 1895 | Fairfield, John M. | Type-Writing Machine | low | inventor = designer; patent 1895, machine 1894 |
 | [US536023](../patents/US536023.md) | 1895 | Fairfield, John M. | Type-Writing Machine | low | inventor = designer; patent 1895, machine 1894 |
@@ -52,6 +55,8 @@ tags: ["machine"]
 | [US566301](../patents/US566301.md) | 1896 | Fairfield, John M. | Writing Machine | low | inventor = designer; patent 1896, machine 1894 |
 | [US566302](../patents/US566302.md) | 1896 | Fairfield, John M. | Type-Writing Machine | low | inventor = designer; patent 1896, machine 1894 |
 | [US605864](../patents/US605864.md) | 1898 | Fairfield, John M. | Type-Writing Machine | low | inventor = designer; patent 1898, machine 1894 |
+| [US649921](../patents/US649921.md) | 1900 | Fairfield, John M; Drury, William T | Type-Writing Machine | low | inventor = designer; patent 1900, machine 1894; granted well after the machine |
+| [US666379](../patents/US666379.md) | 1901 | Fairfield, John M. | Type-Writing Machine | low | inventor = designer; patent 1901, machine 1894; granted well after the machine |
 
 ## Same maker
 

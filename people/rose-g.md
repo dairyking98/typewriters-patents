@@ -1,8 +1,9 @@
 # Rose, George F
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Masspro](../machines/masspro.md) (1932)
+- [Standard Folding 1](../machines/standard-folding-1.md) (1907)
 
 ## Patents (3)
 

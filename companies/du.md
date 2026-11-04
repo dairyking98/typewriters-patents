@@ -3,7 +3,7 @@
 
 ## Inventors
 
-[Pont, Du](../people/pont-d.md) (1)
+[Du Pont](../people/du-pont.md) (1)
 
 ## Patents assigned (1)
 

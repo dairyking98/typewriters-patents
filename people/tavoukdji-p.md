@@ -1,9 +1,5 @@
 # Tavoukdji, Paul
 
-## Assigned to
-
-- [PAUL TAVOUKDJI](../companies/tavoukdji.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

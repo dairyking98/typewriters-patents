@@ -1,6 +1,6 @@
 # Morris, Robert C
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Morris](../machines/morris.md) (1885)
 

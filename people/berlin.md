@@ -1,6 +1,6 @@
 # Berlin
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Nuese](../machines/nuese.md) (1904)
 

@@ -1,5 +1,11 @@
 # Takeuchi, Hideo
 
+## Machine
+
+No machine of theirs has been found yet.
+
+Sources: [Wikipedia Japanese typewriter](https://en.wikipedia.org/wiki/Japanese_typewriter)
+
 ## Patents (5)
 
 | Patent | Date | Title | Carrier | Index score |

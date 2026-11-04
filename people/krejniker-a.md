@@ -1,6 +1,6 @@
 # Krejniker, Arpad
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Neya 1](../machines/neya-1.md) (1925)
 - [Neya 2](../machines/neya-2.md) (1927)

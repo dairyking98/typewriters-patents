@@ -1,8 +1,13 @@
 # Lotterhand, Jason C
 
+## Machine
+
+An engineer whose patents went into another maker's machines.
+
+Sources: [Rechnerlexikon](https://rechnerlexikon.de/artikel/Patent:US811157)
+
 ## Assigned to
 
-- [John T. Langhorne + Walter B. Manny](../companies/langhorne.md) (3)
 - [Union Typewriter Comp](../companies/union.md) (2)
 
 ## Patents (6)

@@ -34,12 +34,13 @@ tags: ["machine"]
 | Price when new | $100 |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (2)
+## Patents (3)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US472481](../patents/US472481.md) | 1892 | Jackson, John | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1898; carrier differs (wheel vs typebar) |
 | [US529387](../patents/US529387.md) | 1894 | Jackson, John | Type-Writing Machine | low | inventor = designer; patent 1894, machine 1898 |
+| [US606669](../patents/US606669.md) | 1898 | Jackson, William E., Jr. | Automatic Device for Returning Carriages for Type-Writing Machines | low | inventor = designer (by a middle name); patent 1898, machine 1898 |
 
 ## Elsewhere on the web
 

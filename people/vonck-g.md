@@ -1,9 +1,5 @@
 # Vonck, Gerhard Hendrik Clement
 
-## Assigned to
-
-- [GERHARD TRESKE; PAUL ERMISCH](../companies/gerhard.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

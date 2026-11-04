@@ -1,6 +1,6 @@
 # Cooper, G
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [North](../machines/north.md) (1892)
 

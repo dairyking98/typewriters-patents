@@ -1,9 +1,5 @@
 # Aders, Franz
 
-## Assigned to
-
-- [Franz Aders](../companies/aders.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

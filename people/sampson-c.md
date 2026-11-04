@@ -1,6 +1,6 @@
 # Sampson, Charles H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Sampson Permagraph](../machines/sampson-permagraph.md) (1929)
 

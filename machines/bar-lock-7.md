@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | about $120 |
 | Rarity (Lexikon's scale) | 4-5 |
 
-## Patents (40)
+## Patents (49)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -44,6 +44,9 @@ tags: ["machine"]
 | [US540078](../patents/US540078.md) | 1895 | Spiro, Charles | Type-Writing Machine | medium | inventor = designer; patent 1895, machine 1896; both typebar |
 | [US578121](../patents/US578121.md) | 1897 | Spiro, Charles | Type-Writing Machine | medium | inventor = designer; patent 1897, machine 1896; both typebar |
 | [US595838](../patents/US595838.md) | 1897 | Spiro, Charles | Type-Writing Machine | medium | inventor = designer; patent 1897, machine 1896; both typebar |
+| [US708270](../patents/US708270.md) | 1902 | Spiro, Charles | Type-Writer Type-Bar and Support | medium | inventor = designer; patent 1902, machine 1896; granted well after the machine; both typebar |
+| [US714252](../patents/US714252.md) | 1902 | Spiro, Charles | Type-Writer | medium | inventor = designer; patent 1902, machine 1896; granted well after the machine; both typebar |
+| [US744253](../patents/US744253.md) | 1903 | Spiro, Charles | Type-Bar Hanger | medium | inventor = designer; patent 1903, machine 1896; granted well after the machine; both typebar |
 | [US322989](../patents/US322989.md) | 1885 | Spiro, Charles | Type Writing Machine | low | inventor = designer; patent 1885, machine 1896 |
 | [US331337](../patents/US331337.md) | 1885 | Spiro, Charles | Type Writing Machine | low | inventor = designer; patent 1885, machine 1896 |
 | [US335392](../patents/US335392.md) | 1886 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1886, machine 1896 |
@@ -78,6 +81,12 @@ tags: ["machine"]
 | [US620808](../patents/US620808.md) | 1899 | Spiro, Charles | Type-Writer | low | inventor = designer; patent 1899, machine 1896 |
 | [US631412](../patents/US631412.md) | 1899 | Spiro, Charles | Type-Bar Bracket | low | inventor = designer; patent 1899, machine 1896 |
 | [US631413](../patents/US631413.md) | 1899 | Spiro, Charles | Ribbon-Feed Mechanism for Type-Writers | low | inventor = designer; patent 1899, machine 1896 |
+| [US686158](../patents/US686158.md) | 1901 | Spiro, Charles | Type-Writer | low | inventor = designer; patent 1901, machine 1896; granted well after the machine |
+| [US676591](../patents/US676591.md) | 1901 | Spiro, Charles | Tabulating-Mechanism for Type-Writing Machines | low | inventor = designer; patent 1901, machine 1896; granted well after the machine |
+| [US681892](../patents/US681892.md) | 1901 | Spiro, Charles | Ribbon-Shifting Mechanism | low | inventor = designer; patent 1901, machine 1896; granted well after the machine |
+| [US687867](../patents/US687867.md) | 1901 | Spiro, Charles | Type-Bar-Shifting Mechanism | low | inventor = designer; patent 1901, machine 1896; granted well after the machine |
+| [US744254](../patents/US744254.md) | 1903 | Spiro, Charles | Paper-Guide for Type-Writer Carriages | low | inventor = designer; patent 1903, machine 1896; granted well after the machine |
+| [US744255](../patents/US744255.md) | 1903 | Spiro, Charles | Shift-Key for Type-Writers | low | inventor = designer; patent 1903, machine 1896; granted well after the machine |
 
 ## Same maker
 

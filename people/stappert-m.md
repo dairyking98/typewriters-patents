@@ -1,9 +1,5 @@
 # Stappert, Med Hans
 
-## Assigned to
-
-- [HANS STAPPERT DR MED](../companies/stappert.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

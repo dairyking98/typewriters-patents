@@ -1,8 +1,10 @@
 # Forkarth, Josef Franz
 
-## Assigned to
+## Machine
 
-- [Ferdinand Schrey](../companies/ferdinand.md) (2)
+An engineer whose patents went into another maker's machines. Josef Forkarth of Innsbruck patented margin-warning, shuttle-viewing and sub/superscript devices (1906-09), some assigned to Hammond agent Ferdinand Schrey and one to Lee Burridge.
+
+Sources: [Oz Typewriter](https://oztypewriter.blogspot.com/2012/10/on-this-day-in-typewriter-history_6169.html)
 
 ## Patents (4)
 

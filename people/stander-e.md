@@ -1,6 +1,6 @@
 # Stander, E
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Stander](../machines/stander.md) (1899)
 

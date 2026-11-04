@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "double shift"
 characters: "84"
-patents: 0
+patents: 3
 tags: ["machine"]
 ---
 
@@ -24,7 +24,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1903 |
 | Maker | [Acme-Keystone Manufacturing Comp](../companies/acme.md) |
-| Designer | [Cool, Wm. Mc](../people/cool-w.md) |
+| Designer | [McCool, William A](../people/mccool-w.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | type wheel |
@@ -36,9 +36,14 @@ tags: ["machine"]
 | Price when new | $25 |
 | Rarity (Lexikon's scale) | 9_ |
 
-## Patents (0)
+## Patents (4)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US964045](../patents/US964045.md) | 1910 | McCool, William A. | Type-Writer | high | inventor = designer; patent 1910, machine 1903; granted well after the machine; assignee = maker; both wheel |
+| [US964046](../patents/US964046.md) | 1910 | McCool, William A. | Paper-Feed Mechanism for Type-Writers | high | inventor = designer; patent 1910, machine 1903; granted well after the machine; assignee = maker |
+| [US1012884](../patents/US1012884.md) | 1911 | McCool, William A. | Carriage-Feed Mechanism for Type-Writers | high | inventor = designer; patent 1911, machine 1903; granted well after the machine; assignee = maker |
+| [US870307](../patents/US870307.md) | 1907 | McCool, William A. | Ribbon-Feed Mechanism for Type-Writers | low | inventor = designer; patent 1907, machine 1903 |
 
 ## Sources
 

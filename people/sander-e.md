@@ -1,9 +1,5 @@
 # Sander, Ernst
 
-## Assigned to
-
-- [ERNST SANDER](../companies/sander.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

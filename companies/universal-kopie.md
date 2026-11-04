@@ -9,4 +9,4 @@
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
-| [DE610700](../patents/DE610700.md) | 1935-03-15 | A, Universal Kopie Korporation | Multiplying device for typewriters |  |
+| [DE610700](../patents/DE610700.md) | 1935-03-15 |  | Multiplying device for typewriters |  |

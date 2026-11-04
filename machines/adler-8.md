@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1902 |
 | Maker | [ADLERWERKE KLEYER AG H](../companies/adler.md) |
-| Designer | [Kidder, W. P](../people/kidder-w.md) |
+| Designer | [Kidder, Wellington Parker](../people/kidder-w.md) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | push-rod typebars |
@@ -38,7 +38,7 @@ tags: ["machine"]
 
 - 1902: push-bar. Type-bar set quickly exchangeable, e.g. Latin and Cyrillic.
 
-## Patents (8)
+## Patents (16)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -48,8 +48,16 @@ tags: ["machine"]
 | [US567241](../patents/US567241.md) | 1896 | Kidder, Wellington P. | Key-Action for Type-Writing Machines | medium | inventor = designer; patent 1896, machine 1902; both typebar |
 | [US567242](../patents/US567242.md) | 1896 | Kidder, Wellington P. | Type-Writing Machine | medium | inventor = designer; patent 1896, machine 1902; both typebar |
 | [US630060](../patents/US630060.md) | 1899 | Kidder, Wellignton Parker | Type-Writing Machine | medium | inventor = designer; patent 1899, machine 1902; both typebar |
+| [US882828](../patents/US882828.md) | 1908 | Kidder, Wellington Parker | Carriage-Shifting Mechanism for Type-Writers | medium | inventor = designer; patent 1908, machine 1902; granted well after the machine; both typebar |
+| [US372542](../patents/US372542.md) | 1887 | Kidder, Wellington Parker; Carter, John R | Type-Writing Machine | low | inventor = designer; patent 1887, machine 1902 |
 | [US471794](../patents/US471794.md) | 1892 | Kidder, Wellington P. | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1902 |
 | [US585766](../patents/US585766.md) | 1897 | Kidder, Wellington P. | Key-Action for Type-Writing Machines | low | inventor = designer; patent 1897, machine 1902 |
+| [US871280](../patents/US871280.md) | 1907 | Kidder, Wellington Parker | Carriage Escapement Mechanism | low | inventor = designer; patent 1907, machine 1902; granted well after the machine |
+| [US871281](../patents/US871281.md) | 1907 | Kidder, Wellington Parker; Sponsel, Charles W | Type-Writing Machine | low | inventor = designer; patent 1907, machine 1902; granted well after the machine |
+| [US871344](../patents/US871344.md) | 1907 | Kidder, Wellington Parker | Type-Writing Machine | low | inventor = designer; patent 1907, machine 1902; granted well after the machine |
+| [US879107](../patents/US879107.md) | 1908 | Kidder, Wellington Parker; Sponsel, Charles W | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1902; granted well after the machine |
+| [US882829](../patents/US882829.md) | 1908 | Kidder, Wellington Parker | Ribbon-Reversing Mechanism for Type-Writing Machines | low | inventor = designer; patent 1908, machine 1902; granted well after the machine |
+| [US938059](../patents/US938059.md) | 1909 | Kidder, Wellington Parker | Keyboard-Lock for Type-Writers | low | inventor = designer; patent 1909, machine 1902; granted well after the machine |
 
 ## Same maker
 

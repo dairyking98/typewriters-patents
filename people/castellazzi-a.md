@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [ALFRED WALLENSTEIN](../companies/alfred.md) (1)
+- [ALFRED CASTELLAZZI; IGNAZ LANCELLOTTI](../companies/alfred-castellazzi.md) (1)
 
 ## Patents (1)
 

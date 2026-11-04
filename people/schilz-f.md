@@ -1,9 +1,5 @@
 # Schilz, Frank
 
-## Assigned to
-
-- [HUGO KORNHASS](../companies/hugo.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

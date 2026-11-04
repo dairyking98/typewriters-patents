@@ -20,7 +20,7 @@ Name variants: AEG; AEG Deutsche Werke A.G; AEG FAHRKARTENDRUCKER G M B H; Aeg F
 | [Mignon 4](../machines/mignon-4.md) | 1924 | index | type cylinder | 0 |
 | [AEG 4-5 (dev.), AEG 6](../machines/aeg-4-5-dev-aeg-6.md) | 1925 |  | typebar | 0 |
 | [AEG 6](../machines/aeg-6.md) | 1926 | QWERTY-type keyboard | typebar | 0 |
-| [Progreß (first small Olympia)](../machines/progre-first-small-olympia.md) | 1931 |  | typebar portable | 0 |
+| [Progreß (first small Olympia)](../machines/progress-first-small-olympia.md) | 1931 |  | typebar portable | 0 |
 | [Elite, Simplex, Filia (A/B)](../machines/elite-simplex-filia-a-b.md) | 1933 |  | typebar portables | 0 |
 | [Diplomat, DM](../machines/diplomat-dm.md) | 1933 |  | typebar | 0 |
 | [Robust](../machines/robust.md) | 1935 |  | typebar portable | 0 |
@@ -29,7 +29,7 @@ Name variants: AEG; AEG Deutsche Werke A.G; AEG FAHRKARTENDRUCKER G M B H; Aeg F
 
 ## Inventors
 
-[Hermanni, Alfred](../people/hermanni-a.md) (1), [Strauss, Franz Paul](../people/strauss-f.md) (1), [Weiskopf, Otto](../people/weiskopf-o.md) (1), [Diehl, Heinrich](../people/diehl-h.md) (1), [Andreas, Koehler](../people/andreas-k.md) (1), [Haseloff, Fritz](../people/haseloff-f.md) (1), [Schueller, - Eduard](../people/schueller.md) (1), [Genschmer, - Kurt](../people/genschmer.md) (1)
+[Hermanni, Alfred](../people/hermanni-a.md) (1), [Strauss, Franz Paul](../people/strauss-f.md) (1), [Weiskopf, Otto](../people/weiskopf-o.md) (1), [Diehl, Heinrich](../people/diehl-h.md) (1), [Andreas, Koehler](../people/andreas-k.md) (1), [Haseloff, Fritz](../people/haseloff-f.md) (1), [Schueller, Eduard](../people/schueller-e.md) (1), [Genschmer, Kurt](../people/genschmer-k.md) (1)
 
 ## Patents assigned (16)
 
@@ -48,6 +48,6 @@ Name variants: AEG; AEG Deutsche Werke A.G; AEG FAHRKARTENDRUCKER G M B H; Aeg F
 | [DE655163](../patents/DE655163.md) | 1938-01-10 | Haseloff, Fritz | Wertscheindrucker |  |
 | [DE673396](../patents/DE673396.md) | 1939-03-21 | Schueller, - Eduard | Elektromagnetisches Verfahren und elektromagnetische Vorrichtung zum Zaehlen oder Sortieren von Gegenstaenden aus nicht magnetisierbaren Werkstoffen |  |
 | [DE683985](../patents/DE683985.md) | 1939-11-20 | Genschmer, - Kurt | Nib with ink container |  |
-| [DE931322](../patents/DE931322.md) | 1941-08-05 | H, Aeg Fahrkartendrucker G M B | Device for selecting and automatically conveying cardboard boxes according to &hellip; |  |
+| [DE931322](../patents/DE931322.md) | 1941-08-05 |  | Device for selecting and automatically conveying cardboard boxes according to &hellip; |  |
 | [DE924591](../patents/DE924591.md) | 1943-07-23 |  | Dictation device working according to the magnetic sound process with line- &hellip; |  |
-| [DE917878](../patents/DE917878.md) | 1946-07-16 | H, Aeg Fahrkartendrucker G M B | Device for selecting and automatically conveying cardboard boxes according to &hellip; |  |
+| [DE917878](../patents/DE917878.md) | 1946-07-16 |  | Device for selecting and automatically conveying cardboard boxes according to &hellip; |  |

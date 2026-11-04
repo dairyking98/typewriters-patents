@@ -1,5 +1,9 @@
 # Dodge, Philip T
 
+## Machine
+
+An engineer whose patents went into another maker's machines.
+
 ## Assigned to
 
 - [Remington Typewriter Comp](../companies/remington.md) (1)

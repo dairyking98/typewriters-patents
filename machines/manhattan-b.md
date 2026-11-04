@@ -12,7 +12,7 @@ strike: "understrike (blind)"
 inking: "ribbon"
 shift: "single shift"
 characters: "84"
-patents: 0
+patents: 7
 tags: ["machine"]
 ---
 
@@ -34,9 +34,17 @@ tags: ["machine"]
 | Price when new | 400 marks |
 | Rarity (Lexikon's scale) | 7-8 |
 
-## Patents (0)
+## Patents (7)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US580953](../patents/US580953.md) | 1897 | Price, John B. | Type-Writing Machine | confirmed | Price, John B's patent for this machine (collector sources, high confidence) |
+| [US585783](../patents/US585783.md) | 1897 | Price, John B. | Type-Writing Machine | confirmed | Price, John B's patent for this machine (collector sources, high confidence) |
+| [US593432](../patents/US593432.md) | 1897 | Price, John B. | Type-Writing Machine | confirmed | Price, John B's patent for this machine (collector sources, high confidence) |
+| [US627141](../patents/US627141.md) | 1899 | Price, John B. | Type-Writing Machine | confirmed | Price, John B's patent for this machine (collector sources, high confidence) |
+| [US635078](../patents/US635078.md) | 1899 | Price, John B. | Type-Writing Machine | confirmed | Price, John B's patent for this machine (collector sources, high confidence) |
+| [US635079](../patents/US635079.md) | 1899 | Price, John B. | Type-Writing Machine | confirmed | Price, John B's patent for this machine (collector sources, high confidence) |
+| [US664500](../patents/US664500.md) | 1900 | Price, John B. | Type-Writing Machine | confirmed | Price, John B's patent for this machine (collector sources, high confidence) |
 
 ## Same maker
 

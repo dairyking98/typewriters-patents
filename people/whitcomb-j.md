@@ -1,5 +1,11 @@
 # Whitcomb, James A
 
+## Machine
+
+No machine of theirs has been found yet.
+
+Sources: [Google Patents (folding-typewriter search)](https://patents.google.com/)
+
 ## Patents (5)
 
 | Patent | Date | Title | Carrier | Index score |

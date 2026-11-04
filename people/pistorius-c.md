@@ -1,6 +1,6 @@
 # Pistorius, Carl
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Carmen](../machines/carmen.md) (1921)
 

@@ -23,7 +23,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1867 |
 | Maker | [Jürgens Mekaniske Etablissement](../companies/jurgens.md) |
-| Designer | [Hansen, Malling](../people/hansen-m.md) |
+| Designer | [Malling-Hansen, Rasmus](../people/malling-hansen-r.md) |
 | Country | Denmark |
 | Selection | Ideal (DHIATENSOR) keyboard |
 | Type carrier | type rods |
@@ -34,9 +34,14 @@ tags: ["machine"]
 | Price when new | about 900 marks |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (0)
+## Patents (4)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US125952](../patents/US125952.md) | 1872 | Hansen, Hans Rasmus Malling Johan | Type-Writing Machine | low | inventor = designer; patent 1872, machine 1867; granted well after the machine |
+| [US158071](../patents/US158071.md) | 1874 | Hansen, Hans Rasmus Malling Johan | Type Writers | low | inventor = designer; patent 1874, machine 1867; granted well after the machine |
+| [US163190](../patents/US163190.md) | 1875 | Malling-Hansen, Rasmus; Jürgensen, Christopher P. | Elektro-Mechanical Printing-Instrument | low | inventor = designer; patent 1875, machine 1867; granted well after the machine |
+| [US168898](../patents/US168898.md) | 1875 | Hansen, Hans Rasmus Malling Johan | Type-Writing Machine | low | inventor = designer; patent 1875, machine 1867; granted well after the machine |
 
 ## Same maker
 

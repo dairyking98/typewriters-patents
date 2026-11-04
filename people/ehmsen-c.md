@@ -2,7 +2,6 @@
 
 ## Assigned to
 
-- [Georg Stecher](../companies/stecher.md) (1)
 - [Metall-Industrie Schönbeck A.-G](../companies/metall.md) (1)
 
 ## Patents (2)

@@ -1,9 +1,5 @@
 # Woods, William Bernard
 
-## Assigned to
-
-- [WILLIAM BERNARD WOODS](../companies/bernard.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,9 +1,5 @@
 # Jahn, Konrad Rige
 
-## Assigned to
-
-- [KONRAD RIGE JAHN](../companies/konrad.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

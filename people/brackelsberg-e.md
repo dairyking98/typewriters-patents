@@ -1,6 +1,6 @@
 # Brackelsberg, E. W
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Brackelsberg (A)](../machines/brackelsberg-a.md) (1897)
 - [Brackelsberg (B)](../machines/brackelsberg-b.md) (1897)

@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [United States Wireless Printing Telegraph Comp](../companies/united.md) (1)
+- [United States Wireless Printing Telegraph Comp](../companies/united-states.md) (1)
 
 ## Patents (1)
 

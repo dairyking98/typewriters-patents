@@ -1,6 +1,6 @@
 # Brown, Alexander T
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Smith Premier 1](../machines/smith-premier-1.md) (1888)
 - [Smith Premier 2](../machines/smith-premier-2.md) (1895)
@@ -15,8 +15,11 @@
 ## Assigned to
 
 - [Union Typewriter Comp](../companies/union.md) (2)
+- [Briggs to Brown](../companies/briggs.md) (2)
+- [Tomlinson to Brown](../companies/tomlinson.md) (1)
+- [Barr to The Smith Premier Typewriter Comp](../companies/barr.md) (1)
 
-## Patents (74)
+## Patents (78)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -58,6 +61,9 @@
 | [US885716](../patents/US885716.md) | 1908-04-28 | Type-Writing Machine |  | -0.3 |
 | [US886759](../patents/US886759.md) | 1908-05-05 | Type-Writing Machine |  | 0.2 |
 | [US887584](../patents/US887584.md) | 1908-05-12 | Type-Writing Machine |  | 0.0 |
+| [US889102](../patents/US889102.md) | 1908-05-26 | Type-Writing Machine |  | -0.3 |
+| [US903442](../patents/US903442.md) | 1908-11-10 | Type-Writing Machine |  | -0.4 |
+| [US903443](../patents/US903443.md) | 1908-11-10 | Type-Writing Machine | typebar | -0.8 |
 | [US903444](../patents/US903444.md) | 1908-11-10 | Type-Writing Machine |  | 0.0 |
 | [US907730](../patents/US907730.md) | 1908-12-29 | Type-Writing Machine | typebar | 0.0 |
 | [US910900](../patents/US910900.md) | 1909-01-26 | Type-Writing Machine |  | 0.0 |
@@ -82,6 +88,7 @@
 | [US969836](../patents/US969836.md) | 1910-09-13 | Type-Writing Machine |  | -0.1 |
 | [US971721](../patents/US971721.md) | 1910-10-04 | Type-Writing Machine | typebar | 0.0 |
 | [US974353](../patents/US974353.md) | 1910-11-01 | Type-Writing Machine |  | -0.6 |
+| [US981974](../patents/US981974.md) | 1911-01-17 | Type-Writing Machine |  | 0.0 |
 | [US984744](../patents/US984744.md) | 1911-02-21 | Type-Writing Machine | typebar | -0.3 |
 | [US985506](../patents/US985506.md) | 1911-02-28 | Type-Writing Machine |  | -0.5 |
 | [US1000986](../patents/US1000986.md) | 1911-08-22 | Type-Writing Machine | typebar | -0.6 |

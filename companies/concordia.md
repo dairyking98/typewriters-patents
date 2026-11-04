@@ -5,4 +5,4 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Dea 3](../machines/dea-3.md) | 1926 | QWERTY-type keyboard | typebar | 1 |
+| [Dea 3](../machines/dea-3.md) | 1926 | QWERTY-type keyboard | typebar | 6 |

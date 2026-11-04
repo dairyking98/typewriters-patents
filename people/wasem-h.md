@@ -1,9 +1,9 @@
 # Wasem, Hermann
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Hassia](../machines/hassia.md) (1907)
-- [Odo Maschinenfabrik E. Eßwein machine, 1921](../machines/odo-maschinenfabrik-e-e-wein-1921.md) (1921)
+- [Odo Maschinenfabrik E. Eßwein machine, 1921](../machines/odo-maschinenfabrik-e-esswein-1921.md) (1921)
 - [Odoma 2](../machines/odoma-2.md) (1924)
 - [Odoma 3](../machines/odoma-3.md) (1933)
 - [Patria](../machines/patria.md) (1936)

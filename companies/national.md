@@ -7,7 +7,7 @@ Name variants: The National Typewriter Comp; The National Type Writer Comp; Nati
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [National](../machines/national.md) | 1889 |  | typebar | 5 |
+| [National](../machines/national.md) | 1889 |  | typebar | 9 |
 
 ## Inventors
 

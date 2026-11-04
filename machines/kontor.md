@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "Kontor (1924): a typebar typewriter by PAUL KOCH, Germany. Typebar, 86 characters, front strike, ribbon, single shift. Sales: not very many. Price when new: 280 marks."
+description: "Kontor (1924): a typebar typewriter by J. Max Koch, Germany. Typebar, 86 characters, front strike, ribbon, single shift. Sales: not very many. Price when new: 280 marks."
 year: 1924
-maker: "PAUL KOCH"
+maker: "J. Max Koch"
 country: "Germany"
 index_machine: false
 selection: "QWERTY-type keyboard"
@@ -21,7 +21,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1924 |
-| Maker | [PAUL KOCH](../companies/koch.md) |
+| Maker | [J. Max Koch](../companies/koch.md) |
 | Designer | (Reliable) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | QWERTY-type keyboard |

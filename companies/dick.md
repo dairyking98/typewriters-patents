@@ -1,5 +1,13 @@
 # A. B. Dick Comp
 
+Name variants: The A. B. Dick Comp; A. B. Dick Co
+
+
+## Machines (1)
+
+| Machine | Year | Selection | Carrier | Patents linked |
+|---|---|---|---|---|
+| [Edison Mimeograph](../machines/edison-mimeograph.md) | 1894 | index |  | 7 |
 
 ## Inventors
 

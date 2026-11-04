@@ -1,9 +1,5 @@
 # Letourneur, Maurice
 
-## Assigned to
-
-- [MAURICE LEON ARONDEL](../companies/maurice.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

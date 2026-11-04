@@ -1,5 +1,9 @@
 # Waite, James H
 
+## Machines designed
+
+- [Axial](../machines/axial.md) (1887)
+
 ## Assigned to
 
 - [Axial Type Writer Company](../companies/axial.md) (1)

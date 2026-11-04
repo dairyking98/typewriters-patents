@@ -1,9 +1,5 @@
 # Mylau, Arthur
 
-## Assigned to
-
-- [ARTHUR MYLAU; HUGO VON GIRGENSOHN](../companies/mylau.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,5 +1,9 @@
 # Finigan, Benjamin P
 
+## Machine
+
+An engineer whose patents went into another maker's machines.
+
 ## Assigned to
 
 - [Union Typewriter Comp](../companies/union.md) (1)

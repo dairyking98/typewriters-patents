@@ -1,9 +1,5 @@
 # Schiffke, Paul
 
-## Assigned to
-
-- [PAUL SCHIFFKE](../companies/schiffke.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

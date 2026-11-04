@@ -1,5 +1,11 @@
 # Beyerlen, Angelo
 
+## Machine
+
+No machine built to these patents is known.
+
+Sources: [Google Patents](https://patents.google.com/patent/US331275)
+
 ## Patents (5)
 
 | Patent | Date | Title | Carrier | Index score |

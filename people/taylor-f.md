@@ -1,6 +1,6 @@
 # Taylor, F. D
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Victor Index](../machines/victor-index.md) (1894)
 

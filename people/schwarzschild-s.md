@@ -1,9 +1,5 @@
 # Schwarzschild, Solomon
 
-## Assigned to
-
-- [Edwin A. Nash + Isaac Gibbard + Percy R. McPhail](../companies/edwin.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

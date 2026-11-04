@@ -1,6 +1,6 @@
 # Thürey, Eduard
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Thürey 1, 2](../machines/thurey-1-2.md) (1907)
 

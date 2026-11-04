@@ -36,11 +36,12 @@ tags: ["machine/index"]
 | Price when new | $5 |
 | Rarity (Lexikon's scale) | 8-9 |
 
-## Patents (1)
+## Patents (2)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [US247058](../patents/US247058.md) | 1881 | Herrington, George H. | Type-Writer | low | inventor surname = designer; patent 1881, machine 1885; both wheel |
+| [US247058](../patents/US247058.md) | 1881 | Herrington, George H. | Type-Writer | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1881, machine 1885; both wheel |
+| [US299785](../patents/US299785.md) | 1884 | Herrington, George H; Millison, David G | Type Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1884, machine 1885; both wheel |
 
 ## Elsewhere on the web
 

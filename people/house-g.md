@@ -1,6 +1,6 @@
 # House, G
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [House](../machines/house.md) (1865)
 

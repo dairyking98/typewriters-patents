@@ -1,6 +1,6 @@
 # Olivetti, Camillo
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Olivetti M 1](../machines/olivetti-m-1.md) (1911)
 - [Olivetti M 20 Tab](../machines/olivetti-m-20-tab.md) (1923)

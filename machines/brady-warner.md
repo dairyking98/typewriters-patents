@@ -36,11 +36,12 @@ tags: ["machine/index"]
 | Price when new | none listed |
 | Rarity (Lexikon's scale) | X |
 
-## Patents (1)
+## Patents (2)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [US215082](../patents/US215082.md) | 1879 | Warner, Francis F. | Type-Writing Machine | low | inventor surname = designer; patent 1879, machine 1878; both wheel |
+| [US202143](../patents/US202143.md) | 1878 | Brady, Gilbert A; Warner, Francis F | Type Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1878, machine 1878; both wheel |
+| [US215082](../patents/US215082.md) | 1879 | Warner, Francis F. | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1879, machine 1878; both wheel |
 
 ## Sources
 

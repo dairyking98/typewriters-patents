@@ -32,11 +32,14 @@ tags: ["machine"]
 | Price when new | $125, 500.- marks |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (3)
+## Patents (6)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [US79265](../patents/US79265.md) | 1868 | Sholes, C. Latham; Glidden, Carlos; Soulé, Samuel W | Type Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1868, machine 1877 |
+| [US79868](../patents/US79868.md) | 1868 | Sholes, C. Latham; Glidden, Carlos; Soulé, Samuel W | Type Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1868, machine 1877 |
 | [US199382](../patents/US199382.md) | 1878 | Sholes, C. Latham | Type-Writing Machine | low | inventor surname = designer; patent 1878, machine 1877; both typebar |
+| [US200351](../patents/US200351.md) | 1878 | Sholes, C. Latham; Glidden, Carlos | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1878, machine 1877 |
 | [US207557](../patents/US207557.md) | 1878 | Sholes, C. Latham | Type-Writing Machine | low | inventor surname = designer; patent 1878, machine 1877; both typebar |
 | [US207558](../patents/US207558.md) | 1878 | Sholes, C. Latham | Type-Writing Machine | low | inventor surname = designer; patent 1878, machine 1877; both typebar |
 

@@ -1,6 +1,6 @@
 # Mohns, Julius
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Continental (Standard)](../machines/continental-standard.md) (1904)
 - [Ideal B](../machines/ideal-b.md) (1912)

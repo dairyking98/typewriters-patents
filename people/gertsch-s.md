@@ -1,6 +1,6 @@
 # Gertsch, Samuel
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Sphinx](../machines/sphinx.md) (1913)
 

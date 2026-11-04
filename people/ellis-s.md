@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [Ellis-Southwick Comp](../companies/ellis.md) (1)
+- [Ellis Adding-Typewriter Co. (Newark, New Jersey)](../companies/ellis.md) (1)
 
 ## Patents (1)
 

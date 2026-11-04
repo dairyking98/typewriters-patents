@@ -4,7 +4,7 @@ Every page in the library, by kind. Each list is one long page you can search wi
 
 | Section | What is in it |
 |---|---|
-| [Machines](../machines/README.md) | 1,045 machines, oldest first: year, maker, country, kind, price, patents, notes, links to collectors' pages |
+| [Machines](../machines/README.md) | 1,057 machines, oldest first: year, maker, country, kind, price, patents, notes, links to collectors' pages |
 | [Patents](../patents/README.md) | 10,518 patents, oldest first: summary, drawings, original document |
 | [Countries](../countries/README.md) | each country's patents and the machines made there |
 | [Mechanism features](../features/README.md) | every mechanism feature, with the patents that show it |

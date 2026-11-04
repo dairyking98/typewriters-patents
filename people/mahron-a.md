@@ -1,6 +1,6 @@
 # Mahron, Albert
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Mahron](../machines/mahron.md) (1894)
 

@@ -1,6 +1,6 @@
 # Pratt, John
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Pratt](../machines/pratt.md) (1863)
 

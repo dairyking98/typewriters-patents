@@ -7,14 +7,14 @@ Name variants: The Monarch Typewriter Comp; Monarch Typewriter Co
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Monarch 1](../machines/monarch-1.md) | 1904 | QWERTY-type keyboard | typebar | 16 |
-| [Monarch 2](../machines/monarch-2.md) | 1904 | QWERTY-type keyboard | typebar | 16 |
-| [Monarch 3, 4](../machines/monarch-3-4.md) | 1906 | QWERTY-type keyboard | typebar | 16 |
+| [Monarch 1](../machines/monarch-1.md) | 1904 | QWERTY-type keyboard | typebar | 53 |
+| [Monarch 2](../machines/monarch-2.md) | 1904 | QWERTY-type keyboard | typebar | 53 |
+| [Monarch 3, 4](../machines/monarch-3-4.md) | 1906 | QWERTY-type keyboard | typebar | 65 |
 | [Monarch 3 Wahl](../machines/monarch-3-wahl.md) | 1914 | QWERTY-type keyboard | typebar | 0 |
 
 ## Inventors
 
-[Steele, Herbert H](../people/steele-h.md) (91), [Barney, Edwin E](../people/barney-e.md) (23), [Seib, George A](../people/seib-g.md) (20), [Merritt, Henry W](../people/merritt-h.md) (18), [Young, Frank A](../people/young-f.md) (12), [Pool, Morris W](../people/pool-m.md) (10), [Coo, Thomas J](../people/coo-t.md) (6), [Josleyn, Hubbard N](../people/josleyn-h.md) (5), [Bond, Charles J](../people/bond-c.md) (4), [Brand, George B](../people/brand-g.md) (4), [Purdy, John](../people/purdy-j.md) (4), [Nielsen, Stefanus](../people/nielsen-s.md) (3), [Mosher, Charles P](../people/mosher-c.md) (3), [Curtis, Henry E](../people/curtis-h.md) (2), [Knox, Nelson F](../people/knox-n.md) (2), [Wyckoff, Lynn B](../people/wyckoff-l.md) (2), [Ney, Louis](../people/ney-l.md) (1), [Buckwell, Arthur W](../people/buckwell-a.md) (1), [Woodhouse, William Burgess](../people/woodhouse-w.md) (1), [Hennessy, John B](../people/hennessy-j.md) (1), [Morey, Charles A](../people/morey-c.md) (1), [Barney - Steele, Edwin E. - Herbert H](../people/barney-steele-e.md) (1), [Stone, Alvin Martin](../people/stone-a.md) (1), [Merritt - Pomeroy, Henry W. - Harry D](../people/merritt-pomeroy-h.md) (1), [Shepard, Charles H](../people/shepard-c.md) (1), [Edlund, John A](../people/edlund-j.md) (1), [de Prince - Riga, Tobie - Dieudonné](../people/de-prince-riga-t.md) (1), [Sholes, Frederick](../people/sholes-f.md) (1), [Rumrill, Harry B](../people/rumrill-h.md) (1), [Seib - Koerner, George A. - John W](../people/seib-koerner-g.md) (1), [Workman, Alexander H](../people/workman-a.md) (1), [Branson, Edwin F. M](../people/branson-e.md) (1), [Gill, Charles H](../people/gill-c.md) (1), [Goldberg, Morris G](../people/goldberg-m.md) (1), [Koerner, John W](../people/koerner-j.md) (1), [Miller, Verne Wayman](../people/miller-v.md) (1), [Richardson, Daniel Judson](../people/richardson-d.md) (1), [Seidelinger, Robie](../people/seidelinger-r.md) (1), [Harry, Spencer Philip](../people/harry-s.md) (1), [Fallenstein, Rudolf](../people/fallenstein-r.md) (1)
+[Steele, Herbert H](../people/steele-h.md) (92), [Barney, Edwin E](../people/barney-e.md) (24), [Seib, George A](../people/seib-g.md) (21), [Merritt, Henry W](../people/merritt-h.md) (19), [Young, Frank A](../people/young-f.md) (12), [Pool, Morris W](../people/pool-m.md) (10), [Coo, Thomas J](../people/coo-t.md) (6), [Bond, Charles J](../people/bond-c.md) (5), [Josleyn, Hubbard N](../people/josleyn-h.md) (5), [Brand, George B](../people/brand-g.md) (4), [Purdy, John](../people/purdy-j.md) (4), [Nielsen, Stefanus](../people/nielsen-s.md) (3), [Mosher, Charles P](../people/mosher-c.md) (3), [Koerner, John W](../people/koerner-j.md) (3), [Curtis, Henry E](../people/curtis-h.md) (2), [Knox, Nelson F](../people/knox-n.md) (2), [Wyckoff, Lynn B](../people/wyckoff-l.md) (2), [Ney, Louis](../people/ney-l.md) (1), [Buckwell, Arthur W](../people/buckwell-a.md) (1), [Woodhouse, William Burgess](../people/woodhouse-w.md) (1), [Hennessy, John B](../people/hennessy-j.md) (1), [Morey, Charles A](../people/morey-c.md) (1), [Stone, Alvin Martin](../people/stone-a.md) (1), [Pomeroy, Harry D](../people/pomeroy-h.md) (1), [Shepard, Charles H](../people/shepard-c.md) (1), [Edlund, John A](../people/edlund-j.md) (1), [de Prince, Tobie](../people/de-prince-t.md) (1), [Riga, Dieudonné](../people/riga-d.md) (1), [Sholes, Frederick](../people/sholes-f.md) (1), [Rumrill, Harry B](../people/rumrill-h.md) (1), [Workman, Alexander H](../people/workman-a.md) (1), [Branson, Edwin F. M](../people/branson-e.md) (1), [Gill, Charles H](../people/gill-c.md) (1), [Goldberg, Morris G](../people/goldberg-m.md) (1), [Miller, Verne Wayman](../people/miller-v.md) (1), [Richardson, Daniel Judson](../people/richardson-d.md) (1), [Seidelinger, Robie](../people/seidelinger-r.md) (1), [Harry, Spencer Philip](../people/harry-s.md) (1), [Fallenstein, Rudolf](../people/fallenstein-r.md) (1), [Woodward, Horace L](../people/woodward-h.md) (1)
 
 ## Patents assigned (238)
 
@@ -82,7 +82,7 @@ Name variants: The Monarch Typewriter Comp; Monarch Typewriter Co
 | [US892618](../patents/US892618.md) | 1908-07-07 | Pool, Morris W. | Type-Writing Machine |  |
 | [US892627](../patents/US892627.md) | 1908-07-07 | Steele, Herbert H. | Type-Writing Machine |  |
 | [US893422](../patents/US893422.md) | 1908-07-14 | Barney, Edwin E. | Type-Writing Machine |  |
-| [US896791](../patents/US896791.md) | 1908-08-25 | Barney - Steele, Edwin E. - Herbert H. | Type-Writing Machine |  |
+| [US896791](../patents/US896791.md) | 1908-08-25 | Barney, Edwin E; Steele, Herbert H | Type-Writing Machine |  |
 | [US901259](../patents/US901259.md) | 1908-10-13 | Pool, Morris W. | Type-Writing Machine |  |
 | [US901982](../patents/US901982.md) | 1908-10-27 | Merritt, Henry W. | Type-Writing Machine |  |
 | [US904155](../patents/US904155.md) | 1908-11-17 | Seib, George A. | Type-Writing Machine |  |
@@ -124,7 +124,7 @@ Name variants: The Monarch Typewriter Comp; Monarch Typewriter Co
 | [US949257](../patents/US949257.md) | 1910-02-15 | Barney, Edwin E. | Type-Writing Machine |  |
 | [US949463](../patents/US949463.md) | 1910-02-15 | Coo, Thomas J. | Type-Writing Machine |  |
 | [US950497](../patents/US950497.md) | 1910-03-01 | Steele, Herbert H. | Type-Writing Machine |  |
-| [US952749](../patents/US952749.md) | 1910-03-22 | Merritt - Pomeroy, Henry W. - Harry D. | Type-Writing Machine |  |
+| [US952749](../patents/US952749.md) | 1910-03-22 | Merritt, Henry W; Pomeroy, Harry D | Type-Writing Machine |  |
 | [US953440](../patents/US953440.md) | 1910-03-29 | Shepard, Charles H. | Type-Writing Machine |  |
 | [US953494](../patents/US953494.md) | 1910-03-29 | Steele, Herbert H. | Type-Writing Machine |  |
 | [US953816](../patents/US953816.md) | 1910-04-05 | Brand, George B. | Type-Writing Machine |  |
@@ -137,7 +137,7 @@ Name variants: The Monarch Typewriter Comp; Monarch Typewriter Co
 | [US959125](../patents/US959125.md) | 1910-05-24 | Edlund, John A. | Type-Writing Machine |  |
 | [US960427](../patents/US960427.md) | 1910-06-07 | Steele, Herbert H. | Type-Writing Machine |  |
 | [US960804](../patents/US960804.md) | 1910-06-07 | Brand, George B. | Type-Writing Machine |  |
-| [US962079](../patents/US962079.md) | 1910-06-21 | de Prince - Riga, Tobie - Dieudonné | Type-Writing Machine |  |
+| [US962079](../patents/US962079.md) | 1910-06-21 | de Prince, Tobie; Riga, Dieudonné | Type-Writing Machine |  |
 | [US962169](../patents/US962169.md) | 1910-06-21 | Sholes, Frank L. | Type-Writing Machine |  |
 | [US962591](../patents/US962591.md) | 1910-06-28 | Seib, George A. | Type-Writing Machine |  |
 | [US963328](../patents/US963328.md) | 1910-07-05 | Seib, George A. | Type-Writing Machine | typebar |
@@ -157,7 +157,7 @@ Name variants: The Monarch Typewriter Comp; Monarch Typewriter Co
 | [US975732](../patents/US975732.md) | 1910-11-15 | Steele, Herbert H. | Type-Writing Machine | typebar |
 | [US975770](../patents/US975770.md) | 1910-11-15 | Knox, Nelson F. | Type-Writing Machine | typebar |
 | [US976882](../patents/US976882.md) | 1910-11-29 | Josleyn, Hubbard N. | Type-Writing Machine |  |
-| [US978944](../patents/US978944.md) | 1910-12-20 | Seib - Koerner, George A. - John W. | Type-Writing Machine | typebar |
+| [US978944](../patents/US978944.md) | 1910-12-20 | Seib, George A; Koerner, John W | Type-Writing Machine | typebar |
 | [US979717](../patents/US979717.md) | 1910-12-27 | Steele, Herbert H. | Type-Writing Machine |  |
 | [US980729](../patents/US980729.md) | 1911-01-03 | Workman, Alexander H. | Type-Writing Machine |  |
 | [US981808](../patents/US981808.md) | 1911-01-17 | Steele, Herbert H. | Type-Writing Machine |  |
@@ -253,7 +253,7 @@ Name variants: The Monarch Typewriter Comp; Monarch Typewriter Co
 | [US1106744](../patents/US1106744.md) | 1914-08-11 | Steele, Herbert H. | Type-Writing Machine |  |
 | [US1110082](../patents/US1110082.md) | 1914-09-08 | Steele, Herbert H. | Type-Writing Machine |  |
 | [US1110356](../patents/US1110356.md) | 1914-09-15 | Steele, Herbert H. | Type-Writing Machine |  |
-| [US1119922](../patents/US1119922.md) | 1914-12-08 | Bond - Koerner, Charles J. - John W. | Type-Writing Machine |  |
+| [US1119922](../patents/US1119922.md) | 1914-12-08 | Bond, Charles J; Koerner, John W | Type-Writing Machine |  |
 | [US1126585](../patents/US1126585.md) | 1915-01-26 | Steele, Herbert H. | Type-Writing Machine |  |
 | [US1134991](../patents/US1134991.md) | 1915-04-13 | Brand, George B. | Type-Writing Machine |  |
 | [US1138992](../patents/US1138992.md) | 1915-05-11 | Steele, Herbert H. | Type-Writing Machine |  |

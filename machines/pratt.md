@@ -34,9 +34,11 @@ tags: ["machine"]
 | Price when new | none listed |
 | Rarity (Lexikon's scale) | X |
 
-## Patents (0)
+## Patents (1)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US81000](../patents/US81000.md) | 1868 | Pratt, John | Mechanical Typographer | low | inventor = designer; patent 1868, machine 1863; granted well after the machine; carrier differs (wheel vs plate) |
 
 ## Sources
 

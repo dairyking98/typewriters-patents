@@ -1,5 +1,11 @@
 # Reid, Arthur B
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own.
+
+Sources: [antiquetypewriters](https://www.antiquetypewriters.com/typewriter/hammond-1-typewriter-with-rare-accessories/)
+
 ## Patents (4)
 
 | Patent | Date | Title | Carrier | Index score |

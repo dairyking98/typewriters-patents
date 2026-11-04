@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1900 |
 | Maker | [E.C .Steams & Co](../companies/steams.md) |
-| Designer | [Schneeloch, John E. Thomas u. A](../people/schneeloch-j.md) |
+| Designer | [Thomas, John E](../people/thomas-j.md), [Schneeloch, August](../people/schneeloch-a.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |
@@ -34,9 +34,17 @@ tags: ["machine"]
 | Price when new | $100 |
 | Rarity (Lexikon's scale) | 7-8 |
 
-## Patents (0)
+## Patents (7)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US346000](../patents/US346000.md) | 1886 | Thomas, Henry J. | Type-Writing Machine | medium | inventor = designer (by a middle name); patent 1886, machine 1900; both typebar |
+| [US647035](../patents/US647035.md) | 1900 | Schneeloch, August | Type-Writing Machine | low | inventor = designer; patent 1900, machine 1900 |
+| [US798118](../patents/US798118.md) | 1905 | Schneeloch, August | Paper Holding and Guiding Mechanism | low | inventor = designer; patent 1905, machine 1900; granted well after the machine |
+| [US844756](../patents/US844756.md) | 1907 | Schneeloch, August | Type-Writing Machine | low | inventor = designer; patent 1907, machine 1900; granted well after the machine |
+| [US849339](../patents/US849339.md) | 1907 | Schneeloch, August | Ribbon Mechanism for Type-Writers | low | inventor = designer; patent 1907, machine 1900; granted well after the machine |
+| [US852400](../patents/US852400.md) | 1907 | Schneeloch, August | Line-Locking Mechanism | low | inventor = designer; patent 1907, machine 1900; granted well after the machine |
+| [US903512](../patents/US903512.md) | 1908 | Schneeloch, August | Platen-Operating Mechanism | low | inventor = designer; patent 1908, machine 1900; granted well after the machine |
 
 ## Sources
 

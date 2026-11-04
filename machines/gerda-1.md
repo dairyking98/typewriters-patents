@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "index"
-description: "Gerda 1 (1919): an index typewriter by GEORG EMIG; WALTER OEHMKE, Germany. Type wheel, 81 characters, top strike, ink roller, double shift. Sales: only very few. Price when new: about 80 / 10C.- marks."
+description: "Gerda 1 (1919): an index typewriter by Gerog Emig, Germany. Type wheel, 81 characters, top strike, ink roller, double shift. Sales: only very few. Price when new: about 80 / 10C.- marks."
 year: 1919
-maker: "GEORG EMIG; WALTER OEHMKE"
+maker: "Gerog Emig"
 country: "Germany"
 index_machine: true
 selection: "index"
@@ -23,7 +23,7 @@ tags: ["machine/index"]
 | | |
 |---|---|
 | Year | 1919 |
-| Maker | [GEORG EMIG; WALTER OEHMKE](../companies/emig.md) |
+| Maker | Gerog Emig |
 | Designer | [Emig, Georg](../people/emig-g.md) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | index |
@@ -36,13 +36,11 @@ tags: ["machine/index"]
 | Price when new | about 80 / 10C.- marks |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (0)
+## Patents (1)
 
-None linked yet.
-
-## Same maker
-
-[Gerda 2 (1921)](../machines/gerda-2.md)
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [DE393929](../patents/DE393929.md) | 1924 | Emig, Georg | Type wheel typewriter | medium | inventor = designer; patent 1924, machine 1919; granted well after the machine; both wheel |
 
 ## Sources
 

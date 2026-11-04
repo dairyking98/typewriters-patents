@@ -1,5 +1,11 @@
 # Vidal, Juan B
 
+## Machine
+
+No machine built to these patents is known.
+
+Sources: [Google Patents US865459](https://patents.google.com/patent/US865459A/en)
+
 ## Patents (9)
 
 | Patent | Date | Title | Carrier | Index score |

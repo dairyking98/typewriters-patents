@@ -1,5 +1,9 @@
 # Babcock, William Graham
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Carriage escapement improvements (1899, 1909).
+
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

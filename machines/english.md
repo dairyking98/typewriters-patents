@@ -34,9 +34,11 @@ tags: ["machine"]
 | Price when new | 390 marks |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (0)
+## Patents (1)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US464868](../patents/US464868.md) | 1891 | Hearn, Michael; Donne, Morgan | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1891, machine 1890; both typebar |
 
 ## Elsewhere on the web
 

@@ -1,5 +1,9 @@
 # Kuentzel, Hellmuth
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Kuentzel patented sheet-metal profile type levers and bearing details (1949-50), parts of typebar mechanisms.
+
 ## Assigned to
 
 - [Hellmuth Kuentzel](../companies/hellmuth.md) (7)

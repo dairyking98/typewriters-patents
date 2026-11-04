@@ -1,9 +1,5 @@
 # Schmid, August
 
-## Assigned to
-
-- [MAX SCHMID](../companies/schmid.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

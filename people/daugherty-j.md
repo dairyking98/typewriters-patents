@@ -1,6 +1,6 @@
 # Daugherty, James Denny
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Daugherty](../machines/daugherty.md) (1892)
 - [Pittsburg 9](../machines/pittsburg-9.md) (1897)

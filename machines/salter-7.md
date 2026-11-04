@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1907 |
 | Maker | [George Salter & Co](../companies/salter.md) |
-| Designer | [Foley, J. S](../people/foley-j.md), [Birch, J](../people/birch-j.md) |
+| Designer | [Foley, James Samuel](../people/foley-j.md), [Birch, J](../people/birch-j.md) |
 | Country | [England](../countries/england.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |
@@ -34,13 +34,16 @@ tags: ["machine"]
 | Price when new | about £ 14 |
 | Rarity (Lexikon's scale) | 5 |
 
-## Patents (3)
+## Patents (6)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US511416](../patents/US511416.md) | 1893 | Foley, James Samuel | Type-Writing Machine | medium | inventor = designer; patent 1893, machine 1907; both typebar |
 | [US670987](../patents/US670987.md) | 1901 | Foley, James Samuel | Ribbon Mechanism for Type-Writers | low | inventor = designer; patent 1901, machine 1907 |
 | [US682248](../patents/US682248.md) | 1901 | Foley, James Samuel | Type-Writing Machine | low | inventor = designer; patent 1901, machine 1907 |
+| [US859732](../patents/US859732.md) | 1907 | Birch, John Henry; Foley, James Samuel | Ribbon-Feed Mechanism for Type-Writing Machines | low | inventor = designer; patent 1907, machine 1907 |
+| [US876136](../patents/US876136.md) | 1908 | Birch, John Henry; Foley, James Samuel | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1907 |
+| [US876685](../patents/US876685.md) | 1908 | Birch, John Henry; Foley, James Samuel | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1907 |
 
 ## Same maker
 

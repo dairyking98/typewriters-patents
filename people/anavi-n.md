@@ -1,5 +1,9 @@
 # Anavi, Nissim
 
+## Machines designed
+
+- [Anavi](../machines/anavi.md) (1924)
+
 ## Assigned to
 
 - [NISSIM ANAVI](../companies/nissim.md) (6)

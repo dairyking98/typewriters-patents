@@ -1,9 +1,5 @@
 # Koch, Paul
 
-## Assigned to
-
-- [PAUL KOCH](../companies/koch.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

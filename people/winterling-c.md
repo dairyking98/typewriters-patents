@@ -1,6 +1,6 @@
 # Winterling, Carl
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Adler 19](../machines/adler-19.md) (1913)
 - [Archo D](../machines/archo-d.md) (1921)
@@ -11,7 +11,7 @@
 
 ## Assigned to
 
-- [CARL WINTERLING; SCHAEFER KARL](../companies/winterling.md) (5)
+- [CARL WINTERLING; SCHAEFER KARL](../companies/winterling.md) (2)
 
 ## Patents (6)
 

@@ -1,5 +1,9 @@
 # Mansel, Paul
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Siemens & Halske engineer: type-wheel setting, line-by-line printing and sleeve type-lever teleprinter patents (1931-39).
+
 ## Assigned to
 
 - [SIEMENS & HALSKE AKT GES](../companies/siemens.md) (5)

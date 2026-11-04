@@ -34,12 +34,13 @@ tags: ["machine/index"]
 | Shift | none |
 | Price when new | $15, 75 marks |
 
-## Patents (2)
+## Patents (3)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US350717](../patents/US350717.md) | 1886 | Becker, John | Type-Writing Machine | low | inventor = designer; patent 1886, machine 1890; carrier differs (typebar vs plate) |
 | [US453166](../patents/US453166.md) | 1891 | Becker, John | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1890; carrier differs (wheel vs plate) |
+| [US457336](../patents/US457336.md) | 1891 | Becker, John; Becker, George | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1890 |
 
 ## Same maker
 

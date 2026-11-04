@@ -1,9 +1,5 @@
 # Rand, James H
 
-## Assigned to
-
-- [JAMES HENRY RAND](../companies/rand.md) (1)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

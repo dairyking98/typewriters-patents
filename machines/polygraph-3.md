@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1906 |
 | Maker | [PolyphonMusikwerke](../companies/polyphonmusik.md) |
-| Designer | [Rießner, Paul](../people/rie-ner-p.md) |
+| Designer | [Rießner, Paul](../people/riessner-p.md) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |

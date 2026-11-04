@@ -12,7 +12,7 @@ strike: "top strike"
 inking: "ribbon"
 shift: "none"
 characters: "72"
-patents: 0
+patents: 2
 tags: ["machine"]
 ---
 
@@ -34,9 +34,12 @@ tags: ["machine"]
 | Price when new | $100 geplant |
 | Rarity (Lexikon's scale) | X |
 
-## Patents (0)
+## Patents (2)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US419217](../patents/US419217.md) | 1890 | Pierce, Jesse W. | Type-Writing Machine | confirmed | Pierce, Jesse W's patent for this machine (collector sources, medium confidence) |
+| [US446638](../patents/US446638.md) | 1891 | Pierce, Jesse W. | Type-Writing Machine | confirmed | Pierce, Jesse W's patent for this machine (collector sources, medium confidence) |
 
 ## Sources
 

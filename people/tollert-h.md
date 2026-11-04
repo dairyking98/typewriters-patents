@@ -1,9 +1,5 @@
 # Tollert, Hans
 
-## Assigned to
-
-- [HANS TOLLERT DR](../companies/tollert.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

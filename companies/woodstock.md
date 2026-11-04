@@ -8,8 +8,8 @@ Name variants: WOODSTOCK TYPEWRITER COMPANY; Woodstock Typewriter Co
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
 | [Woodstock 3](../machines/woodstock-3.md) | 1914 | QWERTY-type keyboard | typebar | 3 |
-| [Woodstock 4](../machines/woodstock-4.md) | 1915 | QWERTY-type keyboard | typebar | 3 |
-| [Woodstock 5](../machines/woodstock-5.md) | 1916 | QWERTY-type keyboard | typebar | 3 |
+| [Woodstock 4](../machines/woodstock-4.md) | 1915 | QWERTY-type keyboard | typebar | 5 |
+| [Woodstock 5](../machines/woodstock-5.md) | 1916 | QWERTY-type keyboard | typebar | 5 |
 | [Woodstock Electrite](../machines/woodstock-electrite.md) | 1924 | QWERTY-type keyboard |  | 0 |
 
 ## Inventors

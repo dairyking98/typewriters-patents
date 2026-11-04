@@ -1,9 +1,5 @@
 # Grauke, Karl
 
-## Assigned to
-
-- [KARL GRAUKE](../companies/grauke.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

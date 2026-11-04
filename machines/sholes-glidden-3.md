@@ -32,13 +32,19 @@ tags: ["machine"]
 | Price when new | $125 |
 | Rarity (Lexikon's scale) | 7-8 |
 
-## Patents (3)
+## Patents (9)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [US199382](../patents/US199382.md) | 1878 | Sholes, C. Latham | Type-Writing Machine | low | inventor surname = designer; patent 1878, machine 1874; both typebar |
-| [US207557](../patents/US207557.md) | 1878 | Sholes, C. Latham | Type-Writing Machine | low | inventor surname = designer; patent 1878, machine 1874; both typebar |
-| [US207558](../patents/US207558.md) | 1878 | Sholes, C. Latham | Type-Writing Machine | low | inventor surname = designer; patent 1878, machine 1874; both typebar |
+| [US199382](../patents/US199382.md) | 1878 | Sholes, C. Latham | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1878, machine 1874; both typebar |
+| [US207557](../patents/US207557.md) | 1878 | Sholes, C. Latham | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1878, machine 1874; both typebar |
+| [US207558](../patents/US207558.md) | 1878 | Sholes, C. Latham | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1878, machine 1874; both typebar |
+| [US79265](../patents/US79265.md) | 1868 | Sholes, C. Latham; Glidden, Carlos; Soulé, Samuel W | Type Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1868, machine 1874 |
+| [US79868](../patents/US79868.md) | 1868 | Sholes, C. Latham; Glidden, Carlos; Soulé, Samuel W | Type Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1868, machine 1874 |
+| [US118491](../patents/US118491.md) | 1871 | Sholes, C. Latham | Type Writer | low | inventor surname = designer; the only inventor of that surname in those years; patent 1871, machine 1874 |
+| [US182511](../patents/US182511.md) | 1876 | Sholes, C. Latham; Schwalbach, Matthias | Typewriting Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1876, machine 1874 |
+| [US200351](../patents/US200351.md) | 1878 | Sholes, C. Latham; Glidden, Carlos | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1878, machine 1874 |
+| [US207559](../patents/US207559.md) | 1878 | Sholes, C. Latham | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1878, machine 1874 |
 
 ## Same maker
 

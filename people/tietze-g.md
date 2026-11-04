@@ -1,6 +1,6 @@
 # Tietze, Gustav
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Famos](../machines/famos.md) (1910)
 

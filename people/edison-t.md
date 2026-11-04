@@ -1,5 +1,11 @@
 # Edison, Thomas A
 
+## Machine
+
+No machine of theirs has been found yet. A possible lead: Edison electric type-wheel typewriter (1872), not confirmed.
+
+Sources: [Britannica typewriter](https://www.britannica.com/technology/typewriter) · [Google Patents US133841](https://patents.google.com/patent/US133841)
+
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

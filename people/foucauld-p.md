@@ -1,6 +1,6 @@
 # Foucauld, Pierre
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Foucauld](../machines/foucauld.md) (1851)
 

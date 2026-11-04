@@ -1,6 +1,6 @@
 # Valiquet, Louis P
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [American Index](../machines/american-index.md) (1893)
 

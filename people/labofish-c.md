@@ -1,5 +1,9 @@
 # Labofish, Charles S
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Probably Union Typewriter Co, judging by who the patents were assigned to.
+
 ## Assigned to
 
 - [Union Typewriter Comp](../companies/union.md) (5)

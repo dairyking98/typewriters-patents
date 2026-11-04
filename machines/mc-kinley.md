@@ -24,7 +24,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1880 |
 | Maker | nicht fabrikmäßig hergestellt |
-| Designer | [Kinley, Carl Mc](../people/kinley-c.md) |
+| Designer | [McKinley, Carl](../people/mckinley-c.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | single key |
 | Type carrier | type wheel |
@@ -35,9 +35,11 @@ tags: ["machine"]
 | Sales | not sold |
 | Price when new | none listed |
 
-## Patents (0)
+## Patents (1)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US232741](../patents/US232741.md) | 1880 | McKinley, Carl | Type Writing Machine | medium | inventor = designer; patent 1880, machine 1880; both wheel |
 
 ## Sources
 

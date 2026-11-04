@@ -1,9 +1,12 @@
 # Gorin, Fred P
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Gorin patented tabulating/denomination and second-ribbon attachments for typewriters (Gorin & Co, Chicago).
+
 ## Assigned to
 
 - [Gorin & Co](../companies/gorin.md) (1)
-- [Fred A. Bishop + George Hancock](../companies/fred.md) (1)
 
 ## Patents (5)
 

@@ -203,7 +203,7 @@
 | [US967995](../patents/US967995.md) | 1910-08-23 | Strother, Robert H. | Type-Writing Machine | typebar |
 | [US968087](../patents/US968087.md) | 1910-08-23 | Shepard, Charles H. | Type-Writing Machine |  |
 | [US971469](../patents/US971469.md) | 1910-09-27 | Paul, John W. | Type-Writer |  |
-| [US971696](../patents/US971696.md) | 1910-10-04 | Sivertsen - Nielsen, Victor Albert Emanuel - Jens Christian | Type-Writing Machine |  |
+| [US971696](../patents/US971696.md) | 1910-10-04 | Sivertsen, Victor Albert Emanuel; Nielsen, Jens Christian | Type-Writing Machine |  |
 | [US971932](../patents/US971932.md) | 1910-10-04 | Seib, George A. | Type-Writing Machine |  |
 | [US971944](../patents/US971944.md) | 1910-10-04 | Waldheim, John | Type-Writing Machine |  |
 | [US971953](../patents/US971953.md) | 1910-10-04 | Woodward, Oscar | Type-Writing Machine |  |

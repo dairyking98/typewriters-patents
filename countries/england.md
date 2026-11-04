@@ -24,12 +24,12 @@ Typebar machines: 35 · Type-element machines: 8 · Index machines: 5. From Ding
 | [Myers](../machines/myers.md) | 1887 |  | typebar |  |
 | [Waverley](../machines/waverley.md) | 1889 | Waverley Typewriter Co. Lid | typebar |  |
 | [English](../machines/english.md) | 1890 | English Typewriter Co. Ltd | typebar |  |
-| [Gardner](../machines/gardner.md) | 1890 | KARL LIPP | type element |  |
+| [Gardner](../machines/gardner.md) | 1890 | Schreibm.fabrik Karl Lipp | type element |  |
 | [Fitch 2 B](../machines/fitch-2-b.md) | 1891 | Fitch Typewriter Comp | typebar |  |
 | [Smith, F. W.](../machines/smith-f-w.md) | 1891 |  | index |  |
 | [North](../machines/north.md) | 1892 | North American Machine Comp | typebar |  |
-| [Pneumatic (A)](../machines/pneumatic-a.md) | 1892 | Pneumatic Typewriter Co | typebar |  |
-| [Pneumatic (B)](../machines/pneumatic-b.md) | 1892 | Pneumatic Typewriter Co | typebar |  |
+| [Pneumatic (A)](../machines/pneumatic-a.md) | 1892 | Pneumatic Typewriter Co | typebar | [US531352](../patents/US531352.md), [US584491](../patents/US584491.md), [US619855](../patents/US619855.md) |
+| [Pneumatic (B)](../machines/pneumatic-b.md) | 1892 | Pneumatic Typewriter Co | typebar | [US531352](../patents/US531352.md), [US584491](../patents/US584491.md), [US619855](../patents/US619855.md) |
 | [Salter 5](../machines/salter-5.md) | 1892 | George Salter & Co | typebar |  |
 | [Maskelyne 1, 2](../machines/maskelyne-1-2.md) | 1893 | Maskelyne Typewriter Mfg. Co | typebar |  |
 | [Zerograph](../machines/zerograph.md) | 1895 | Leo Kamm | type element |  |
@@ -40,11 +40,11 @@ Typebar machines: 35 · Type-element machines: 8 · Index machines: 5. From Ding
 | [Moya Visible 1](../machines/moya-visible-1.md) | 1903 | Moya Typewniter Co | type element |  |
 | [Moya Visible 2](../machines/moya-visible-2.md) | 1906 | Moya Typewniter Co | type element |  |
 | [Salter 7](../machines/salter-7.md) | 1907 | George Salter & Co | typebar |  |
-| [Imperial A](../machines/imperial-a.md) | 1908 | Imperial Typewriter Co. Ltd | typebar | [US921269](../patents/US921269.md), [US1045059](../patents/US1045059.md) |
+| [Imperial A](../machines/imperial-a.md) | 1908 | Imperial Typewriter Co. Ltd | typebar | [US921269](../patents/US921269.md), [US1045059](../patents/US1045059.md), [US1076602](../patents/US1076602.md) |
 | [Salter 10](../machines/salter-10.md) | 1908 | George Salter & Co | typebar |  |
 | [Bar-Lock 15](../machines/bar-lock-15.md) | 1911 | Bar-Lock Typewriter Comp. Ltd | typebar |  |
 | [Salter Visible](../machines/salter-visible.md) | 1913 | George Salter & Co | typebar |  |
-| [Zalsho](../machines/zalsho.md) | 1913 | Lawrence Manufacturing Comp. Ltd | typebar | [US1112851](../patents/US1112851.md) |
+| [Zalsho](../machines/zalsho.md) | 1913 | Lawrence Manufacturing Comp. Ltd | typebar | [US1111868](../patents/US1111868.md), [US1112851](../patents/US1112851.md) |
 | [Barratt](../machines/barratt.md) | 1915 | Barratt Typewriter Co. Ltd | typebar |  |
 | [Imperial B](../machines/imperial-b.md) | 1915 | Imperial Typewriter Co. Ltd | typebar | [US921269](../patents/US921269.md), [US1045059](../patents/US1045059.md), [US1076602](../patents/US1076602.md) |
 | [Imperial C](../machines/imperial-c.md) | 1915 | Imperial Typewriter Co. Ltd | typebar | [US921269](../patents/US921269.md), [US1045059](../patents/US1045059.md), [US1076602](../patents/US1076602.md) |

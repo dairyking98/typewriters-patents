@@ -4,7 +4,6 @@
 
 - [VORM SEIDEL & NAUMANN AG](../companies/seidel.md) (17)
 - [Aktiengesellschaft vormals Seidel & Naumann](../companies/vormals.md) (3)
-- [HUGO KORNHASS](../companies/hugo.md) (2)
 - [AKTIGENGESELLSCHAFT VORM SEIDE](../companies/aktigengesellschaft.md) (1)
 
 ## Patents (24)

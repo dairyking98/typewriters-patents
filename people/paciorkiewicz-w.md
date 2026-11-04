@@ -1,6 +1,6 @@
 # Paciorkiewicz, W
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Pacior](../machines/pacior.md) (1923)
 - [Phönix 1](../machines/phonix-1.md) (1906)

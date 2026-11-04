@@ -21,7 +21,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1897 |
 | Maker | [Remington Typewriter Comp](../companies/remington.md) |
-| Designer | [Sholes, Zalmon G](../people/sholes-z.md), [Remington, F. u. C](../people/remington-f.md) |
+| Designer | [Sholes, Zalmon G](../people/sholes-z.md), [Remington, C](../people/remington-c.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |
@@ -32,7 +32,7 @@ tags: ["machine"]
 | Price when new | $97.50 |
 | Rarity (Lexikon's scale) | 7-8 |
 
-## Patents (11)
+## Patents (12)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -47,6 +47,7 @@ tags: ["machine"]
 | [US658560](../patents/US658560.md) | 1900 | Sholes, Zalmon G. | Type-Writing Machine | medium | inventor = designer; patent 1900, machine 1897; both typebar |
 | [US578679](../patents/US578679.md) | 1897 | Sholes, Zalmon G. | Type-Writing Machine | low | inventor = designer; patent 1897, machine 1897 |
 | [US578680](../patents/US578680.md) | 1897 | Sholes, Zalmon G. | Type-Writing Machine | low | inventor = designer; patent 1897, machine 1897 |
+| [US699250](../patents/US699250.md) | 1902 | Sholes, Zalmon G. | Type-Writing Machine | low | inventor = designer; patent 1902, machine 1897; granted well after the machine |
 
 ## Same maker
 

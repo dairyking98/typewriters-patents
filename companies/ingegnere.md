@@ -9,4 +9,4 @@
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
-| [DE323245](../patents/DE323245.md) | 1920-07-19 | C, Ingegnere C Olivetti & | Type lever movement device for typewriters | typebar |
+| [DE323245](../patents/DE323245.md) | 1920-07-19 |  | Type lever movement device for typewriters | typebar |

@@ -1,5 +1,9 @@
 # Ochiai, Isamu
 
+## Machine
+
+An engineer whose patents went into another maker's machines: [Nippon](../machines/nippon.md). Ochiai's 1943 patents on platen drive and sideways feed for a Japanese typewriter belong to Nippon Typewriter Co; he was a company engineer.
+
 ## Assigned to
 
 - [Nippon Typewriter Co](../companies/nippon.md) (6)

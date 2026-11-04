@@ -1,9 +1,5 @@
 # Moehling, Paul
 
-## Assigned to
-
-- [PAUL MOEHLING](../companies/moehling.md) (4)
-
 ## Patents (4)
 
 | Patent | Date | Title | Carrier | Index score |

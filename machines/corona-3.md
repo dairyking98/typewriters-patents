@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "double shift"
 characters: "84"
-patents: 22
+patents: 24
 tags: ["machine"]
 ---
 
@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | $50, 225 marks |
 | Rarity (Lexikon's scale) | I |
 
-## Patents (34)
+## Patents (37)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -54,12 +54,14 @@ tags: ["machine"]
 | [US1121039](../patents/US1121039.md) | 1914 | Petermann, Otto | Platen-Shift | high | inventor = designer; patent 1914, machine 1912; assignee = maker; both typebar |
 | [US1121040](../patents/US1121040.md) | 1914 | Petermann, Otto | Escapement Mechanism for Type-Writing Machines | high | inventor = designer; patent 1914, machine 1912; assignee = maker |
 | [US1121041](../patents/US1121041.md) | 1914 | Petermann, Otto | Platen-Shift for Type-Writing Machines | high | inventor = designer; patent 1914, machine 1912; assignee = maker; both typebar |
+| [US1130510](../patents/US1130510.md) | 1915 | Hazen, Marshman W; Petermann, Otto | Paper-Feed | high | inventor = designer; patent 1915, machine 1912; assignee = maker |
 | [US1137115](../patents/US1137115.md) | 1915 | Petermann, Otto | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1912; assignee = maker |
 | [US1140848](../patents/US1140848.md) | 1915 | Petermann, Otto | Escapement Mechanism for Type-Writing Machines | high | inventor = designer; patent 1915, machine 1912; assignee = maker |
 | [US1144238](../patents/US1144238.md) | 1915 | Petermann, Otto | Keyboard for Type-Writing Machines | high | inventor = designer; patent 1915, machine 1912; assignee = maker; both typebar |
 | [US1162507](../patents/US1162507.md) | 1915 | Petermann, Otto | Carriage for Type-Writing Machines | high | inventor = designer; patent 1915, machine 1912; assignee = maker |
 | [US1161880](../patents/US1161880.md) | 1915 | Petermann, Otto | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1912; assignee = maker |
 | [US1162508](../patents/US1162508.md) | 1915 | Petermann, Otto | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1912; assignee = maker |
+| [USRE14599](../patents/USRE14599.md) | 1919 | Petermann, Otto | Type-Writing Machine | high | inventor = designer; patent 1919, machine 1912; granted well after the machine; assignee = maker |
 | [US1081143](../patents/US1081143.md) | 1913 | Petermann, Otto | Bar Mechanism for Type-Writing Machines | medium | inventor = designer; patent 1913, machine 1912; both typebar |
 | [US1087459](../patents/US1087459.md) | 1914 | Petermann, Otto | Bar Mechanism for Type-Writing Machines | medium | inventor = designer; patent 1914, machine 1912; both typebar |
 | [JP21618](../patents/JP21618.md) | 1909 | Petermann, Otto | Typewriter | low | inventor = designer; patent 1909, machine 1912 |
@@ -72,6 +74,7 @@ tags: ["machine"]
 | [US1081145](../patents/US1081145.md) | 1913 | Petermann, Otto | Type-Writing Machine | low | inventor = designer; patent 1913, machine 1912 |
 | [US1089345](../patents/US1089345.md) | 1914 | Petermann, Otto | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1912 |
 | [US1088924](../patents/US1088924.md) | 1914 | Petermann, Otto | Carriage for Type-Writing Machines | low | inventor = designer; patent 1914, machine 1912 |
+| [US1094560](../patents/US1094560.md) | 1914 | Hazen, Marshman W; Petermann, Otto | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1912 |
 
 ## Same maker
 

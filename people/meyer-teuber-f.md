@@ -1,6 +1,6 @@
 # Meyer-Teuber, F
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Saturn](../machines/saturn.md) (1899)
 

@@ -1,5 +1,11 @@
 # Hopkins, William W
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Probably Moon-Hopkins Billing Machine Co, judging by who the patents were assigned to.
+
+Sources: [Patent assignee data](https://patents.google.com/patent/US613201)
+
 ## Assigned to
 
 - [Moon-Hopkins Billing Machine Comp](../companies/moon.md) (7)

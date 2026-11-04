@@ -1,9 +1,5 @@
 # Carter, Byron B
 
-## Assigned to
-
-- [Harold M. van Hoesen](../companies/harold.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -11,7 +11,7 @@ strike: "front strike"
 inking: "ink pad"
 shift: "none"
 characters: "37"
-patents: 0
+patents: 1
 tags: ["machine"]
 ---
 
@@ -33,9 +33,20 @@ tags: ["machine"]
 | Sales | not sold |
 | Price when new | kein X Klasse XX |
 
-## Patents (0)
+## Patents (10)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US599397](../patents/US599397.md) | 1898 | Marshman, Newman R; Burridge, Lee S | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1898, machine 1898; assignee = maker; both plate |
+| [US314996](../patents/US314996.md) | 1885 | Burridge, Lee S; Marshman, Newman R | Type Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1885, machine 1898; carrier differs (typebar vs plate) |
+| [US315386](../patents/US315386.md) | 1885 | Burridge, Lee S; Marshman, Newman R | Type Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1885, machine 1898; carrier differs (typebar vs plate) |
+| [US565171](../patents/US565171.md) | 1896 | Marshman, Newman R; Burridge, Lee S | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1896, machine 1898 |
+| [US575145](../patents/US575145.md) | 1897 | Burridge, Lee S; Marshman, Newman R | Substitute for Inking-Ribbons in Type-Writing Machines | low | inventor surname = designer; the only inventor of that surname in those years; patent 1897, machine 1898 |
+| [US575146](../patents/US575146.md) | 1897 | Burridge, Lee S; Marshman, Newman R | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1897, machine 1898 |
+| [US575147](../patents/US575147.md) | 1897 | Burridge, Lee S; Marshman, Newman R | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1897, machine 1898 |
+| [US636156](../patents/US636156.md) | 1899 | Marshman, Newman R. | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1899, machine 1898; carrier differs (wheel vs plate) |
+| [US638131](../patents/US638131.md) | 1899 | Marshman, Newman R. | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1899, machine 1898 |
+| [US672680](../patents/US672680.md) | 1901 | Marshman, Newman R. | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1901, machine 1898; carrier differs (wheel vs plate) |
 
 ## Same maker
 

@@ -1,9 +1,5 @@
 # Nolte, Paul
 
-## Assigned to
-
-- [PAUL NOLTE](../companies/nolte.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

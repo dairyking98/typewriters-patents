@@ -1,9 +1,5 @@
 # Jacobsen, Johannes
 
-## Assigned to
-
-- [JOHANNES JACOBSEN](../companies/johannes.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "Phönix (1924): a typebar typewriter by AUGUST HEGELING C, Germany. Typebar, 88 characters, front strike, ribbon, single shift. Sales: very modest. Price when new: 300 marks."
+description: "Phönix (1924): a typebar typewriter by Hegeling-Werke A.G, Germany. Typebar, 88 characters, front strike, ribbon, single shift. Sales: very modest. Price when new: 300 marks."
 year: 1924
-maker: "AUGUST HEGELING C"
+maker: "Hegeling-Werke A.G"
 country: "Germany"
 index_machine: false
 selection: "QWERTY-type keyboard"
@@ -21,7 +21,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1924 |
-| Maker | [AUGUST HEGELING C](../companies/hegeling.md) |
+| Maker | [Hegeling-Werke A.G](../companies/hegeling.md) |
 | Designer | [Grützmann, Paul](../people/grutzmann-p.md) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | QWERTY-type keyboard |

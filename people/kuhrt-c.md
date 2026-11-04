@@ -1,6 +1,6 @@
 # Kührt, Carl F
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Franconia 1](../machines/franconia-1.md) (1909)
 - [Minerva 1](../machines/minerva-1.md) (1909)

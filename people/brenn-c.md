@@ -1,9 +1,5 @@
 # Brenn, Carl William
 
-## Assigned to
-
-- [CARL WILLIAM BRENN](../companies/brenn.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

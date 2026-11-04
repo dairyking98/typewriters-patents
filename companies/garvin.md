@@ -1,14 +1,15 @@
-# Garvin Machine Comp
+# Garvin Machine Co
 
-Name variants: The Garvin Machine Comp; Garvin Machine Co
+Name variants: Garvin Machine Co; The Garvin Machine Comp
 
 
-## Machines (2)
+## Machines (3)
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Peoples](../machines/peoples.md) | 1891 | single key | type wheel | 15 |
+| [Peoples](../machines/peoples.md) | 1891 | single key | type wheel | 19 |
 | [Crary](../machines/crary.md) | 1894 | Ideal (DHIATENSOR) keyboard | typebar | 5 |
+| [Kleidograph](../machines/kleidograph.md) | 1894 | other (12 keys, for the blind) |  | 3 |
 
 ## Inventors
 

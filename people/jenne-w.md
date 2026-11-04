@@ -6,10 +6,11 @@
 - [Remington Typewriter Comp](../companies/remington.md) (2)
 - [Standard Typewriter Comp](../companies/standard.md) (1)
 
-## Patents (9)
+## Patents (10)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
+| [US199263](../patents/US199263.md) | 1878-01-15 | Type-Writing Machine |  | -2.3 |
 | [US229707](../patents/US229707.md) | 1880-07-06 | Reel for Type-Writing Machines |  | 0.0 |
 | [US349349](../patents/US349349.md) | 1886-09-21 | Type-Writing Machine |  | 0.0 |
 | [US462947](../patents/US462947.md) | 1891-11-10 | Type-Writing Machine |  | -0.9 |

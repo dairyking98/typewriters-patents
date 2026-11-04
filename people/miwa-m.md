@@ -1,5 +1,9 @@
 # Miwa, Mataichi
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own.
+
 ## Patents (13)
 
 | Patent | Date | Title | Carrier | Index score |

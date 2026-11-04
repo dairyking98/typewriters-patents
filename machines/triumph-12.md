@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "90"
-patents: 0
+patents: 3
 tags: ["machine"]
 ---
 
@@ -38,9 +38,13 @@ tags: ["machine"]
 
 - 1936: standard, segment shift. Type basket (segment) moves for shift, not the carriage; standard keyboard DIN 2112 from 1936.
 
-## Patents (0)
+## Patents (3)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [DE346702](../patents/DE346702.md) | 1922 | Gruetzmann, Heinrich | Column adjuster | confirmed | Gruetzmann, Heinrich's patent for this machine (collector sources, medium confidence) |
+| [DE360571](../patents/DE360571.md) | 1922 | Gruetzmann, Heinrich | Decimal tab for typewriters | confirmed | Gruetzmann, Heinrich's patent for this machine (collector sources, medium confidence) |
+| [DE367699](../patents/DE367699.md) | 1923 | Gruetzmann, Heinrich | Automatic reversing device for the ribbon of typewriters | confirmed | Gruetzmann, Heinrich's patent for this machine (collector sources, medium confidence) |
 
 ## Same maker
 

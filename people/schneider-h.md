@@ -1,9 +1,5 @@
 # Schneider, Herman B
 
-## Assigned to
-
-- [HENRY WELTI SCHNEIDER](../companies/welti.md) (1)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -21,7 +21,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1901 |
 | Maker | nicht fabrikmäßig hergestellt |
-| Designer | [Faber, Pastor](../people/faber-p.md) |
+| Designer | [Faber](../people/faber.md) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | full keyboard (one key per character) |
 | Type carrier | push-rod typebars |
@@ -32,9 +32,11 @@ tags: ["machine"]
 | Price when new | none listed |
 | Rarity (Lexikon's scale) | X: - |
 
-## Patents (0)
+## Patents (1)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US680321](../patents/US680321.md) | 1901 | Faber, Wilhelm | Carriage for Type-Writers | low | inventor surname = designer; the only inventor of that surname in those years; patent 1901, machine 1901 |
 
 ## Sources
 

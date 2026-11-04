@@ -1,6 +1,6 @@
 # Pfau, Max
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Groma Standard](../machines/groma-standard.md) (1919)
 - [Groma K](../machines/groma-k.md) (1926)

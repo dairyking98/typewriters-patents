@@ -1,6 +1,6 @@
 # Bamberger, J. W
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Helios 1, 2](../machines/helios-1-2.md) (1909)
 - [Helios 3](../machines/helios-3.md) (1909)

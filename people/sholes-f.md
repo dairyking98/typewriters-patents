@@ -4,10 +4,11 @@
 
 - [Monarch Typewriter Comp](../companies/monarch.md) (1)
 
-## Patents (7)
+## Patents (8)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
+| [US216232](../patents/US216232.md) | 1879-06-03 | Type Writing Machine |  | -0.5 |
 | [US225078](../patents/US225078.md) | 1880-03-02 | Type Writing Machine |  | 0.0 |
 | [US474533](../patents/US474533.md) | 1892-05-10 | Type-Writing Machine |  | -1.4 |
 | [US697678](../patents/US697678.md) | 1902-04-15 | Type-Writing Machine | typebar | -17.4 |

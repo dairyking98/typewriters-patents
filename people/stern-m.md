@@ -3,7 +3,6 @@
 ## Assigned to
 
 - [Egry Register Comp](../companies/egry.md) (1)
-- [MILTON CHARLES STERN; WILLIAM CHARLES PFEIFFER](../companies/milton.md) (1)
 
 ## Patents (2)
 

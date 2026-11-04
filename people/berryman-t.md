@@ -1,9 +1,5 @@
 # Berryman, Thomas James
 
-## Assigned to
-
-- [THOMAS JAMES BERRYMAN](../companies/berryman.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

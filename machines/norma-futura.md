@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "norma, futura (1964): a typebar typewriter by GEORG KELLER, Germany. Typebar."
+description: "norma, futura (1964): a typebar typewriter by Keller & Knappich GmbH, Germany. Typebar."
 year: 1964
-maker: "GEORG KELLER"
+maker: "Keller & Knappich GmbH"
 country: "Germany"
 index_machine: false
 carrier: "typebar"
@@ -18,7 +18,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1964 |
-| Maker | [GEORG KELLER](../companies/keller.md) |
+| Maker | [Keller & Knappich GmbH](../companies/keller.md) |
 | Country | [Germany](../countries/germany.md) |
 | Type carrier | typebar |
 

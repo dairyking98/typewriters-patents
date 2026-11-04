@@ -12,7 +12,7 @@ strike: "top strike"
 inking: "ribbon"
 shift: "double shift"
 characters: "96"
-patents: 2
+patents: 3
 tags: ["machine"]
 ---
 
@@ -34,12 +34,13 @@ tags: ["machine"]
 | Price when new | £ 10., 360 marks |
 | Rarity (Lexikon's scale) | 7-8 ° |
 
-## Patents (7)
+## Patents (8)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US921269](../patents/US921269.md) | 1909 | Moya, Hidalgo | Type-Writer of the Type-Bar Class | high | inventor = designer; patent 1909, machine 1908; assignee = maker |
 | [US1045059](../patents/US1045059.md) | 1912 | Moya, Hidalgo | Type-Writer | high | inventor = designer; patent 1912, machine 1908; assignee = maker |
+| [US1076602](../patents/US1076602.md) | 1913 | Moya, Hidalgo | Type-Bar Mechanism for Type-Writers | high | inventor = designer; patent 1913, machine 1908; granted well after the machine; assignee = maker; both typebar |
 | [US752795](../patents/US752795.md) | 1904 | Moya, Hidalgo | Type-Writer | medium | inventor = designer; patent 1904, machine 1908; both typebar |
 | [US752792](../patents/US752792.md) | 1904 | Moya, Hidalgo | Type-Writing Machine | low | inventor = designer; patent 1904, machine 1908; carrier differs (wheel vs typebar) |
 | [US752793](../patents/US752793.md) | 1904 | Moya, Hidalgo | Type-Writing Machine | low | inventor = designer; patent 1904, machine 1908; carrier differs (wheel vs typebar) |

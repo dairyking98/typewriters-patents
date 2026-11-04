@@ -34,11 +34,18 @@ tags: ["machine"]
 | Price when new | about 380 marks |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (1)
+## Patents (8)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [US979355](../patents/US979355.md) | 1910 | Tanner, Frank J. | Type-Writing Machine | low | inventor surname = designer; patent 1910, machine 1912; both typebar |
+| [US979355](../patents/US979355.md) | 1910 | Tanner, Frank J. | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1910, machine 1912; both typebar |
+| [US1048974](../patents/US1048974.md) | 1912 | Jones, Iwan E; Tanner, Frank J | Type-Writer | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1912, machine 1912; both typebar |
+| [US912508](../patents/US912508.md) | 1909 | Tanner, Frank J. | Tabulating Device for Type-Writing Machines | low | inventor surname = designer; the only inventor of that surname in those years; patent 1909, machine 1912 |
+| [US929896](../patents/US929896.md) | 1909 | Tanner, Frank J; Griffin, Ellsworth | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1909, machine 1912 |
+| [US938350](../patents/US938350.md) | 1909 | Tanner, Frank J; Jones, Iwan E | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1909, machine 1912 |
+| [US964135](../patents/US964135.md) | 1910 | Tanner, Frank J; Jones, Iwan E | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1910, machine 1912 |
+| [US996538](../patents/US996538.md) | 1911 | Tanner, Frank J; Griffin, Ellsworth | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1911, machine 1912 |
+| [US1012113](../patents/US1012113.md) | 1911 | Tanner, Frank J; Jones, Iwan E | Paper-Feeding Mechanism for Type-Writing Machines | low | inventor surname = designer; the only inventor of that surname in those years; patent 1911, machine 1912 |
 
 ## Same maker
 

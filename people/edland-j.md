@@ -1,13 +1,9 @@
 # Edland, Joe E
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Edland 1](../machines/edland-1.md) (1891)
 - [Edland 2](../machines/edland-2.md) (1894)
-
-## Assigned to
-
-- [John M. van Orden](../companies/van.md) (1)
 
 ## Patents (2)
 

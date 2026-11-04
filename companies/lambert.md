@@ -5,4 +5,4 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Lambert](../machines/lambert.md) | 1896 |  | type plate | 2 |
+| [Lambert](../machines/lambert.md) | 1896 |  | type plate | 5 |

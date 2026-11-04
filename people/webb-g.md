@@ -3,10 +3,10 @@
 ## Assigned to
 
 - [Wyckoff](../companies/wyckoff.md) (36)
-- [Remington Typewriter Comp](../companies/remington.md) (7)
+- [Remington Typewriter Comp](../companies/remington.md) (8)
 - [Yost Writing Machine Comp](../companies/yost.md) (1)
 
-## Patents (45)
+## Patents (46)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@
 | [US465905](../patents/US465905.md) | 1891-12-29 | Type-Writing Machine |  | -2.5 |
 | [US470273](../patents/US470273.md) | 1892-03-08 | Type-Writing Machine |  | 0.0 |
 | [US471710](../patents/US471710.md) | 1892-03-29 | Type-Writing Machine | sliding bars | -0.9 |
+| [US473718](../patents/US473718.md) | 1892-04-26 | Type-Writing Machine and Ribbon Holder Thereof |  | 0.0 |
 | [US478147](../patents/US478147.md) | 1892-07-05 | Type-Writing Machine |  | 0.0 |
 | [US480305](../patents/US480305.md) | 1892-08-09 | Type-Writing Machine |  | -6.7 |
 | [US480306](../patents/US480306.md) | 1892-08-09 | Type-Writing Machine |  | -2.7 |

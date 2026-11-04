@@ -1,9 +1,5 @@
 # Karstedt, Paul
 
-## Assigned to
-
-- [PAUL KARSTEDT](../companies/karstedt.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

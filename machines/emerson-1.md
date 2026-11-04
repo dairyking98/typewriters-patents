@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | $50 |
 | Rarity (Lexikon's scale) | 7-8 |
 
-## Patents (17)
+## Patents (24)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -49,12 +49,19 @@ tags: ["machine"]
 | [US726235](../patents/US726235.md) | 1903 | Uhlig, Richard W. | Inking Mechanism for Type-Writing Machines | low | inventor = designer; patent 1903, machine 1907 |
 | [US735179](../patents/US735179.md) | 1903 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1903, machine 1907; carrier differs (wheel vs typebar) |
 | [US757982](../patents/US757982.md) | 1904 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1904, machine 1907 |
+| [US887192](../patents/US887192.md) | 1908 | Hazen, Marshman W; Uhlig, Richard W | Type-Writer | low | inventor = designer; patent 1908, machine 1907; carrier differs (wheel vs typebar) |
 | [US962727](../patents/US962727.md) | 1910 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1907 |
 | [US965346](../patents/US965346.md) | 1910 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1907 |
 | [US965347](../patents/US965347.md) | 1910 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1907 |
 | [US965421](../patents/US965421.md) | 1910 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1907 |
 | [US970668](../patents/US970668.md) | 1910 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1907 |
 | [US974314](../patents/US974314.md) | 1910 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1907 |
+| [US1021386](../patents/US1021386.md) | 1912 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1912, machine 1907; granted well after the machine |
+| [US1069359](../patents/US1069359.md) | 1913 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1913, machine 1907; granted well after the machine |
+| [US1098925](../patents/US1098925.md) | 1914 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1907; granted well after the machine |
+| [US1114315](../patents/US1114315.md) | 1914 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1907; granted well after the machine |
+| [US1114316](../patents/US1114316.md) | 1914 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1907; granted well after the machine |
+| [US1117279](../patents/US1117279.md) | 1914 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1907; granted well after the machine |
 
 ## Same maker
 

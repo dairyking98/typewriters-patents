@@ -1,9 +1,5 @@
 # Stroedel, Georg
 
-## Assigned to
-
-- [GEORG STROEDEL](../companies/stroedel.md) (4)
-
 ## Patents (4)
 
 | Patent | Date | Title | Carrier | Index score |

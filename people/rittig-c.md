@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [CURT LEHMANN](../companies/curt.md) (1)
+- [CURT RITTIG; REINHOLD PANIER](../companies/curt-rittig.md) (1)
 
 ## Patents (1)
 

@@ -1,9 +1,5 @@
 # Schoenberg, Gustav
 
-## Assigned to
-
-- [GUSTAV SCHOENBERG](../companies/schoenberg.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

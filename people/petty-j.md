@@ -1,9 +1,5 @@
 # Petty, John Paxton
 
-## Assigned to
-
-- [JOHN PAXTON PETTY; WILLIAM CHRISTOPHER AYLARD](../companies/paxton.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

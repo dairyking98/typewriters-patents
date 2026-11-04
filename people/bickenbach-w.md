@@ -1,9 +1,5 @@
 # Bickenbach, Wilhelm
 
-## Assigned to
-
-- [WILHELM BICKENBACH](../companies/bickenbach.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,8 +1,12 @@
 # Redfield, Casper L
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Assigned to
 
-- [Chicago Matrix Machine Comp](../companies/chicago.md) (21)
+- [Chicago Matrix Machine Comp](../companies/chicago-matrix.md) (21)
 
 ## Patents (21)
 

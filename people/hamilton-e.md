@@ -1,5 +1,9 @@
 # Hamilton, Emery M
 
+## Machines designed
+
+- [Hamilton Automatic](../machines/hamilton-automatic.md) (1888)
+
 ## Assigned to
 
 - [Hamilton Type-Writer Comp](../companies/hamilton.md) (2)

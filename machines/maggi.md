@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1881 |
 | Maker | nicht fabrikmäßig hergestellt |
-| Designer | [Maggi, Fa](../people/maggi-f.md), [Comp](../people/comp.md) |
+| Designer | Fa. Maggi & Comp. |
 | Country | [Italy](../countries/italy.md) |
 | Selection | Ideal (DHIATENSOR) keyboard |
 | Type carrier | typebar |

@@ -36,9 +36,12 @@ tags: ["machine/index"]
 | Price when new | no sale price |
 | Rarity (Lexikon's scale) | X |
 
-## Patents (0)
+## Patents (2)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US285265](../patents/US285265.md) | 1883 | Horton, Edward E. | Type-Writer | low | inventor surname = designer; the only inventor of that surname in those years; patent 1883, machine 1883; carrier differs (wheel vs plate) |
+| [US286824](../patents/US286824.md) | 1883 | Horton, Edward E. | Type-Writer | low | inventor surname = designer; the only inventor of that surname in those years; patent 1883, machine 1883 |
 
 ## Sources
 

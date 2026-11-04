@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "70"
-patents: 0
+patents: 3
 tags: ["machine"]
 ---
 
@@ -37,9 +37,13 @@ tags: ["machine"]
 
 - 1925; ribbon version 1927: typebar, toy-class. Four-row keyboard, simple shift, steel type on bars, inked roll (Farbroellchen) easy to change; Mk 36; also sold as Amka, Beko, Berni, Student; an ad price of "108 Mk" is OCR-uncertain
 
-## Patents (0)
+## Patents (3)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [DE346702](../patents/DE346702.md) | 1922 | Gruetzmann, Heinrich | Column adjuster | confirmed | Gruetzmann, Heinrich's patent for this machine (collector sources, medium confidence) |
+| [DE360571](../patents/DE360571.md) | 1922 | Gruetzmann, Heinrich | Decimal tab for typewriters | confirmed | Gruetzmann, Heinrich's patent for this machine (collector sources, medium confidence) |
+| [DE367699](../patents/DE367699.md) | 1923 | Gruetzmann, Heinrich | Automatic reversing device for the ribbon of typewriters | confirmed | Gruetzmann, Heinrich's patent for this machine (collector sources, medium confidence) |
 
 ## Same maker
 

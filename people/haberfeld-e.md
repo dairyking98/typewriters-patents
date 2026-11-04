@@ -1,8 +1,8 @@
 # Haberfeld, Erwin O
 
-## Assigned to
+## Machine
 
-- [ERWIN O HABERFELD](../companies/erwin.md) (21)
+The patents are for parts and attachments, not a machine of their own. Haberfeld patented sheet-insertion and invoice-sheet feeding devices and paper guides for typewriters; accessories rather than a machine.
 
 ## Patents (21)
 

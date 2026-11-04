@@ -1,6 +1,6 @@
 # Wirt
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Wirt](../machines/wirt.md) (1909)
 

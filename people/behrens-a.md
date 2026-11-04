@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [ADOLF REISSER](../companies/adolf.md) (1)
+- [ADOLF BORDT & BEHRENS](../companies/adolf-bordt.md) (1)
 
 ## Patents (1)
 

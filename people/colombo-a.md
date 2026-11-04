@@ -1,5 +1,9 @@
 # Colombo, Achille
 
+## Machine
+
+No machine built to these patents is known.
+
 ## Assigned to
 
 - [Achille Colombo](../companies/achille.md) (2)

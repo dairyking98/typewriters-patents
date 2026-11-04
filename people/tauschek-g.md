@@ -1,8 +1,13 @@
 # Tauschek, Gustav
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Austrian engineer (Vienna 1899 - Zurich 1945), mainly punched-card and accounting machines, whose typewriter patents are drive and printing-unit devices assigned to IBM. Not a typewriter maker.
+
+Sources: [Deutsche Biographie](https://www.deutsche-biographie.de/sfz130617.html) · [Google Patents AT119982B](https://patents.google.com/patent/AT119982B/de)
+
 ## Assigned to
 
-- [GUSTAV TAUSCHEK](../companies/tauschek.md) (7)
 - [TABULATING MACHINE COMPANY](../companies/tabulating.md) (3)
 - [Ibm Deutschland](../companies/ibm.md) (1)
 

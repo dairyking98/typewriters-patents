@@ -18,7 +18,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1904 |
-| Maker | [Justin Wm. Bamberger & Co](../companies/justin.md) |
+| Maker | [Justin Wm. Bamberger & Co](../companies/justin-wm.md) |
 | Country | [Germany](../countries/germany.md) |
 | Type carrier | typebar |
 

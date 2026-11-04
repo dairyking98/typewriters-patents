@@ -1,5 +1,11 @@
 # Ireland, Ward S
 
+## Machine
+
+Their machine was a shorthand writer (Ireland Stenotype), outside this library's scope for now. A light chord-keyed shorthand machine for court reporters, built and sold by Ireland's own company from about 1911-12, printing on a paper strip. Its patents here cover the keyboard, ribbon reel and stenographic printing mechanisms.
+
+Sources: [Stenograph](https://www.stenograph.com/history-writers) · [MOTAT](https://collection.motat.org.nz/objects/12482) · [Ken's Office](https://kensoffice.blogspot.com/p/brief-history-of-stenograph-machine.html)
+
 ## Patents (14)
 
 | Patent | Date | Title | Carrier | Index score |

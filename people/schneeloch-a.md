@@ -1,11 +1,15 @@
 # Schneeloch, August
 
+## Machines designed
+
+- [Stearns 2, 4](../machines/stearns-2-4.md) (1900)
+
 ## Assigned to
 
-- [E. C. Stearns & Co](../companies/stearns.md) (10)
+- [E. C. Stearns & Co](../companies/stearns.md) (11)
 - [Oliver Typewriter Comp](../companies/oliver.md) (2)
 
-## Patents (14)
+## Patents (15)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -21,5 +25,6 @@
 | [US1058632](../patents/US1058632.md) | 1913-04-08 | Controlling Means for Paper-Feed Rollers |  | 0.0 |
 | [US1058907](../patents/US1058907.md) | 1913-04-15 | Type-Writing Machine |  | -0.4 |
 | [US1060135](../patents/US1060135.md) | 1913-04-29 | Type-Writing Machine |  | -3.1 |
+| [US1061018](../patents/US1061018.md) | 1913-05-06 | Type-Bar for Type-Writing Machines | typebar | -0.9 |
 | [US1163563](../patents/US1163563.md) | 1915-12-07 | Line-Spacing Mechanism for Type-Writers |  | 0.0 |
 | [US1163564](../patents/US1163564.md) | 1915-12-07 | Platen-Operating Mechanism for Type-Writers | sliding bars | -0.6 |

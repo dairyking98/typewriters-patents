@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "Hassia (1907): a typebar typewriter by JEAN BERGMANN, Germany. Typebar, 90 characters, front strike, ribbon, single shift. Sales: not very many. Price when new: 350 marks."
+description: "Hassia (1907): a typebar typewriter by Jean Voelker & Co, Germany. Typebar, 90 characters, front strike, ribbon, single shift. Sales: not very many. Price when new: 350 marks."
 year: 1907
-maker: "JEAN BERGMANN"
+maker: "Jean Voelker & Co"
 country: "Germany"
 index_machine: false
 selection: "QWERTY-type keyboard"
@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "90"
-patents: 0
+patents: 3
 tags: ["machine"]
 ---
 
@@ -21,7 +21,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1907 |
-| Maker | [JEAN BERGMANN](../companies/jean.md) |
+| Maker | [Jean Voelker & Co](../companies/jean-voelker.md) |
 | Designer | [Wasem, Hermann](../people/wasem-h.md) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | QWERTY-type keyboard |
@@ -38,9 +38,13 @@ tags: ["machine"]
 
 - 1905-06: typebar, front strike, visible. Voelker design; reworked by Wasem; model "1"
 
-## Patents (0)
+## Patents (3)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US856377](../patents/US856377.md) | 1907 | Völker, Jean | Type-Writer | confirmed | Völker, Jean's patent for this machine (collector sources, medium confidence) |
+| [US884691](../patents/US884691.md) | 1908 | Völker, Jean | Ribbon-Feed Mechanism for Type-Writers | confirmed | Völker, Jean's patent for this machine (collector sources, medium confidence) |
+| [US886557](../patents/US886557.md) | 1908 | Völker, Jean | Type-Writing Machine | confirmed | Völker, Jean's patent for this machine (collector sources, medium confidence) |
 
 ## Sources
 

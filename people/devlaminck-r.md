@@ -1,13 +1,9 @@
 # Devlaminck, R. S
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Celtic 1](../machines/celtic-1.md) (1920)
 - [Celtic 2](../machines/celtic-2.md) (1923)
-
-## Assigned to
-
-- [ROBERT STEPHANE DEVLAMINCK](../companies/stephane.md) (1)
 
 ## Patents (1)
 

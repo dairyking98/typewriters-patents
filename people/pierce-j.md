@@ -1,5 +1,9 @@
 # Pierce, Jesse W
 
+## Machine
+
+Their machine is in the library: [Pierce](../machines/pierce.md). Typebar machine with 72 keys and a sliding feed plate for many sheets, patented 1890. Dingwerth lists a Pierce machine as not factory-made, no sales, 100 dollars planned.
+
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

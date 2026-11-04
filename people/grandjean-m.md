@@ -1,5 +1,11 @@
 # Grandjean, Marc
 
+## Machine
+
+Their machine was a shorthand writer (Grandjean Stenotype), outside this library's scope for now. French shorthand machine, a chorded 21-key stenotype developed by Marc Grandjean from 1909 and manufactured by his firm from 1923. His German patents cover its paper-roll, ribbon and take-up mechanisms.
+
+Sources: [Museo Nicolis](https://www.museonicolis.com/en/?p=154012) · [hquast.de](http://www.hquast.de/Einzelne/Grandjean_Steno.htm) · [Wikipedia Stenotype](https://en.wikipedia.org/wiki/Stenotype)
+
 ## Assigned to
 
 - [MARC GRANDJEAN](../companies/marc.md) (6)

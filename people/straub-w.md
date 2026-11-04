@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [Electric Typewriter Comp. Inc](../companies/electric.md) (1)
+- [Electric Time Recorder Comp](../companies/electric-time.md) (1)
 
 ## Patents (1)
 

@@ -18,11 +18,11 @@ Typebar machines: 18 · Type-element machines: 5 · Index machines: 5. From Ding
 | [Progin](../machines/progin.md) | 1833 |  | typebar |  |
 | [Foucauld](../machines/foucauld.md) | 1851 |  | typebar |  |
 | [Guillemot](../machines/guillemot.md) | 1859 |  | type element |  |
-| [La Parisienne](../machines/la-parisienne.md) | 1886 | Emest Enjalbert | index |  |
-| [Gardner](../machines/gardner.md) | 1890 | KARL LIPP | type element |  |
+| [La Parisienne](../machines/la-parisienne.md) | 1886 |  | index |  |
+| [Gardner](../machines/gardner.md) | 1890 | Schreibm.fabrik Karl Lipp | type element |  |
 | [Eureka](../machines/eureka-2.md) | 1896 | Simplex Typewr. Co | index |  |
 | [Lambert](../machines/lambert.md) | 1896 | Lambert Typewriter Co. u.a | type element |  |
-| [Dactyle](../machines/dactyle.md) | 1900 | Blickensderfer Manufacturing Comp | type element | [US410662](../patents/US410662.md), [US432296](../patents/US432296.md), [US457298](../patents/US457298.md), [US457333](../patents/US457333.md) +3 |
+| [Dactyle](../machines/dactyle.md) | 1900 | Blickensderfer Manufacturing Comp | type element | [US410662](../patents/US410662.md), [US432295](../patents/US432295.md), [US432296](../patents/US432296.md), [US432297](../patents/US432297.md) +11 |
 | [Typo (A)](../machines/typo-a.md) | 1908 | Manufacture Franc. d’ Armes et Cycles | typebar |  |
 | [Japy 3](../machines/japy-3.md) | 1910 | Japy Freres & Cie | typebar |  |
 | [Nouveau Siècle](../machines/nouveau-siecle.md) | 1912 | Meyer to Nuese | index |  |

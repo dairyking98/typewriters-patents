@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "84"
-patents: 7
+patents: 8
 tags: ["machine"]
 ---
 
@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | sehr preiswert |
 | Rarity (Lexikon's scale) | 3-4 |
 
-## Patents (20)
+## Patents (22)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -45,6 +45,8 @@ tags: ["machine"]
 | [US1128571](../patents/US1128571.md) | 1915 | Barr, John H. | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1920; assignee = maker |
 | [US1130875](../patents/US1130875.md) | 1915 | Barr, John H. | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1920; assignee = maker |
 | [US1153668](../patents/US1153668.md) | 1915 | Barr, John H. | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1920; assignee = maker |
+| [US1164056](../patents/US1164056.md) | 1915 | Barr, John H; Barney, Edwin E | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1920; assignee = maker; both typebar |
+| [US903443](../patents/US903443.md) | 1908 | Brown, Alexander T; Barr, John H | Type-Writing Machine | medium | inventor = designer; patent 1908, machine 1920; both typebar |
 | [US942853](../patents/US942853.md) | 1909 | Barr, John H. | Type-Writing Machine | medium | inventor = designer; patent 1909, machine 1920; both typebar |
 | [US969326](../patents/US969326.md) | 1910 | Barr, John H. | Type-Writing Machine | medium | inventor = designer; patent 1910, machine 1920; both typebar |
 | [US1000361](../patents/US1000361.md) | 1911 | Barr, John H. | Type-Writing Machine | medium | inventor = designer; patent 1911, machine 1920; both typebar |

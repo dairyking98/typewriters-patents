@@ -1,12 +1,8 @@
 # Schueler, Franz
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Mercedes 1](../machines/mercedes-1.md) (1906)
-
-## Assigned to
-
-- [FRANZ SCHUELER](../companies/schueler.md) (1)
 
 ## Patents (1)
 

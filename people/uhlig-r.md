@@ -1,6 +1,6 @@
 # Uhlig, Richard W
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Allen 9](../machines/allen-9.md) (1920)
 - [Allen 10](../machines/allen-10.md) (1922)
@@ -16,8 +16,9 @@
 
 - [Underwood Typewriter Comp](../companies/underwood.md) (12)
 - [Emerson Typewriter Comp](../companies/emerson.md) (3)
+- [Uhlig to Hazen](../companies/uhlig.md) (1)
 
-## Patents (23)
+## Patents (24)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -29,6 +30,7 @@
 | [US726235](../patents/US726235.md) | 1903-04-21 | Inking Mechanism for Type-Writing Machines |  | 0.0 |
 | [US735179](../patents/US735179.md) | 1903-08-04 | Type-Writing Machine | wheel / cylinder (face on periphery) | -12.5 |
 | [US757982](../patents/US757982.md) | 1904-04-19 | Type-Writing Machine |  | -0.1 |
+| [US887192](../patents/US887192.md) | 1908-05-12 | Type-Writer | wheel / cylinder (face on periphery) | 0.0 |
 | [US936833](../patents/US936833.md) | 1909-10-12 | Printing-Mechanism for Type-Writers | typebar | -0.9 |
 | [US936834](../patents/US936834.md) | 1909-10-12 | Ribbon Feeding Mechanism for Type-Writers |  | 0.1 |
 | [US950196](../patents/US950196.md) | 1910-02-22 | Type-Writer Carriage Mechanism |  | 0.0 |

@@ -1,9 +1,5 @@
 # Kassner, Ernst
 
-## Assigned to
-
-- [ERNST KASSNER](../companies/kassner.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

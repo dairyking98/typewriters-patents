@@ -11,7 +11,7 @@ strike: "top strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "96"
-patents: 0
+patents: 4
 tags: ["machine"]
 ---
 
@@ -34,9 +34,21 @@ tags: ["machine"]
 | Price when new | about 500 marks |
 | Rarity (Lexikon's scale) | 4 |
 
-## Patents (0)
+## Patents (11)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US693057](../patents/US693057.md) | 1902 | Oliver, Thomas | Paper-Guide for Type-Writing Machines | high | inventor = designer; patent 1902, machine year unknown; assignee = maker |
+| [US799490](../patents/US799490.md) | 1905 | Oliver, Thomas | Tabulating Attachment for Type-Writing Machines | high | inventor = designer; patent 1905, machine year unknown; assignee = maker |
+| [US895671](../patents/US895671.md) | 1908 | Oliver, Thomas | Ribbon-Throw Mechanism for Type-Writing Machines | high | inventor = designer; patent 1908, machine year unknown; assignee = maker |
+| [US922027](../patents/US922027.md) | 1909 | Oliver, Thomas | Type-Writing Machine | high | inventor = designer; patent 1909, machine year unknown; assignee = maker |
+| [US450107](../patents/US450107.md) | 1891 | Oliver, Thomas | Type-Writing Machine | low | inventor = designer; patent 1891, machine year unknown; carrier differs (sphere vs plate) |
+| [US528484](../patents/US528484.md) | 1894 | Oliver, Thomas | Type-Writing Machine | low | inventor = designer; patent 1894, machine year unknown |
+| [US542275](../patents/US542275.md) | 1895 | Oliver, Thomas | Type-Writing Machine | low | inventor = designer; patent 1895, machine year unknown |
+| [US562337](../patents/US562337.md) | 1896 | Oliver, Thomas | Type-Writing Machine | low | inventor = designer; patent 1896, machine year unknown |
+| [US599863](../patents/US599863.md) | 1898 | Oliver, Thomas | Type-Writing Machine | low | inventor = designer; patent 1898, machine year unknown |
+| [US617350](../patents/US617350.md) | 1899 | Oliver, Thomas | Attachment for Type-Writing Machines | low | inventor = designer; patent 1899, machine year unknown |
+| [US731386](../patents/US731386.md) | 1903 | Oliver, Thomas | Tabulating Attachment for Type-Writing Machines | low | inventor = designer; patent 1903, machine year unknown |
 
 ## Same maker
 

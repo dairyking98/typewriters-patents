@@ -1,6 +1,6 @@
 # Blickensderfer, George C
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Blickensderfer 2](../machines/blickensderfer-2.md) (1891)
 - [Blickensderfer 3](../machines/blickensderfer-3.md) (1891)

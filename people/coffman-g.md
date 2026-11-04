@@ -1,5 +1,9 @@
 # Coffman, George W
 
+## Machines designed
+
+- [Coffman](../machines/coffman.md) (1902)
+
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

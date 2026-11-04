@@ -2,7 +2,6 @@
 
 ## Assigned to
 
-- [HEINRICH GLAESER DR](../companies/glaeser.md) (2)
 - [Underwood Typewriter Comp](../companies/underwood.md) (1)
 
 ## Patents (3)

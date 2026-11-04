@@ -1,9 +1,5 @@
 # Merten, Otto
 
-## Assigned to
-
-- [OTTO MERTEN](../companies/merten.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

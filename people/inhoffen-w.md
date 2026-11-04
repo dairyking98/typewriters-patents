@@ -1,5 +1,9 @@
 # Inhoffen, Walther
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Probably Carl Walther (Zella-Mehlis), judging by who the patents were assigned to.
+
 ## Assigned to
 
 - [WALTHER INHOFFEN DR](../companies/walther.md) (17)

@@ -1,5 +1,11 @@
 # Hutches, Benjamin F., Jr
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Paper-feed, ribbon-feed and automatic-operator attachments (Automultigraph, Underwood).
+
+Sources: [Google Patents](https://patents.google.com/patent/US1033246)
+
 ## Assigned to
 
 - [Automultigraph Co](../companies/automultigraph.md) (3)

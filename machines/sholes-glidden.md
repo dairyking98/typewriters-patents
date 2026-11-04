@@ -30,9 +30,13 @@ tags: ["machine"]
 | Price when new | none listed |
 | Rarity (Lexikon's scale) | X |
 
-## Patents (0)
+## Patents (3)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US79265](../patents/US79265.md) | 1868 | Sholes, C. Latham; Glidden, Carlos; Soulé, Samuel W | Type Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1868, machine 1868 |
+| [US79868](../patents/US79868.md) | 1868 | Sholes, C. Latham; Glidden, Carlos; Soulé, Samuel W | Type Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1868, machine 1868 |
+| [US118491](../patents/US118491.md) | 1871 | Sholes, C. Latham | Type Writer | low | inventor surname = designer; the only inventor of that surname in those years; patent 1871, machine 1868 |
 
 ## Elsewhere on the web
 

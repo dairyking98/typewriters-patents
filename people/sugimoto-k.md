@@ -1,6 +1,6 @@
 # Sugimoto, Kyōta
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Nippon](../machines/nippon.md) (1917)
 

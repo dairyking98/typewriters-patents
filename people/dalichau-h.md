@@ -1,9 +1,5 @@
 # Dalichau, Hans
 
-## Assigned to
-
-- [HANS DALICHAU](../companies/dalichau.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

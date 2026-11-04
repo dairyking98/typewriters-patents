@@ -5,4 +5,4 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Shimer](../machines/shimer.md) | 1898 | QWERTY-type keyboard | typebar | 18 |
+| [Shimer](../machines/shimer.md) | 1898 | QWERTY-type keyboard | typebar | 21 |

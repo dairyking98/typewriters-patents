@@ -1,9 +1,5 @@
 # Puttemans, Hubert Auguste
 
-## Assigned to
-
-- [HUBERT BURG](../companies/hubert.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -459,7 +459,7 @@ Index machines: 3. From Dingwerth's Lexikon; the patents column counts the paten
 
 | Machine | Year | Maker | Kind | Patents |
 |---|---|---|---|---|
-| [Nippon](../machines/nippon.md) | 1917 | Nippon Typewriter Co | index | [JP34070](../patents/JP34070.md), [JP34472](../patents/JP34472.md), [JP37882](../patents/JP37882.md) |
-| [Shimada](../machines/shimada.md) | 1938 | Shimada Typewriter Works | index |  |
-| [Shimada 2](../machines/shimada-2.md) | 1938 | Shimada Typewriter Works | index |  |
+| [Nippon](../machines/nippon.md) | 1917 | Nippon Typewriter Co | index | [JP34070](../patents/JP34070.md), [JP34472](../patents/JP34472.md), [JP37882](../patents/JP37882.md), [JP50934](../patents/JP50934.md) |
+| [Shimada](../machines/shimada.md) | 1938 | Shimada Typewriter Works | index | [JP33067](../patents/JP33067.md), [JP34078](../patents/JP34078.md), [JP55053](../patents/JP55053.md) |
+| [Shimada 2](../machines/shimada-2.md) | 1938 | Shimada Typewriter Works | index | [JP33067](../patents/JP33067.md), [JP34078](../patents/JP34078.md), [JP55053](../patents/JP55053.md) |
 

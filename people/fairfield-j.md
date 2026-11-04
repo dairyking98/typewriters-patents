@@ -1,6 +1,6 @@
 # Fairfield, John M
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Hartford 1](../machines/hartford-1.md) (1894)
 - [Hartford 2](../machines/hartford-2.md) (1896)
@@ -8,15 +8,18 @@
 
 ## Assigned to
 
-- [American Writing Machine Comp](../companies/american-writing.md) (6)
+- [American Writing Machine Comp](../companies/american-writing.md) (8)
+- [Hartford Typewriter Comp](../companies/hartford.md) (1)
 
-## Patents (17)
+## Patents (21)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
 | [US389556](../patents/US389556.md) | 1888-09-18 | Type-Rest for Type-Writing Machines | typebar | 0.0 |
+| [US420870](../patents/US420870.md) | 1890-02-04 | Type-Writing Machine |  | -0.5 |
 | [US456234](../patents/US456234.md) | 1891-07-21 | Type-Writing Machine |  | 0.0 |
 | [US458675](../patents/US458675.md) | 1891-09-01 | Type-Writing Machine |  | -22.1 |
+| [US465042](../patents/US465042.md) | 1891-12-15 | Type-Writing Machine |  | 0.0 |
 | [US478228](../patents/US478228.md) | 1892-07-05 | Type-Writing Machine |  | 0.3 |
 | [US536022](../patents/US536022.md) | 1895-03-19 | Type-Writing Machine |  | -2.1 |
 | [US536023](../patents/US536023.md) | 1895-03-19 | Type-Writing Machine |  | -1.2 |
@@ -30,4 +33,6 @@
 | [US566301](../patents/US566301.md) | 1896-08-25 | Writing Machine |  | -0.4 |
 | [US566302](../patents/US566302.md) | 1896-08-25 | Type-Writing Machine |  | -45.8 |
 | [US605864](../patents/US605864.md) | 1898-06-21 | Type-Writing Machine |  | 0.0 |
+| [US635957](../patents/US635957.md) | 1899-10-31 | Escapement Mechanism |  | 0.0 |
+| [US649921](../patents/US649921.md) | 1900-05-22 | Type-Writing Machine |  | 0.0 |
 | [US666379](../patents/US666379.md) | 1901-01-22 | Type-Writing Machine |  | -13.3 |

@@ -1,9 +1,5 @@
 # Keller, Georg
 
-## Assigned to
-
-- [GEORG KELLER](../companies/keller.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,9 +1,5 @@
 # Kershaw, Percy Beresford Wright
 
-## Assigned to
-
-- [Henry Dundas](../companies/dundas.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

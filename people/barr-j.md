@@ -1,6 +1,6 @@
 # Barr, John H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Barr](../machines/barr.md) (1926)
 - [Monarch Pioneer](../machines/monarch-pioneer.md) (1920)
@@ -12,15 +12,17 @@
 ## Assigned to
 
 - [Smith Premier Typewriter Comp](../companies/smith-premier.md) (10)
-- [Remington Typewriter Comp](../companies/remington.md) (7)
+- [Remington Typewriter Comp](../companies/remington.md) (8)
 - [Union Typewriter Comp](../companies/union.md) (2)
+- [Barr to The Smith Premier Typewriter Comp](../companies/barr.md) (1)
 
-## Patents (20)
+## Patents (22)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
 | [US824088](../patents/US824088.md) | 1906-06-26 | Apparatus for Producing Literature  for the Blind |  | 3.2 |
 | [US835233](../patents/US835233.md) | 1906-11-06 | Type-Writing Machine |  | 0.0 |
+| [US903443](../patents/US903443.md) | 1908-11-10 | Type-Writing Machine | typebar | -0.8 |
 | [US925796](../patents/US925796.md) | 1909-06-22 | Type-Writing Machine |  | 0.0 |
 | [US933048](../patents/US933048.md) | 1909-09-07 | Type-Writing Machine |  | 0.0 |
 | [US942853](../patents/US942853.md) | 1909-12-07 | Type-Writing Machine | sliding bars | -7.8 |
@@ -39,3 +41,4 @@
 | [US1128571](../patents/US1128571.md) | 1915-02-16 | Type-Writing Machine |  | -0.1 |
 | [US1130875](../patents/US1130875.md) | 1915-03-09 | Type-Writing Machine |  | 0.0 |
 | [US1153668](../patents/US1153668.md) | 1915-09-14 | Type-Writing Machine |  | 0.4 |
+| [US1164056](../patents/US1164056.md) | 1915-12-14 | Type-Writing Machine | typebar | -0.5 |

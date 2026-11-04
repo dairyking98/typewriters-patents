@@ -1,9 +1,5 @@
 # Johannesen, Norman
 
-## Assigned to
-
-- [NORMAN JOHANNESEN](../companies/norman.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

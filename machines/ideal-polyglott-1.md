@@ -38,11 +38,13 @@ tags: ["machine"]
 
 - 1906: typebar, multi-language. After M. Klaczko patents; double shift, 126 types in three rows per type carrier, so two languages without swapping.
 
-## Patents (1)
+## Patents (3)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [US913215](../patents/US913215.md) | 1909 | Klaczko, Max | Type-Writing Machine | medium | inventor = designer; patent 1909, machine 1904; granted well after the machine; both typebar |
 | [US837625](../patents/US837625.md) | 1906 | Klaczko, Max | Platen-Spacing Device for Type-Writers | low | inventor = designer; patent 1906, machine 1904 |
+| [US999502](../patents/US999502.md) | 1911 | Klaczko, Max | Type-Writing Machine | low | inventor = designer; patent 1911, machine 1904; granted well after the machine |
 
 ## Same maker
 

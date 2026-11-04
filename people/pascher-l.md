@@ -1,6 +1,6 @@
 # Pascher, Leopold
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Klein-Groma E](../machines/klein-groma-e.md) (1939)
 - [Klein-Groma N](../machines/klein-groma-n.md) (1938)
@@ -8,7 +8,6 @@
 
 ## Assigned to
 
-- [LEOPOLD PASCHER](../companies/leopold.md) (6)
 - [G F GROSSER FA](../companies/grosser.md) (1)
 
 ## Patents (7)

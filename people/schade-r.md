@@ -1,6 +1,6 @@
 # Schade, Rudolf
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Schade](../machines/schade.md) (1896)
 

@@ -5,7 +5,7 @@ Name variants: The Minneapolis Electro Matrix Comp; The Minneapolis Electric-Mat
 
 ## Inventors
 
-[Travis, Charles L](../people/travis-c.md) (4), [Goodson, George A](../people/goodson-g.md) (3), [Goodson, John A](../people/goodson-j.md) (1), [Street, Willoughby W](../people/street-w.md) (1), [Street - Travis, Willoughby W. - Charles Leslie](../people/street-travis-w.md) (1)
+[Travis, Charles L](../people/travis-c.md) (5), [Goodson, George A](../people/goodson-g.md) (3), [Street, Willoughby W](../people/street-w.md) (2), [Goodson, John A](../people/goodson-j.md) (1)
 
 ## Patents assigned (10)
 
@@ -19,5 +19,5 @@ Name variants: The Minneapolis Electro Matrix Comp; The Minneapolis Electric-Mat
 | [US427712](../patents/US427712.md) | 1890-05-13 | Street, Willoughby W. | Attachment for Type-Writing Machines |  |
 | [US427715](../patents/US427715.md) | 1890-05-13 | Travis, Charles L. | Attachment for Type-Writing Machines |  |
 | [US479539](../patents/US479539.md) | 1892-07-26 | Travis, Charles L. | Matrix-Making Machine |  |
-| [US480350](../patents/US480350.md) | 1892-08-09 | Street - Travis, Willoughby W. - Charles Leslie | Justifying Attachment for Matrix-Making Machines |  |
+| [US480350](../patents/US480350.md) | 1892-08-09 | Street, Willoughby W; Travis, Charles L | Justifying Attachment for Matrix-Making Machines |  |
 | [US496373](../patents/US496373.md) | 1893-04-25 | Travis, Charles L. | Matrix-Making Machine |  |

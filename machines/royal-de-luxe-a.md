@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "84"
-patents: 0
+patents: 1
 tags: ["machine"]
 ---
 
@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1936 |
 | Maker | [Royal Typewriter Comp](../companies/royal.md) |
-| Designer | [Heß, Edward B](../people/he-e.md) |
+| Designer | [Hess, Edward B](../people/hess-e.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |
@@ -34,9 +34,12 @@ tags: ["machine"]
 | Price when new | $62.50 |
 | Rarity (Lexikon's scale) | 4 |
 
-## Patents (0)
+## Patents (2)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [USD68967](../patents/USD68967.md) | 1925 | Hess, Edward B. | Design for a Typewriter Frame | high | inventor = designer; patent 1925, machine 1936; assignee = maker |
+| [DE412415](../patents/DE412415.md) | 1925 | Hess, Edward Bernhard | Switching device for typewriters | low | inventor = designer; patent 1925, machine 1936 |
 
 ## Same maker
 

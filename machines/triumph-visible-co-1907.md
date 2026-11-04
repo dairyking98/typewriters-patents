@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "84"
-patents: 0
+patents: 3
 tags: ["machine"]
 ---
 
@@ -33,9 +33,13 @@ tags: ["machine"]
 | Price when new | $60 |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (0)
+## Patents (3)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US644515](../patents/US644515.md) | 1900 | Hess, Herbert C. | Writing Machine | confirmed | Hess, Herbert C's patent for this machine (collector sources, medium confidence) |
+| [US644516](../patents/US644516.md) | 1900 | Hess, Herbert C. | Writing Machine | confirmed | Hess, Herbert C's patent for this machine (collector sources, medium confidence) |
+| [US726222](../patents/US726222.md) | 1903 | Hess, Herbert C. | Writing Machine | confirmed | Hess, Herbert C's patent for this machine (collector sources, medium confidence) |
 
 ## Same maker
 

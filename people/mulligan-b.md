@@ -1,5 +1,9 @@
 # Mulligan, Bartley T
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

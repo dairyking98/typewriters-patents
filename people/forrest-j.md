@@ -1,4 +1,4 @@
-# Forrest, John H. - Charles
+# Forrest, John H
 
 ## Patents (1)
 

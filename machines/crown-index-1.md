@@ -36,7 +36,7 @@ tags: ["machine/index"]
 | Price when new | $20 |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (15)
+## Patents (16)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -55,6 +55,7 @@ tags: ["machine/index"]
 | [US454845](../patents/US454845.md) | 1891 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1888 |
 | [US463724](../patents/US463724.md) | 1891 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1888; carrier differs (typebar vs wheel) |
 | [US482781](../patents/US482781.md) | 1892 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1888 |
+| [US572289](../patents/US572289.md) | 1896 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1896, machine 1888; granted well after the machine |
 
 ## Same maker
 

@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1924 |
 | Maker | [D. Anavi](../companies/anavi.md) |
-| Designer | [Anavi, Rissim](../people/anavi-r.md) |
+| Designer | [Anavi, Nissim](../people/anavi-n.md) |
 | Country | [Austria](../countries/austria.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |
@@ -34,9 +34,16 @@ tags: ["machine"]
 | Price when new | $35 |
 | Rarity (Lexikon's scale) | 6 - 7 |
 
-## Patents (0)
+## Patents (6)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [DE428720](../patents/DE428720.md) | 1926 | Anavi, Nissim | Type lever bearing segment for typewriters made of sheet metal | medium | inventor = designer; patent 1926, machine 1924; both typebar |
+| [DE426870](../patents/DE426870.md) | 1926 | Anavi, Nissim | Ball bearings made of bent sheet metal for the paper trolleys of typewriters | low | inventor = designer; patent 1926, machine 1924 |
+| [DE428716](../patents/DE428716.md) | 1926 | Anavi, Nissim | Edge limiting device with locking device for typewriters | low | inventor = designer; patent 1926, machine 1924 |
+| [DE428717](../patents/DE428717.md) | 1926 | Anavi, Nissim | Automatic ribbon reversal device for typewriters | low | inventor = designer; patent 1926, machine 1924 |
+| [DE428719](../patents/DE428719.md) | 1926 | Anavi, Nissim | Clamping device for the key lever springs of typewriters | low | inventor = designer; patent 1926, machine 1924 |
+| [DE433994](../patents/DE433994.md) | 1926 | Anavi, Nissim | Drive for the ribbon fork of typewriters | low | inventor = designer; patent 1926, machine 1924 |
 
 ## Sources
 

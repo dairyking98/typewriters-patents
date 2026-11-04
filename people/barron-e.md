@@ -1,8 +1,8 @@
 # Barron, Ernest R
 
-## Assigned to
+## Machine
 
-- [Densmore Typewriter Comp](../companies/densmore.md) (1)
+No machine of theirs has been found yet.
 
 ## Patents (2)
 

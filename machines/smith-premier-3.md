@@ -32,12 +32,13 @@ tags: ["machine"]
 | Price when new | about $110 |
 | Rarity (Lexikon's scale) | 6 |
 
-## Patents (16)
+## Patents (18)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US503735](../patents/US503735.md) | 1893 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1893, machine 1896; both typebar |
 | [US653905](../patents/US653905.md) | 1900 | Brown, Alexander T. | Type-Writing-Machine | medium | inventor = designer; patent 1900, machine 1896; both typebar |
+| [US777071](../patents/US777071.md) | 1904 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1904, machine 1896; granted well after the machine; both typebar |
 | [US376180](../patents/US376180.md) | 1888 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1888, machine 1896 |
 | [US406873](../patents/US406873.md) | 1889 | Brown, Alexander T. | Cleaner for Type-Writing Machines | low | inventor = designer; patent 1889, machine 1896 |
 | [US411421](../patents/US411421.md) | 1889 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1889, machine 1896 |
@@ -52,6 +53,7 @@ tags: ["machine"]
 | [US616888](../patents/US616888.md) | 1899 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1899, machine 1896 |
 | [US648100](../patents/US648100.md) | 1900 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1900, machine 1896 |
 | [USD33736](../patents/USD33736.md) | 1900 | Brown, Alexander T. | Design for a Type-Bar for Type-Writing Machines | low | inventor = designer; patent 1900, machine 1896 |
+| [US752883](../patents/US752883.md) | 1904 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1904, machine 1896; granted well after the machine |
 
 ## Same maker
 

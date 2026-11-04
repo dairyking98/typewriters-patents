@@ -5,4 +5,4 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Anavi](../machines/anavi.md) | 1924 | QWERTY-type keyboard | typebar | 0 |
+| [Anavi](../machines/anavi.md) | 1924 | QWERTY-type keyboard | typebar | 6 |

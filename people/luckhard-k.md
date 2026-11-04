@@ -1,9 +1,5 @@
 # Luckhard, Karl Ludwig
 
-## Assigned to
-
-- [Karl Ludwig Dipl Ing](../companies/ludwig.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | £ "> 10s. |
 | Rarity (Lexikon's scale) | 4-5 |
 
-## Patents (5)
+## Patents (6)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -43,6 +43,7 @@ tags: ["machine"]
 | [US1118406](../patents/US1118406.md) | 1914 | Etheridge, Herbert | Feed-Mechanism for Type-Writers | high | inventor = designer; patent 1914, machine 1921; assignee = maker |
 | [US1127216](../patents/US1127216.md) | 1915 | Etheridge, Herbert | Platen-Carriage for Type-Writers | high | inventor = designer; patent 1915, machine 1921; assignee = maker |
 | [US1159912](../patents/US1159912.md) | 1915 | Etheridge, Herbert | Line-Spacer for Type-Writers | high | inventor = designer; patent 1915, machine 1921; assignee = maker |
+| [DE454230](../patents/DE454230.md) | 1928 | Etheridge, Herbert | Device for typewriters for the automatic reversal of the longitudinal movement &hellip; | low | inventor = designer; patent 1928, machine 1921; granted well after the machine |
 
 ## Same maker
 

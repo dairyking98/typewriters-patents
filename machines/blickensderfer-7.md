@@ -36,7 +36,7 @@ tags: ["machine"]
 | Price when new | 225 / 235 marks |
 | Rarity (Lexikon's scale) | 3 |
 
-## Patents (22)
+## Patents (25)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -58,10 +58,13 @@ tags: ["machine"]
 | [US583840](../patents/US583840.md) | 1897 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor = designer; patent 1897, machine 1897; both wheel |
 | [US621742](../patents/US621742.md) | 1899 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor = designer; patent 1899, machine 1897; both wheel |
 | [US656085](../patents/US656085.md) | 1900 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor = designer; patent 1900, machine 1897; both wheel |
+| [US717732](../patents/US717732.md) | 1903 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor = designer; patent 1903, machine 1897; granted well after the machine; both wheel |
+| [US749914](../patents/US749914.md) | 1904 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor = designer; patent 1904, machine 1897; granted well after the machine; both wheel |
 | [US442603](../patents/US442603.md) | 1890 | Blickensderfer, George C. | Roller or Platen for Type-Writing Machines | low | inventor = designer; patent 1890, machine 1897 |
 | [US491071](../patents/US491071.md) | 1893 | Blickensderfer, George C. | Type-Writing Machine | low | inventor = designer; patent 1893, machine 1897 |
 | [US656086](../patents/US656086.md) | 1900 | Blickensderfer, George C. | Type-Writer | low | inventor = designer; patent 1900, machine 1897 |
 | [US666176](../patents/US666176.md) | 1901 | Blickensderfer, George C. | Type-Writing Machine | low | inventor = designer; patent 1901, machine 1897 |
+| [US802734](../patents/US802734.md) | 1905 | Blickensderfer, George C. | Type-Writing Machine | low | inventor = designer; patent 1905, machine 1897; granted well after the machine |
 
 ## Same maker
 

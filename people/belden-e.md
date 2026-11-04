@@ -1,5 +1,11 @@
 # Belden, Edwin S
 
+## Machine
+
+No machine built to these patents is known.
+
+Sources: [Oz Typewriter](https://oztypewriter.blogspot.com/2016/06/early-typewriter-users.html)
+
 ## Patents (6)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,9 +1,5 @@
 # Nobis, Franz
 
-## Assigned to
-
-- [FRANZ NOBIS](../companies/nobis.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

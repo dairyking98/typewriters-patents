@@ -1,8 +1,8 @@
 # Pfeiffer, Otto
 
-## Assigned to
+## Machine
 
-- [OTTO PFEIFFER](../companies/pfeiffer.md) (7)
+No machine of theirs has been found yet.
 
 ## Patents (8)
 

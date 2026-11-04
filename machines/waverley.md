@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1889 |
 | Maker | [Waverley Typewriter Co. Lid](../companies/waverley.md) |
-| Designer | [Higgins, E](../people/higgins-e.md), [Jenkins](../people/jenkins.md) |
+| Designer | [Higgins, Edward Smith](../people/higgins-e.md), [Jenkins](../people/jenkins.md) |
 | Country | [England](../countries/england.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |
@@ -34,9 +34,13 @@ tags: ["machine"]
 | Price when new | £ 22. 10s. |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (0)
+## Patents (3)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US448037](../patents/US448037.md) | 1891 | Higgins, Edward Smith; Jenkins, Henry Charles | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1889 |
+| [US472999](../patents/US472999.md) | 1892 | Higgins, Edward Smith; Jenkins, Henry Charles | Inking Device for Type-Writing Machines | low | inventor = designer; patent 1892, machine 1889 |
+| [US502190](../patents/US502190.md) | 1893 | Higgins, Edward Smith; Jenkins, Henry Charles | Joint for Type-Writing Machines | low | inventor = designer; patent 1893, machine 1889 |
 
 ## Elsewhere on the web
 

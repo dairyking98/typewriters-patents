@@ -3,10 +3,10 @@
 
 ## Inventors
 
-[Schnell, Setzmaschinen Gmbh](../people/schnell-s.md) (1)
+
 
 ## Patents assigned (1)
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
-| [DE203431](../patents/DE203431.md) | 1908-10-22 | Schnell, Setzmaschinen Gmbh | Device for achieving different switching ranges for the paper trolleys of &hellip; |  |
+| [DE203431](../patents/DE203431.md) | 1908-10-22 |  | Device for achieving different switching ranges for the paper trolleys of &hellip; |  |

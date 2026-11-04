@@ -1,5 +1,9 @@
 # Douthat, Rudenz S
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Split space bar and clip-on shift lever attachments (1911).
+
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

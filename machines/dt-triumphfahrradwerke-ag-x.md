@@ -1,8 +1,8 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "Dt. TriumphFahrradwerke AG machine, ?: a typebar typewriter by Dt.-Am. Masch.- fabrik vorm. G. Krebs, Germany. Typebar, 88 characters, front strike, ribbon, single shift. Sales: sold well. Price when new: 380 marks (2)."
-maker: "Dt.-Am. Masch.- fabrik vorm. G. Krebs"
+description: "Dt. TriumphFahrradwerke AG machine, ?: a typebar typewriter by Dt. TriumphFahrradwerke AG, Germany. Typebar, 88 characters, front strike, ribbon, single shift. Sales: sold well. Price when new: 380 marks (2)."
+maker: "Dt. TriumphFahrradwerke AG"
 country: "Germany"
 index_machine: false
 selection: "QWERTY-type keyboard"
@@ -11,7 +11,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "88"
-patents: 0
+patents: 3
 tags: ["machine"]
 ---
 
@@ -19,7 +19,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
-| Maker | [Dt.-Am. Masch.- fabrik vorm. G. Krebs](../companies/dt.md) |
+| Maker | [Dt. TriumphFahrradwerke AG](../companies/dt-triumphfahrrad-de.md) |
 | Designer | [Grützmann, Heinr](../people/grutzmann-h.md) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | QWERTY-type keyboard |
@@ -32,13 +32,17 @@ tags: ["machine"]
 | Price when new | 380 marks (2) |
 | Rarity (Lexikon's scale) | 4-5 |
 
-## Patents (0)
+## Patents (3)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [DE346702](../patents/DE346702.md) | 1922 | Gruetzmann, Heinrich | Column adjuster | confirmed | Gruetzmann, Heinrich's patent for this machine (collector sources, medium confidence) |
+| [DE360571](../patents/DE360571.md) | 1922 | Gruetzmann, Heinrich | Decimal tab for typewriters | confirmed | Gruetzmann, Heinrich's patent for this machine (collector sources, medium confidence) |
+| [DE367699](../patents/DE367699.md) | 1923 | Gruetzmann, Heinrich | Automatic reversing device for the ribbon of typewriters | confirmed | Gruetzmann, Heinrich's patent for this machine (collector sources, medium confidence) |
 
 ## Same maker
 
-[Kanzler 1 (1903)](../machines/kanzler-1.md), [Kanzler 2 (1904)](../machines/kanzler-2.md), [Dea 1 (1908)](../machines/dea-1.md), [Liliput Minima (1908)](../machines/liliput-minima.md), [Dea 2 (1909)](../machines/dea-2.md), [Helios 1, 2 (1909)](../machines/helios-1-2.md), [Liliput Excelsior (1909)](../machines/liliput-excelsior.md), [Minerva 1 (1909)](../machines/minerva-1.md), [Triumph 1 (1910)](../machines/triumph-1.md), [Minerva 2 (1912)](../machines/minerva-2.md), [Minerva 3 (1913)](../machines/minerva-3.md), [Minerva 4 (1914)](../machines/minerva-4.md)
+[Triumph 1 (1910)](../machines/triumph-1.md)
 
 ## Sources
 

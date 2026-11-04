@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "double shift"
 characters: "90"
-patents: 1
+patents: 2
 tags: ["machine"]
 ---
 
@@ -36,13 +36,15 @@ tags: ["machine"]
 | Price when new | 360 marks |
 | Rarity (Lexikon's scale) | 6 |
 
-## Patents (3)
+## Patents (5)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [US446394](../patents/US446394.md) | 1891 | Seifried, Samuel J. | Type-Writing Machine | high | inventor surname = designer; patent 1891, machine 1890; assignee = maker; both wheel |
-| [US474350](../patents/US474350.md) | 1892 | Seifried, Samuel J. | Type-Writing Machine | medium | inventor surname = designer; patent 1892, machine 1890; assignee = maker |
-| [US411066](../patents/US411066.md) | 1889 | Seifried, Samuel J. | Type-Writing Machine | low | inventor surname = designer; patent 1889, machine 1890; both wheel |
+| [US446394](../patents/US446394.md) | 1891 | Seifried, Samuel J. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1891, machine 1890; assignee = maker; both wheel |
+| [US474350](../patents/US474350.md) | 1892 | Seifried, Samuel J. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1892, machine 1890; assignee = maker |
+| [US411066](../patents/US411066.md) | 1889 | Seifried, Samuel J. | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1889, machine 1890; both wheel |
+| [US246411](../patents/US246411.md) | 1881 | Munson, James E. | Selecting Device | low | inventor surname = designer; the only inventor of that surname in those years; patent 1881, machine 1890 |
+| [US352143](../patents/US352143.md) | 1886 | Munson, James E. | Selecting Device | low | inventor surname = designer; the only inventor of that surname in those years; patent 1886, machine 1890 |
 
 ## Same maker
 

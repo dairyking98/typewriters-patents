@@ -34,12 +34,13 @@ tags: ["machine"]
 | Price when new | about 180 /200 marks |
 | Rarity (Lexikon's scale) | 3-4 |
 
-## Patents (12)
+## Patents (13)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US1000361](../patents/US1000361.md) | 1911 | Barr, John H. | Type-Writing Machine | medium | inventor = designer; patent 1911, machine 1926; both typebar |
 | [US1013920](../patents/US1013920.md) | 1912 | Barr, John H. | Type-Writing Machine | medium | inventor = designer; patent 1912, machine 1926; both typebar |
+| [US1164056](../patents/US1164056.md) | 1915 | Barr, John H; Barney, Edwin E | Type-Writing Machine | medium | inventor = designer; patent 1915, machine 1926; both typebar |
 | [US1016061](../patents/US1016061.md) | 1912 | Barr, John H. | Type-Writing Machine | low | inventor = designer; patent 1912, machine 1926 |
 | [US1016540](../patents/US1016540.md) | 1912 | Barr, John H. | Type-Writing Machine | low | inventor = designer; patent 1912, machine 1926 |
 | [US1016927](../patents/US1016927.md) | 1912 | Barr, John H. | Type-Writing Machine | low | inventor = designer; patent 1912, machine 1926 |

@@ -1,5 +1,9 @@
 # Terry, Eugene
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Assigned to
 
 - [Schuyler Grant](../companies/schuyler.md) (1)

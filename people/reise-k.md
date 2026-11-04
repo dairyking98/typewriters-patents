@@ -1,9 +1,5 @@
 # Reise, Karl
 
-## Assigned to
-
-- [KARL REISE](../companies/reise.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

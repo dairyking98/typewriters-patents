@@ -1,6 +1,4 @@
-# GEORG KELLER
-
-Name variants: GEORG KELLER; Keller & Knappich GmbH
+# Keller & Knappich GmbH
 
 - Dingwerth, Geschichte vol. 9 (digest)
 
@@ -16,13 +14,3 @@ Name variants: GEORG KELLER; Keller & Knappich GmbH
 | [norma, futura](../machines/norma-futura.md) | 1964 |  | typebar | 0 |
 | [Princess Standard](../machines/princess-standard.md) | 1965 |  | typebar | 0 |
 | [Princess 400 / 500](../machines/princess-400-500.md) | 1967 |  | typebar | 0 |
-
-## Inventors
-
-[Keller, Georg](../people/keller-g.md) (1)
-
-## Patents assigned (1)
-
-| Patent | Date | Inventor | Title | Carrier |
-|---|---|---|---|---|
-| [DE545476](../patents/DE545476.md) | 1933-04-07 | Keller, Georg | Paper web formed from envelopes for continuous lettering of envelopes using the &hellip; |  |

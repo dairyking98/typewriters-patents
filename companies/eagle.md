@@ -5,4 +5,4 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Eagle](../machines/eagle.md) | 1902 | QWERTY-type keyboard | type wheel | 4 |
+| [Eagle](../machines/eagle.md) | 1902 | QWERTY-type keyboard | type wheel | 6 |

@@ -1,6 +1,6 @@
 # Prezioso, H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Hermes Portable](../machines/hermes-portable.md) (1932)
 

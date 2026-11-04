@@ -1,9 +1,5 @@
 # Strohal, Franz
 
-## Assigned to
-
-- [FRANZ STROHAL](../companies/strohal.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

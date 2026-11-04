@@ -1,6 +1,6 @@
-# Knaur-Hübel, Edgar Hoffmann Hersteller. Th
+# Knaur-Hübel, Edgar Hoffmann Th
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Carissima](../machines/carissima.md) (1934)
 

@@ -1,6 +1,6 @@
 # Stegmann
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Lock](../machines/lock.md) (1924)
 

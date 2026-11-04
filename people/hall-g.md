@@ -1,5 +1,11 @@
 # Hall, George W
 
+## Machine
+
+No machine built to these patents is known.
+
+Sources: [Google Patents](https://patents.google.com/)
+
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | 460 / 490 marks |
 | Rarity (Lexikon's scale) | 8-9 |
 
-## Patents (41)
+## Patents (56)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -46,6 +46,9 @@ tags: ["machine"]
 | [US708270](../patents/US708270.md) | 1902 | Spiro, Charles | Type-Writer Type-Bar and Support | medium | inventor = designer; patent 1902, machine 1903; both typebar |
 | [US714252](../patents/US714252.md) | 1902 | Spiro, Charles | Type-Writer | medium | inventor = designer; patent 1902, machine 1903; both typebar |
 | [US744253](../patents/US744253.md) | 1903 | Spiro, Charles | Type-Bar Hanger | medium | inventor = designer; patent 1903, machine 1903; both typebar |
+| [US893947](../patents/US893947.md) | 1908 | Spiro, Charles | Front-Strike Type-Writer | medium | inventor = designer; patent 1908, machine 1903; granted well after the machine; both typebar |
+| [US918790](../patents/US918790.md) | 1909 | Spiro, Charles | Type-Bar Movement | medium | inventor = designer; patent 1909, machine 1903; granted well after the machine; both typebar |
+| [US987762](../patents/US987762.md) | 1911 | Spiro, Charles | Type-Bar Mechanism | medium | inventor = designer; patent 1911, machine 1903; granted well after the machine; both typebar |
 | [US381652](../patents/US381652.md) | 1888 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1888, machine 1903; carrier differs (wheel vs typebar) |
 | [US395799](../patents/US395799.md) | 1889 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1889, machine 1903 |
 | [US400265](../patents/US400265.md) | 1889 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1889, machine 1903; carrier differs (wheel vs typebar) |
@@ -79,6 +82,18 @@ tags: ["machine"]
 | [US687867](../patents/US687867.md) | 1901 | Spiro, Charles | Type-Bar-Shifting Mechanism | low | inventor = designer; patent 1901, machine 1903 |
 | [US744254](../patents/US744254.md) | 1903 | Spiro, Charles | Paper-Guide for Type-Writer Carriages | low | inventor = designer; patent 1903, machine 1903 |
 | [US744255](../patents/US744255.md) | 1903 | Spiro, Charles | Shift-Key for Type-Writers | low | inventor = designer; patent 1903, machine 1903 |
+| [US896866](../patents/US896866.md) | 1908 | Spiro, Charles | Ribbon-Shifting Mechanism | low | inventor = designer; patent 1908, machine 1903; granted well after the machine |
+| [US902263](../patents/US902263.md) | 1908 | Spiro, Charles | Margin-Stop | low | inventor = designer; patent 1908, machine 1903; granted well after the machine |
+| [US935280](../patents/US935280.md) | 1909 | Spiro, Charles | Ribbon Shifting Mechanism | low | inventor = designer; patent 1909, machine 1903; granted well after the machine |
+| [US953559](../patents/US953559.md) | 1910 | Spiro, Charles | Type-Writer-Carriage Mechanism | low | inventor = designer; patent 1910, machine 1903; granted well after the machine |
+| [US953560](../patents/US953560.md) | 1910 | Spiro, Charles; Spiro, Walter Jesse | Tabulating Mechanism for Type-Writers | low | inventor = designer; patent 1910, machine 1903; granted well after the machine |
+| [US987761](../patents/US987761.md) | 1911 | Spiro, Charles | Back-Spacing Mechanism | low | inventor = designer; patent 1911, machine 1903; granted well after the machine |
+| [US987763](../patents/US987763.md) | 1911 | Spiro, Charles | Line-Spacing Mechanism | low | inventor = designer; patent 1911, machine 1903; granted well after the machine |
+| [US987764](../patents/US987764.md) | 1911 | Spiro, Charles | Platen-Shifting Mechanism | low | inventor = designer; patent 1911, machine 1903; granted well after the machine |
+| [US987765](../patents/US987765.md) | 1911 | Spiro, Charles | Line-Lock and Margin-Stop Mechanism | low | inventor = designer; patent 1911, machine 1903; granted well after the machine |
+| [US987766](../patents/US987766.md) | 1911 | Spiro, Charles | Tabulating Mechanism | low | inventor = designer; patent 1911, machine 1903; granted well after the machine |
+| [US987767](../patents/US987767.md) | 1911 | Spiro, Charles | Carriage Control Mechanism | low | inventor = designer; patent 1911, machine 1903; granted well after the machine |
+| [US990917](../patents/US990917.md) | 1911 | Spiro, Charles | Ribbon Mechanism | low | inventor = designer; patent 1911, machine 1903; granted well after the machine |
 
 ## Same maker
 

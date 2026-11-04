@@ -1,6 +1,6 @@
 # Elliott, Crawford
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Elliott & Hatch 1](../machines/elliott-hatch-1.md) (1897)
 - [Elliott & Hatch 2](../machines/elliott-hatch-2.md) (1898)

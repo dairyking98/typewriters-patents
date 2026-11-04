@@ -1,9 +1,5 @@
 # Mueller, Louis
 
-## Assigned to
-
-- [LOUIS MUELLER](../companies/mueller.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

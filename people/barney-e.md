@@ -1,17 +1,17 @@
 # Barney, Edwin E
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Ideal A4 / A5](../machines/ideal-a4-a5.md) (1909)
 
 ## Assigned to
 
-- [Monarch Typewriter Comp](../companies/monarch.md) (23)
-- [Remington Typewriter Comp](../companies/remington.md) (4)
+- [Monarch Typewriter Comp](../companies/monarch.md) (24)
+- [Remington Typewriter Comp](../companies/remington.md) (5)
 - [Union Typewriter Comp](../companies/union.md) (3)
 - [Crandall Type-Writer Comp](../companies/crandall.md) (1)
 
-## Patents (36)
+## Patents (38)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -30,6 +30,7 @@
 | [US891453](../patents/US891453.md) | 1908-06-23 | Type-Writing Machine |  | 0.0 |
 | [US893422](../patents/US893422.md) | 1908-07-14 | Type-Writing Machine |  | -0.3 |
 | [US896680](../patents/US896680.md) | 1908-08-18 | Type-Writing Machine |  | -11.2 |
+| [US896791](../patents/US896791.md) | 1908-08-25 | Type-Writing Machine |  | -4.9 |
 | [US902519](../patents/US902519.md) | 1908-10-27 | Type-Writing Machine |  | 0.0 |
 | [US904669](../patents/US904669.md) | 1908-11-24 | Type-Writing Machine | typebar | 0.0 |
 | [US920521](../patents/US920521.md) | 1909-05-04 | Type-Writing Machine |  | -0.7 |
@@ -51,3 +52,4 @@
 | [US1115483](../patents/US1115483.md) | 1914-11-03 | Type-Writing Machine |  | 0.0 |
 | [US1125922](../patents/US1125922.md) | 1915-01-26 | Type-Writing Machine |  | 0.0 |
 | [US1133697](../patents/US1133697.md) | 1915-03-30 | Type-Writing Machine |  | 0.0 |
+| [US1164056](../patents/US1164056.md) | 1915-12-14 | Type-Writing Machine | typebar | -0.5 |

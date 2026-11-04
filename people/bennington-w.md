@@ -1,6 +1,6 @@
 # Bennington, W. H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Bennington](../machines/bennington.md) (1903)
 - [Xcel](../machines/xcel.md) (1922)

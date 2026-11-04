@@ -1,5 +1,9 @@
 # Cohn, Max
 
+## Machine
+
+No machine built to these patents is known.
+
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

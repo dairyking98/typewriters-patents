@@ -1,9 +1,5 @@
 # Roth, Franz
 
-## Assigned to
-
-- [FRANZ ROTH](../companies/roth.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

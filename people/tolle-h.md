@@ -1,9 +1,5 @@
 # Tolle, Heinrich
 
-## Assigned to
-
-- [HEINRICH TOLLE](../companies/tolle.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

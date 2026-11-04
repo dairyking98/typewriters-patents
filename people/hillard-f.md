@@ -2,10 +2,9 @@
 
 ## Assigned to
 
-- [Elliott-Fisher Comp](../companies/elliott.md) (14)
-- [FREDERIC WHITTLESEY HILLARD](../companies/frederic.md) (1)
+- [Elliott-Fisher Comp](../companies/elliott.md) (15)
 
-## Patents (31)
+## Patents (32)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -13,6 +12,7 @@
 | [US577982](../patents/US577982.md) | 1897-03-02 | Type-Writing Machine |  | -5.9 |
 | [US580281](../patents/US580281.md) | 1897-04-06 | Type-Writing Machine |  | -0.1 |
 | [US616840](../patents/US616840.md) | 1898-12-27 | Type-Writing Machine |  | -3.8 |
+| [US620125](../patents/US620125.md) | 1899-02-28 | Type-Writer |  | 0.0 |
 | [US661472](../patents/US661472.md) | 1900-11-06 | Type-Writing Machine | wheel / cylinder (face on periphery) | -21.5 |
 | [US685762](../patents/US685762.md) | 1901-11-05 | Type-Writer | typebar | -3.1 |
 | [US685987](../patents/US685987.md) | 1901-11-05 | Type-Writing Machine | typebar | 0.0 |

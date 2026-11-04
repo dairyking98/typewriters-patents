@@ -34,12 +34,15 @@ tags: ["machine"]
 | Price when new | 25 $, 150 marks |
 | Rarity (Lexikon's scale) | 3-4 |
 
-## Patents (2)
+## Patents (5)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US306761](../patents/US306761.md) | 1884 | Lambert, Frank | Type Writing Machine | low | inventor = designer; patent 1884, machine 1896 |
+| [US607270](../patents/US607270.md) | 1898 | Pastre, Eugène; Lambert, Frank | Type-Writing Machine | low | inventor = designer; patent 1898, machine 1896; carrier differs (sphere vs plate) |
 | [US640208](../patents/US640208.md) | 1900 | Lambert, Frank | Type-Writer | low | inventor = designer; patent 1900, machine 1896; carrier differs (sphere vs plate) |
+| [US693278](../patents/US693278.md) | 1902 | Lambert, Frank | Type-Writer | low | inventor = designer; patent 1902, machine 1896; granted well after the machine |
+| [US693277](../patents/US693277.md) | 1902 | Lambert, Frank | Keyboard for Type-Writers | low | inventor = designer; patent 1902, machine 1896; granted well after the machine; carrier differs (wheel vs plate) |
 
 ## Elsewhere on the web
 

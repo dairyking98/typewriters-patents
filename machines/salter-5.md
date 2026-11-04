@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1892 |
 | Maker | [George Salter & Co](../companies/salter.md) |
-| Designer | [Foley, J. S](../people/foley-j.md), [Birch, J](../people/birch-j.md) |
+| Designer | [Foley, James Samuel](../people/foley-j.md), [Birch, J](../people/birch-j.md) |
 | Country | [England](../countries/england.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |

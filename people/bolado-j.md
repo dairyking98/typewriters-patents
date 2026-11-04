@@ -1,5 +1,11 @@
 # Bolado, Jose Herran y
 
+## Machine
+
+No machine built to these patents is known.
+
+Sources: [Oz Typewriter](https://oztypewriter.blogspot.com.au/2011/08/on-this-day-in-typewriter-history-xciii.html)
+
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

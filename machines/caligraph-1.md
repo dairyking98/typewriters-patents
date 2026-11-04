@@ -12,7 +12,7 @@ strike: "understrike (blind)"
 inking: "ribbon"
 shift: "none"
 characters: "48"
-patents: 0
+patents: 3
 tags: ["machine"]
 ---
 
@@ -34,12 +34,13 @@ tags: ["machine"]
 | Price when new | 60/$70 |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (2)
+## Patents (3)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [US285096](../patents/US285096.md) | 1883 | Yost, George W. N. | Type-Writer | medium | inventor surname = designer; patent 1883, machine 1880; assignee = maker |
-| [US295469](../patents/US295469.md) | 1884 | Yost, George W. N. | Type-Writer | medium | inventor surname = designer; patent 1884, machine 1880; assignee = maker |
+| [US285096](../patents/US285096.md) | 1883 | Yost, George W. N. | Type-Writer | high | inventor surname = designer; the only inventor of that surname in those years; patent 1883, machine 1880; assignee = maker |
+| [US295469](../patents/US295469.md) | 1884 | Yost, George W. N. | Type-Writer | high | inventor surname = designer; the only inventor of that surname in those years; patent 1884, machine 1880; assignee = maker |
+| [US304770](../patents/US304770.md) | 1884 | Yost, George W. N; Bracy, William H | Type Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1884, machine 1880; assignee = maker |
 
 ## Same maker
 

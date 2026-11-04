@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [LOUIS MUELLER](../companies/mueller.md) (3)
+- [ALBERT MUELLER; OTTO BROECKER FA](../companies/mueller.md) (2)
 - [WESSEL & MUELLER](../companies/wessel.md) (1)
 
 ## Patents (4)

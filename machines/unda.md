@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1913 |
 | Maker | [Mach.- u. Metallwerke vorm. A.F.Bechmann](../companies/mach.md) |
-| Designer | [Endemann, Ing](../people/endemann-i.md) |
+| Designer | [Endemann](../people/endemann.md) |
 | Country | [Austria](../countries/austria.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |
@@ -33,9 +33,11 @@ tags: ["machine"]
 | Sales | very modest |
 | Rarity (Lexikon's scale) | 5 - 6* |
 
-## Patents (0)
+## Patents (1)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US1040658](../patents/US1040658.md) | 1912 | Endemann, Hubert | Type-Bar Pivot | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1912, machine 1913; both typebar |
 
 ## Sources
 

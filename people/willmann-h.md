@@ -1,9 +1,5 @@
 # Willmann, Hans
 
-## Assigned to
-
-- [HANS WILLMANN](../companies/willmann.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [ERICH ROSCHER](../companies/erich.md) (1)
+- [ERICH GREISER; METALLISATOR BERLIN A G](../companies/erich-greiser.md) (1)
 
 ## Patents (1)
 

@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "none"
 characters: "80"
-patents: 0
+patents: 3
 tags: ["machine"]
 ---
 
@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1892 |
 | Maker | [Pneumatic Typewriter Co](../companies/pneumatic.md) |
-| Designer | [Weird, A](../people/weird-a.md) |
+| Designer | [Wier, Marshall Arthur](../people/wier-m.md) |
 | Country | [England](../countries/england.md) |
 | Selection | full keyboard (one key per character) |
 | Type carrier | push-rod typebars |
@@ -34,9 +34,13 @@ tags: ["machine"]
 | Price when new | about 280 marks |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (0)
+## Patents (3)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US531352](../patents/US531352.md) | 1894 | Wier, Marshall Arthur | Type-Writing Machine | confirmed | inventor = designer; patent 1894, machine 1892 |
+| [US584491](../patents/US584491.md) | 1897 | Wier, Marshall Arthur | Type-Writing Machine | confirmed | inventor = designer; patent 1897, machine 1892; granted well after the machine; assignee = maker |
+| [US619855](../patents/US619855.md) | 1899 | Wier, Marshall Arthur | Type-Writing Machine | confirmed | inventor = designer; patent 1899, machine 1892; granted well after the machine |
 
 ## Same maker
 

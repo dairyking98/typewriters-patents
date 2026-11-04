@@ -1,8 +1,8 @@
 # Schneider, Julius
 
-## Assigned to
+## Machine
 
-- [JULIUS SCHNEIDER DR](../companies/julius.md) (11)
+The patents are for parts and attachments, not a machine of their own.
 
 ## Patents (11)
 

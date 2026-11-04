@@ -1,5 +1,9 @@
 # Soblik, Max
 
+## Machines designed
+
+- [Soblik Pneumatic](../machines/soblik-pneumatic.md) (1912)
+
 ## Assigned to
 
 - [Soblik Schreibmaschinen Gesellschaft m. b. H](../companies/soblik.md) (3)

@@ -1,6 +1,6 @@
 # Bums, Frank
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Burns](../machines/burns.md) (1890)
 

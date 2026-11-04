@@ -7,16 +7,16 @@ Name variants: The Williams Typewriter Comp; Williams Typewriter Co; Williams Ma
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Williams 1 C](../machines/williams-1-c.md) | 1891 | QWERTY-type keyboard | typebar | 7 |
-| [Empire 1 (A) (Canada)](../machines/empire-1-a-canada.md) | 1892 | QWERTY-type keyboard | push-rod typebars | 6 |
-| [Empire 1 (B) (Canada)](../machines/empire-1-b-canada.md) | 1892 | QWERTY-type keyboard | push-rod typebars | 6 |
-| [Empire 1 (C) (Canada)](../machines/empire-1-c-canada.md) | 1892 | QWERTY-type keyboard | push-rod typebars | 6 |
-| [Williams 1 S](../machines/williams-1-s.md) | 1895 | QWERTY-type keyboard | typebar | 10 |
-| [Williams 2](../machines/williams-2.md) | 1896 | QWERTY-type keyboard | typebar | 10 |
-| [Williams 3](../machines/williams-3.md) | 1896 | QWERTY-type keyboard | typebar | 10 |
-| [Williams 4](../machines/williams-4.md) | 1900 | QWERTY-type keyboard | typebar | 10 |
-| [Williams 6](../machines/williams-6.md) | 1904 | QWERTY-type keyboard | typebar | 8 |
-| [Empire 2 (Canada)](../machines/empire-2-canada.md) | 1909 | QWERTY-type keyboard | push-rod typebars | 12 |
+| [Williams 1 C](../machines/williams-1-c.md) | 1891 | QWERTY-type keyboard | typebar | 10 |
+| [Empire 1 (A) (Canada)](../machines/empire-1-a-canada.md) | 1892 | QWERTY-type keyboard | push-rod typebars | 9 |
+| [Empire 1 (B) (Canada)](../machines/empire-1-b-canada.md) | 1892 | QWERTY-type keyboard | push-rod typebars | 9 |
+| [Empire 1 (C) (Canada)](../machines/empire-1-c-canada.md) | 1892 | QWERTY-type keyboard | push-rod typebars | 9 |
+| [Williams 1 S](../machines/williams-1-s.md) | 1895 | QWERTY-type keyboard | typebar | 11 |
+| [Williams 2](../machines/williams-2.md) | 1896 | QWERTY-type keyboard | typebar | 11 |
+| [Williams 3](../machines/williams-3.md) | 1896 | QWERTY-type keyboard | typebar | 11 |
+| [Williams 4](../machines/williams-4.md) | 1900 | QWERTY-type keyboard | typebar | 11 |
+| [Williams 6](../machines/williams-6.md) | 1904 | QWERTY-type keyboard | typebar | 9 |
+| [Empire 2 (Canada)](../machines/empire-2-canada.md) | 1909 | QWERTY-type keyboard | push-rod typebars | 21 |
 
 ## Inventors
 

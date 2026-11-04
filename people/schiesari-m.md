@@ -1,5 +1,11 @@
 # Schiesari, Mario
 
+## Machine
+
+No machine built to these patents is known.
+
+Sources: [Google Patents](https://patents.google.com/patent/US1035814)
+
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

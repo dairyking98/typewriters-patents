@@ -1,9 +1,5 @@
 # Ficker, Theodor
 
-## Assigned to
-
-- [THEODOR FICKER](../companies/theodor.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,5 +1,11 @@
 # Green, John Jay
 
+## Machine
+
+No machine built to these patents is known.
+
+Sources: [oztypewriter](https://oztypewriter.blogspot.com/2013/01/on-this-day-in-typewriter-history-green.html)
+
 ## Patents (10)
 
 | Patent | Date | Title | Carrier | Index score |

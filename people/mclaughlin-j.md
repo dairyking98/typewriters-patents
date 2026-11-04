@@ -2,9 +2,9 @@
 
 ## Assigned to
 
-- [Underwood Typewriter Comp](../companies/underwood.md) (57)
+- [Underwood Typewriter Comp](../companies/underwood.md) (58)
 
-## Patents (72)
+## Patents (73)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -48,6 +48,7 @@
 | [US929621](../patents/US929621.md) | 1909-07-27 | Type-Writing Machine |  | 0.0 |
 | [US941166](../patents/US941166.md) | 1909-11-23 | Type-Writing Machine |  | 0.0 |
 | [US947417](../patents/US947417.md) | 1910-01-25 | Type-Writing Machine |  | -1.1 |
+| [US948668](../patents/US948668.md) | 1910-02-08 | Type-Writing Machine |  | -0.6 |
 | [US948669](../patents/US948669.md) | 1910-02-08 | Type-Writing Machine |  | 0.0 |
 | [US951542](../patents/US951542.md) | 1910-03-08 | Type-Writing Machine |  | -0.4 |
 | [US951543](../patents/US951543.md) | 1910-03-08 | Type-Writing Machine |  | 0.0 |

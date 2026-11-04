@@ -1,6 +1,6 @@
 # Cox, John
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Cox](../machines/cox.md) (1860)
 

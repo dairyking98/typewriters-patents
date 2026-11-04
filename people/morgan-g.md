@@ -1,5 +1,9 @@
 # Morgan, George H
 
+## Machine
+
+No machine built to these patents is known.
+
 ## Assigned to
 
 - [Typographical Machine Printing Comp](../companies/typographical.md) (1)

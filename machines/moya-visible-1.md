@@ -36,14 +36,16 @@ tags: ["machine"]
 | Price when new | £ 5. 5s., $25 |
 | Rarity (Lexikon's scale) | 8-9 |
 
-## Patents (4)
+## Patents (6)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US752792](../patents/US752792.md) | 1904 | Moya, Hidalgo | Type-Writing Machine | medium | inventor = designer; patent 1904, machine 1903; both wheel |
 | [US752793](../patents/US752793.md) | 1904 | Moya, Hidalgo | Type-Writing Machine | medium | inventor = designer; patent 1904, machine 1903; both wheel |
 | [US752794](../patents/US752794.md) | 1904 | Moya, Hidalgo | Type-Writer | medium | inventor = designer; patent 1904, machine 1903; both wheel |
+| [US876989](../patents/US876989.md) | 1908 | Moya, Hidalgo | Type-Writer | medium | inventor = designer; patent 1908, machine 1903; granted well after the machine; both wheel |
 | [US752795](../patents/US752795.md) | 1904 | Moya, Hidalgo | Type-Writer | low | inventor = designer; patent 1904, machine 1903; carrier differs (typebar vs wheel) |
+| [US921269](../patents/US921269.md) | 1909 | Moya, Hidalgo | Type-Writer of the Type-Bar Class | low | inventor = designer; patent 1909, machine 1903; granted well after the machine |
 
 ## Same maker
 

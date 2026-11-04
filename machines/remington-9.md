@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | 625 sfr. |
 | Rarity (Lexikon's scale) | 5-6 |
 
-## Patents (31)
+## Patents (34)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -45,6 +45,7 @@ tags: ["machine"]
 | [US586351](../patents/US586351.md) | 1897 | Brooks, Byron A. | Type-Writing Machine | medium | inventor surname = designer; patent 1897, machine 1903; assignee = maker |
 | [US598653](../patents/US598653.md) | 1898 | Brooks, Byron A. | Type-Writing Machine | medium | inventor surname = designer; patent 1898, machine 1903; assignee = maker |
 | [US386100](../patents/US386100.md) | 1888 | Yost, George W. N. | Type-Writing Machine | low | inventor = designer; patent 1888, machine 1903 |
+| [US400383](../patents/US400383.md) | 1889 | Yost, George W. N; Merritt, Charles E | Type-Writing Machine | low | inventor = designer; patent 1889, machine 1903 |
 | [US400384](../patents/US400384.md) | 1889 | Yost, George W. N. | Type-Writing Machine | low | inventor = designer; patent 1889, machine 1903 |
 | [US401990](../patents/US401990.md) | 1889 | Yost, George W. N. | Type-Writing Machine | low | inventor = designer; patent 1889, machine 1903 |
 | [US420566](../patents/US420566.md) | 1890 | Yost, George W. N. | Stem-Key for Type-Writing Machines | low | inventor = designer; patent 1890, machine 1903 |
@@ -53,7 +54,9 @@ tags: ["machine"]
 | [US427652](../patents/US427652.md) | 1890 | Yost, George W. N. | Driving Mechanism for Type-Writing Machines | low | inventor = designer; patent 1890, machine 1903 |
 | [US428294](../patents/US428294.md) | 1890 | Yost, George W. N. | Type-Writing Machine | low | inventor = designer; patent 1890, machine 1903 |
 | [US428438](../patents/US428438.md) | 1890 | Yost, George W. N. | Type-Writing Machine | low | inventor = designer; patent 1890, machine 1903 |
+| [US442409](../patents/US442409.md) | 1890 | Yost, George W. N; Merritt, Charles E | Type-Writing Machine | low | inventor = designer; patent 1890, machine 1903 |
 | [US447859](../patents/US447859.md) | 1891 | Yost, George W. N. | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1903 |
+| [US450324](../patents/US450324.md) | 1891 | Yost, George W. N; Merritt, Charles E | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1903 |
 | [US450805](../patents/US450805.md) | 1891 | Yost, George W. N | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1903 |
 | [US450806](../patents/US450806.md) | 1891 | Yost, George W. N | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1903 |
 | [US452421](../patents/US452421.md) | 1891 | Yost, George W. N | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1903 |

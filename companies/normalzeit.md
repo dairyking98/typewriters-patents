@@ -3,7 +3,7 @@
 
 ## Inventors
 
-[Gundlfinger, Karl](../people/gundlfinger-k.md) (1), [Lahl, - Alfred](../people/lahl.md) (1)
+[Gundlfinger, Karl](../people/gundlfinger-k.md) (1), [Lahl, Alfred](../people/lahl-a.md) (1)
 
 ## Patents assigned (2)
 

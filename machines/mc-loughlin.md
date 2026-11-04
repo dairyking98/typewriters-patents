@@ -23,7 +23,7 @@ tags: ["machine/index"]
 |---|---|
 | Year | 1884 |
 | Maker | [Mc Loughlin Bros](../companies/mcloughlin.md) |
-| Designer | [Loughlin, Mc](../people/loughlin-m.md) |
+| Designer | [McLoughlin](../people/mcloughlin.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | index |
 | Type carrier | type plate |

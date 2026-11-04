@@ -2,12 +2,12 @@
 
 ## Assigned to
 
-- [Monarch Typewriter Comp](../companies/monarch.md) (20)
+- [Monarch Typewriter Comp](../companies/monarch.md) (21)
 - [Remington Typewriter Comp](../companies/remington.md) (7)
 - [Union Typewriter Comp](../companies/union.md) (3)
 - [Franklin Typewriter Co](../companies/franklin.md) (1)
 
-## Patents (32)
+## Patents (33)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@
 | [US963328](../patents/US963328.md) | 1910-07-05 | Type-Writing Machine | typebar | 0.0 |
 | [US971932](../patents/US971932.md) | 1910-10-04 | Type-Writing Machine |  | -0.2 |
 | [US972578](../patents/US972578.md) | 1910-10-11 | Type-Writing Machine |  | -0.5 |
+| [US978944](../patents/US978944.md) | 1910-12-20 | Type-Writing Machine | typebar | 0.0 |
 | [US988147](../patents/US988147.md) | 1911-03-28 | Type-Writing Machine |  | -1.0 |
 | [US992912](../patents/US992912.md) | 1911-05-23 | Type-Writing Machine |  | 0.0 |
 | [US1012168](../patents/US1012168.md) | 1911-12-19 | Type-Writing Machine | typebar | -0.3 |

@@ -2,7 +2,6 @@
 
 ## Assigned to
 
-- [August Birchmeier S Soehne](../companies/birchmeier.md) (2)
 - [Aug Birchmeier S Soehne](../companies/aug.md) (1)
 
 ## Patents (3)

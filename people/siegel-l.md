@@ -1,6 +1,6 @@
 # Siegel, Ludwig
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Bavaria](../machines/bavaria.md) (1921)
 

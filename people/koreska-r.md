@@ -1,9 +1,5 @@
 # Koreska, Robert
 
-## Assigned to
-
-- [Robert Koreska](../companies/koreska.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

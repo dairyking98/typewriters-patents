@@ -1,6 +1,6 @@
 # Wynn
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Pocket](../machines/pocket.md) (1887)
 

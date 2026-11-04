@@ -2,7 +2,6 @@
 
 ## Assigned to
 
-- [HUGO KORNHASS](../companies/hugo.md) (3)
 - [WANDERER WERKE VORM WINKLHOFER](../companies/wanderer.md) (2)
 
 ## Patents (5)

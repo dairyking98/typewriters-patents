@@ -1,5 +1,9 @@
 # Enjalbert, Theophile Ernest
 
+## Machines designed
+
+- [La Parisienne](../machines/la-parisienne.md) (1886)
+
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

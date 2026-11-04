@@ -1,5 +1,9 @@
 # Snyder, Augustus G
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Patents 1909-14 on typebar linkage and hanger mounting, assigned to Wyckoff Seamans & Benedict and Union Typewriter (Remington group).
+
 ## Assigned to
 
 - [Wyckoff](../companies/wyckoff.md) (1)

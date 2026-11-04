@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "Klein-Kappel V.A. (B) (1938): a typebar typewriter by Maschinenfabrik G.F. Grosser, Germany. Typebar, 88 characters, front strike, ribbon, single shift. Sales: a fair few. Price when new: 178 marks."
+description: "Klein-Kappel V.A. (B) (1938): a typebar typewriter by Maschinenfabrik Kappel GmbH, Germany. Typebar, 88 characters, front strike, ribbon, single shift. Sales: a fair few. Price when new: 178 marks."
 year: 1938
-maker: "Maschinenfabrik G.F. Grosser"
+maker: "Maschinenfabrik Kappel GmbH"
 country: "Germany"
 index_machine: false
 selection: "QWERTY-type keyboard"
@@ -21,7 +21,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1938 |
-| Maker | [Maschinenfabrik G.F. Grosser](../companies/maschinenfabrik.md) |
+| Maker | [Maschinenfabrik Kappel GmbH](../companies/maschinenfabrik-kappel-de.md) |
 | Designer | (Weiterentwicklg.) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | QWERTY-type keyboard |
@@ -44,7 +44,7 @@ None linked yet.
 
 ## Same maker
 
-[Phönix 1 (1906)](../machines/phonix-1.md), [Albus 1 (1909)](../machines/albus-1.md), [Phönix 2 (1909)](../machines/phonix-2.md), [Albus 3 (1911)](../machines/albus-3.md), [Regina 5 (1912)](../machines/regina-5.md), [Faktotum 2 (1913)](../machines/faktotum-2.md), [Kappel 1 (1913)](../machines/kappel-1.md), [Groma Standard (1919)](../machines/groma-standard.md), [Kappel 2 (1921)](../machines/kappel-2.md), [Klein-Kappel (1931)](../machines/klein-kappel.md), [New Kappel (1932)](../machines/new-kappel.md), [Groma S (1933)](../machines/groma-s.md), [Kappel Privat (1933)](../machines/kappel-privat.md), [Kappel Knirps / Fips (1934)](../machines/kappel-knirps-fips.md), [Groma Simplex V.K. (1936)](../machines/groma-simplex-v-k.md), [Kappel Fips 2 (1936)](../machines/kappel-fips-2.md), [Kappel 75 (1937)](../machines/kappel-75.md), [Klein-Groma E (1939)](../machines/klein-groma-e.md), [Klein-Groma T (1939)](../machines/klein-groma-t.md)
+[Kappel 1 (1913)](../machines/kappel-1.md), [Kappel 2 (1921)](../machines/kappel-2.md), [Klein-Kappel (1931)](../machines/klein-kappel.md), [New Kappel (1932)](../machines/new-kappel.md), [Kappel Privat (1933)](../machines/kappel-privat.md), [Kappel Knirps / Fips (1934)](../machines/kappel-knirps-fips.md), [Kappel Fips 2 (1936)](../machines/kappel-fips-2.md), [Kappel 75 (1937)](../machines/kappel-75.md)
 
 ## Sources
 

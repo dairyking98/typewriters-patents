@@ -1,9 +1,5 @@
 # Heinichen, Walter
 
-## Assigned to
-
-- [WALTER HEINICHEN](../companies/heinichen.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

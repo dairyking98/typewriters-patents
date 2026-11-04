@@ -1,6 +1,6 @@
 # Guhl, Heinrich August Hermann
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Kosmopolit](../machines/kosmopolit.md) (1888)
 

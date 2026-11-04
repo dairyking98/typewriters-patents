@@ -12,7 +12,7 @@ Name variants: Odell Typewriter Co; The Odell Type Writer Comp
 | [Odell 1 B](../machines/odell-1-b.md) | 1888 | single key | type bar (straight) | 3 |
 | [Odell 2](../machines/odell-2.md) | 1891 | single key | type bar (straight) | 3 |
 | [Odell 3](../machines/odell-3.md) | 1894 | single key | type bar (straight) | 3 |
-| [Odell 4](../machines/odell-4.md) | 1904 | single key | type bar (straight) | 3 |
+| [Odell 4](../machines/odell-4.md) | 1904 | single key | type bar (straight) | 4 |
 
 ## Inventors
 

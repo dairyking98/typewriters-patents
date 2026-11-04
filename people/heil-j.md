@@ -1,6 +1,6 @@
 # Heil, Jakob
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Diamant 1](../machines/diamant-1.md) (1921)
 - [Diamant 28](../machines/diamant-28.md) (1927)

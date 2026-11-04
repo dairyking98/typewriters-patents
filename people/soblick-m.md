@@ -1,6 +1,6 @@
 # Soblick, Max
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Soblick](../machines/soblick.md) (1912)
 

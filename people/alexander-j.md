@@ -1,6 +1,6 @@
 # Alexander, Jesse
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Alexander (1)](../machines/alexander-1.md) (1914)
 - [Alexander (2)](../machines/alexander-2.md) (1914)
@@ -10,7 +10,6 @@
 
 - [Lee Alexander + Kittie Alexander](../companies/lee.md) (3)
 - [R. F. Cochrane + Herbert W. Little](../companies/cochrane.md) (1)
-- [Charles B. Nichols + Oscar Ebeling](../companies/nichols.md) (1)
 
 ## Patents (66)
 

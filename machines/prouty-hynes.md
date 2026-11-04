@@ -21,7 +21,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1885 |
 | Maker | [Messrs Egry Ltd](../companies/messrs.md) |
-| Designer | [Prouty, E](../people/prouty-e.md), [Hynes, O](../people/hynes-o.md) |
+| Designer | [Prouty, Enoch](../people/prouty-e.md), [Hynes, Olive S](../people/hynes-o.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | Ideal (DHIATENSOR) keyboard |
 | Type carrier | typebar |
@@ -32,9 +32,11 @@ tags: ["machine"]
 | Price when new | $40 |
 | Rarity (Lexikon's scale) | X |
 
-## Patents (0)
+## Patents (1)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US389854](../patents/US389854.md) | 1888 | Prouty, Enoch; Hynes, Olive S | Type-Writing Machine | medium | inventor = designer; patent 1888, machine 1885; both typebar |
 
 ## Sources
 

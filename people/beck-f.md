@@ -1,9 +1,5 @@
 # Beck, Friedrich
 
-## Assigned to
-
-- [FRIEDRICH BECK](../companies/beck.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,9 +1,5 @@
 # Zinn, Julius
 
-## Assigned to
-
-- [JULIUS SCHNEIDER DR](../companies/julius.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

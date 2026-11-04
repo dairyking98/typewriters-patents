@@ -1,8 +1,8 @@
 # Holtze, Hans
 
-## Assigned to
+## Machine
 
-- [HANS HOLTZE DIPL ING](../companies/holtze.md) (2)
+No machine built to these patents is known.
 
 ## Patents (2)
 

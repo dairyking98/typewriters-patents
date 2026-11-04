@@ -1,9 +1,5 @@
 # Arnold, Karl
 
-## Assigned to
-
-- [ARNOLD KRAMER](../companies/arnold.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

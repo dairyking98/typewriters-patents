@@ -1,8 +1,8 @@
 # Alexander, Frederick
 
-## Assigned to
+## Machine
 
-- [Alexander Typewriter Co](../companies/alexander.md) (1)
+No machine of theirs has been found yet.
 
 ## Patents (6)
 

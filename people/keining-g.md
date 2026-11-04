@@ -1,9 +1,5 @@
 # Keining, Gustav
 
-## Assigned to
-
-- [GUSTAV KEINING DR](../companies/keining.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

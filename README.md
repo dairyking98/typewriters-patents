@@ -1,23 +1,23 @@
 # Typewriters & Patents
 
-The history of the typewriter through its patents and machines: 10,518 patents from the United States (1829–1951), Germany (1880–1950) and Japan (1888–1949), with drawings and plain-English summaries; 1,045 machines from 17 countries with makers, years, prices and features; and the mechanisms they used, from the first experiments to the electric office machine. Typebar, type-element and index machines are all here; index typewriters get the most depth.
+The history of the typewriter through its patents and machines: 10,518 patents from the United States (1829–1951), Germany (1880–1950) and Japan (1888–1949), with drawings and plain-English summaries; 1,057 machines from 17 countries with makers, years, prices and features; and the mechanisms they used, from the first experiments to the electric office machine. Typebar, type-element and index machines are all here; index typewriters get the most depth.
 
 !!! note "What's new"
 
+    - 2026-11-03: **Names fixed, 12 machines added**: joint inventors are now separate people, companies no longer pose as inventors, and spellings like Mc Cool, Malling Hansen and Heß now find their patents (about 2,300 more patent–machine links). Twelve machines missing from the Lexikon were added from collectors' sources, among them the [Hamilton Automatic](machines/hamilton-automatic.md), [Ford](machines/ford.md) and [Alexis](machines/alexis.md).
     - 2026-11-01: **317 Japanese patents**: 125 more, among them Japanese filings of the Corona, Billing's index typewriter, Roebuck's and Pickett's machines, linked to the same invention in the US or Germany; misfiled classes corrected and noted: [Japan](countries/japan.md).
     - 2026-10-27: **Countries**: a page per country, with its patents and the machines made there, analysed the same way for every one: [Countries](countries/README.md).
-    - 2026-10-26: **Japanese patents**: the first 192 Japanese patents and utility models (1892–1949), translated from the scans and read in full; more are coming as they are translated: [Japan](countries/japan.md).
 
 ## What's here
 
 | Country | Patents | Years | Read | Machines made there |
 |---|---|---|---|---|
-| [USA](countries/usa.md) | 6,269 | 1829–1951 | 6,266 | 423 |
-| [Germany](countries/germany.md) | 3,932 | 1880–1950 | 3,923 | 460 |
+| [USA](countries/usa.md) | 6,269 | 1829–1951 | 6,266 | 434 |
+| [Germany](countries/germany.md) | 3,932 | 1880–1950 | 3,923 | 461 |
 | [Japan](countries/japan.md) | 317 | 1888–1949 | 317 | 3 |
 | [England](countries/england.md), [France](countries/france.md), [Italy](countries/italy.md), [Switzerland](countries/switzerland.md) and more | not yet | | | 134 |
 
-Patents are counted by the country that granted them, machines by the country they were made in (from Dingwerth's Lexikon). Across all of them: 99 mechanism features in 10 subsystems, and 89 index machines. Every country has [its own page](countries/README.md).
+Patents are counted by the country that granted them, machines by the country they were made in (from Dingwerth's Lexikon). Across all of them: 99 mechanism features in 10 subsystems, and 93 index machines. Every country has [its own page](countries/README.md).
 
 ## How the site is organised
 
@@ -84,13 +84,13 @@ The search box at the top finds any machine, patent, inventor or page.
 
     ---
 
-    The 89 index machines by type carrier, 99 mechanism features by subsystem, the inventors.
+    The 93 index machines by type carrier, 99 mechanism features by subsystem, the inventors.
 
 -   **[Machines A–Z](machines/README.md)**
 
     ---
 
-    All 1,045 machines, oldest first, each with its facts and patents.
+    All 1,057 machines, oldest first, each with its facts and patents.
 
 -   **[Patents A–Z](patents/README.md)**
 

@@ -1,6 +1,6 @@
 # Burridge, Lee S
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [American Armstrong 7](../machines/american-armstrong-7.md) (1905)
 - [American Armstrong 8](../machines/american-armstrong-8.md) (1908)
@@ -21,15 +21,24 @@
 - [Union Typewriter Comp](../companies/union.md) (7)
 - [Century Machine Comp](../companies/century.md) (4)
 - [Underwood Typewriter Comp](../companies/underwood.md) (2)
+- [American Typewriter Co](../companies/american.md) (1)
 - [Wyckoff](../companies/wyckoff.md) (1)
+- [Wagner Typewriter Comp](../companies/wagner.md) (1)
 
-## Patents (22)
+## Patents (30)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
+| [US314996](../patents/US314996.md) | 1885-04-07 | Type Writing Machine | sliding bars | 0.0 |
+| [US315386](../patents/US315386.md) | 1885-04-07 | Type Writing Machine | sliding bars | 0.0 |
+| [US565171](../patents/US565171.md) | 1896-08-04 | Type-Writing Machine |  | -8.3 |
+| [US575145](../patents/US575145.md) | 1897-01-12 | Substitute for Inking-Ribbons in Type-Writing Machines |  | 0.0 |
+| [US575146](../patents/US575146.md) | 1897-01-12 | Type-Writing Machine |  | -2.7 |
+| [US575147](../patents/US575147.md) | 1897-01-12 | Type-Writing Machine |  | 0.0 |
 | [US585838](../patents/US585838.md) | 1897-07-06 | Type-Writing Machine |  | -5.9 |
 | [US593563](../patents/US593563.md) | 1897-11-16 | Type-Writing Machine |  | -12.5 |
 | [US594777](../patents/US594777.md) | 1897-11-30 | Type-Writing Machine |  | -0.5 |
+| [US599397](../patents/US599397.md) | 1898-02-22 | Type-Writing Machine | plate / case | -11.7 |
 | [US634285](../patents/US634285.md) | 1899-10-03 | Type-Writing Machine | wheel / disc (face perpendicular to axis) | -12.8 |
 | [US639660](../patents/US639660.md) | 1899-12-19 | Type-Writing Machine |  | -1.0 |
 | [US642079](../patents/US642079.md) | 1900-01-30 | Ribbon-Feeding Mechanism for Type-Writers |  | -2.9 |
@@ -39,6 +48,7 @@
 | [US667929](../patents/US667929.md) | 1901-02-12 | Type-Writing Machine | typebar | -3.0 |
 | [US692235](../patents/US692235.md) | 1902-02-04 | Ribbon Mechanism for Type-Writing Machines |  | -5.0 |
 | [US697605](../patents/US697605.md) | 1902-04-15 | Type-Writing Machine |  | -0.7 |
+| [US706524](../patents/US706524.md) | 1902-08-12 | Card-Holder for Type-Writers |  | 0.0 |
 | [US720219](../patents/US720219.md) | 1903-02-10 | Type-Writer Carriage | sliding bars | -2.6 |
 | [US746787](../patents/US746787.md) | 1903-12-15 | Type-Writing Machine |  | -7.7 |
 | [US747589](../patents/US747589.md) | 1903-12-22 | Type-Writing Machine |  | 0.0 |

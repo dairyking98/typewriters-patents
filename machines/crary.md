@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "Crary (1894): a typebar typewriter by Garvin Machine Comp, USA. Typebar, 80 characters, top strike, ribbon. Sales: extremely few. Price when new: unter $100."
+description: "Crary (1894): a typebar typewriter by Garvin Machine Co, USA. Typebar, 80 characters, top strike, ribbon. Sales: extremely few. Price when new: unter $100."
 year: 1894
-maker: "Garvin Machine Comp"
+maker: "Garvin Machine Co"
 country: "USA"
 index_machine: false
 selection: "Ideal (DHIATENSOR) keyboard"
@@ -21,7 +21,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1894 |
-| Maker | [Garvin Machine Comp](../companies/garvin.md) |
+| Maker | [Garvin Machine Co](../companies/garvin.md) |
 | Designer | [Crary, Joseph M](../people/crary-j.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | Ideal (DHIATENSOR) keyboard |
@@ -46,7 +46,7 @@ tags: ["machine"]
 
 ## Same maker
 
-[Peoples (1891)](../machines/peoples.md)
+[Peoples (1891)](../machines/peoples.md), [Kleidograph (1894)](../machines/kleidograph.md)
 
 ## Sources
 

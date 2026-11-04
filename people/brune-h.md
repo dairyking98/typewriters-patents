@@ -1,9 +1,5 @@
 # Brune, Hans
 
-## Assigned to
-
-- [HANS BRUNE](../companies/brune.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

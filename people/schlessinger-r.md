@@ -1,9 +1,5 @@
 # Schlessinger, Richard
 
-## Assigned to
-
-- [RICHARD SCHLESSINGER](../companies/schlessinger.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,9 +1,5 @@
 # Buesch, Otto
 
-## Assigned to
-
-- [OTTO BUESCH](../companies/buesch.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,6 +1,6 @@
 # Beyer
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Volksschreibmaschine](../machines/volksschreibmaschine.md) (1898)
 

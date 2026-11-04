@@ -1,10 +1,10 @@
 # Shimer, Elmer S
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Shimer](../machines/shimer.md) (1898)
 
-## Patents (19)
+## Patents (21)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -16,8 +16,10 @@
 | [US545316](../patents/US545316.md) | 1895-08-27 | Type-Writing Machine |  | -1.0 |
 | [USRE11506](../patents/USRE11506.md) | 1895-09-03 | Type-Writing Machine |  | 0.0 |
 | [US545740](../patents/US545740.md) | 1895-09-03 | Type-Bar Supporter | typebar | 0.0 |
+| [US563080](../patents/US563080.md) | 1896-06-30 | Type-Writing Machine |  | -0.7 |
 | [US576904](../patents/US576904.md) | 1897-02-09 | Type-Writing Machine |  | 0.0 |
 | [US616023](../patents/US616023.md) | 1898-12-13 | Type-Writing Machine |  | 0.0 |
+| [US620509](../patents/US620509.md) | 1899-02-28 | Type-Bar | typebar | 0.0 |
 | [US626104](../patents/US626104.md) | 1899-05-30 | Type-Writing Machine |  | 0.0 |
 | [US626936](../patents/US626936.md) | 1899-06-13 | Type-Writer |  | 0.0 |
 | [US630121](../patents/US630121.md) | 1899-08-01 | Type-Writing Machine |  | 0.0 |

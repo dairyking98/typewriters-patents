@@ -1,9 +1,5 @@
 # Johnen, Hans
 
-## Assigned to
-
-- [HANS JOHNEN](../companies/johnen.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

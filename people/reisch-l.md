@@ -1,6 +1,6 @@
 # Reisch, Ludwig
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Orga Privat 2](../machines/orga-privat-2.md) (1924)
 

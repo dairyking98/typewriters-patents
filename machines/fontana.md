@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1921 |
 | Maker | [S. A. Fratelli Fontana](../companies/fratelli.md) |
-| Designer | [Levi, Ing. A](../people/levi-i.md) |
+| Designer | [Levi, A](../people/levi-a.md) |
 | Country | [Italy](../countries/italy.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |

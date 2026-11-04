@@ -1,6 +1,6 @@
 # Kolbe, H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Senator](../machines/senator.md) (1922)
 

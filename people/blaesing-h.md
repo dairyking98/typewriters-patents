@@ -1,8 +1,8 @@
 # Blaesing, Heinrich
 
-## Assigned to
+## Machine
 
-- [HEINRICH BLAESING](../companies/blaesing.md) (5)
+The patents are for parts and attachments, not a machine of their own. Template, document and font holders for typewriters (1929-30); accessories only.
 
 ## Patents (5)
 

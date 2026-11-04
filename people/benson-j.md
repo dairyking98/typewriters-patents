@@ -1,4 +1,4 @@
-# Benson, John B. - William Ham
+# Benson, John B
 
 ## Patents (1)
 

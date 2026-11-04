@@ -1,9 +1,5 @@
 # Pelton, George E
 
-## Assigned to
-
-- [GEORGE ERNEST PELTON](../companies/pelton.md) (1)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

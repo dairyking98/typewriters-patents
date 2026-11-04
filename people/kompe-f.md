@@ -1,9 +1,5 @@
 # Kompe, Friedrich
 
-## Assigned to
-
-- [FRIEDRICH KOMPE](../companies/kompe.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

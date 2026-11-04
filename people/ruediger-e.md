@@ -1,9 +1,5 @@
 # Ruediger, Ernst
 
-## Assigned to
-
-- [ERNST RUEDIGER](../companies/ruediger.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

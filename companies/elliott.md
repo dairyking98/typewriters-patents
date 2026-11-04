@@ -7,23 +7,23 @@ Name variants: The Elliott-Fisher Comp; ELLIOTT FISHER COMPANY; The Elliott & Ha
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Elliott & Hatch 1](../machines/elliott-hatch-1.md) | 1897 | QWERTY-type keyboard | typebar | 4 |
-| [Elliott & Hatch 2](../machines/elliott-hatch-2.md) | 1898 | QWERTY-type keyboard | typebar | 4 |
-| [Elliott & Hatch 3](../machines/elliott-hatch-3.md) | 1900 | QWERTY-type keyboard | typebar | 4 |
+| [Elliott & Hatch 1](../machines/elliott-hatch-1.md) | 1897 | QWERTY-type keyboard | typebar | 7 |
+| [Elliott & Hatch 2](../machines/elliott-hatch-2.md) | 1898 | QWERTY-type keyboard | typebar | 7 |
+| [Elliott & Hatch 3](../machines/elliott-hatch-3.md) | 1900 | QWERTY-type keyboard | typebar | 7 |
 | [Elliott-Fisher 1](../machines/elliott-fisher-1.md) | 1903 | QWERTY-type keyboard | typebar | 0 |
 | [Bennett](../machines/bennett.md) | 1910 | Ideal (DHIATENSOR) keyboard | type wheel | 3 |
 | [Elliott-Fisher 2](../machines/elliott-fisher-2.md) | 1914 | QWERTY-type keyboard | typebar | 0 |
 
 ## Inventors
 
-[Hillard, Frederic W](../people/hillard-f.md) (14), [Halle, Hiram Joseph](../people/halle-h.md) (10), [Smith, Jesse A. B](../people/smith-j.md) (7), [Eylar, Matthew S](../people/eylar-m.md) (5), [Ziegler, Joram](../people/ziegler-j.md) (5), [Foothorap, Harry A](../people/foothorap-h.md) (5), [Anderson, George Kerr](../people/anderson-g.md) (4), [Hopkins, Clarence F](../people/hopkins-c.md) (4), [Laganke, Charles Frederick](../people/laganke-c.md) (4), [Bolton, Herbert D](../people/bolton-h.md) (4), [Stackpole, Ralph Dow](../people/stackpole-r.md) (3), [Eckert, Herman F](../people/eckert-h.md) (2), [Fisher, Robert Joseph](../people/fisher-r.md) (2), [Twining, William Alexander](../people/twining-w.md) (2), [Martin, Olaf O](../people/martin-o.md) (2), [Blackstock - Conley, William M. - John](../people/blackstock-conley-w.md) (1), [Hatch - Hillard, Walter P. - Frederic W](../people/hatch-hillard-w.md) (1), [Hopkins, Edward A](../people/hopkins-e.md) (1), [Elliott, Crawford](../people/elliott-c.md) (1), [Smith, Charles E](../people/smith-c.md) (1), [Elliott, Sterling](../people/elliott-s.md) (1), [Cash, Arthur W](../people/cash-a.md) (1), [Slaughter, Robert Kemp](../people/slaughter-r.md) (1), [Ettinger, Martin J](../people/ettinger-m.md) (1), [Vanderpool, Albion Alexander](../people/vanderpool-a.md) (1), [Stackpole - Laganke, Ralph D. - Charles Frederick](../people/stackpole-laganke-r.md) (1), [McCathran, James K](../people/mccathran-j.md) (1), [King - Milstead, Clarence D. - Andrew H](../people/king-milstead-c.md) (1), [Laganke - Smith, Charles Frederick - John A](../people/laganke-smith-c.md) (1), [Dench, William L](../people/dench-w.md) (1), [Smiley, George Herman](../people/smiley-g.md) (1), [Watt, George F](../people/watt-g.md) (1), [Julihn - Culverwell, Louis G. - Joseph Frank](../people/julihn-culverwell-l.md) (1), [Goll, Eugene R](../people/goll-e.md) (1), [Stephenson, Edwin Napier](../people/stephenson-e.md) (1), [Co, Engels &](../people/co-e.md) (1)
+[Hillard, Frederic W](../people/hillard-f.md) (15), [Halle, Hiram Joseph](../people/halle-h.md) (10), [Smith, John A](../people/smith-j.md) (8), [Laganke, Charles Frederick](../people/laganke-c.md) (6), [Eylar, Matthew S](../people/eylar-m.md) (5), [Ziegler, Joram](../people/ziegler-j.md) (5), [Foothorap, Harry A](../people/foothorap-h.md) (5), [Anderson, George Kerr](../people/anderson-g.md) (4), [Hopkins, Clarence F](../people/hopkins-c.md) (4), [Stackpole, Ralph Dow](../people/stackpole-r.md) (4), [Bolton, Herbert D](../people/bolton-h.md) (4), [Eckert, Herman F](../people/eckert-h.md) (2), [Fisher, Robert Joseph](../people/fisher-r.md) (2), [Twining, William Alexander](../people/twining-w.md) (2), [Martin, Olaf O](../people/martin-o.md) (2), [Blackstock, William M](../people/blackstock-w.md) (1), [Conley, John](../people/conley-j.md) (1), [Hatch, W](../people/hatch-w.md) (1), [Hopkins, Edward A](../people/hopkins-e.md) (1), [Elliott, Crawford](../people/elliott-c.md) (1), [Smith, Charles E](../people/smith-c.md) (1), [Elliott, Sterling](../people/elliott-s.md) (1), [Cash, Arthur W](../people/cash-a.md) (1), [Slaughter, Robert Kemp](../people/slaughter-r.md) (1), [Ettinger, Martin J](../people/ettinger-m.md) (1), [Vanderpool, Albion Alexander](../people/vanderpool-a.md) (1), [McCathran, James K](../people/mccathran-j.md) (1), [King, Clarence D](../people/king-c.md) (1), [Milstead, Andrew H](../people/milstead-a.md) (1), [Dench, William L](../people/dench-w.md) (1), [Smiley, George Herman](../people/smiley-g.md) (1), [Watt, George F](../people/watt-g.md) (1), [Julihn, Louis G](../people/julihn-l.md) (1), [Culverwell, Joseph Frank](../people/culverwell-j.md) (1), [Goll, Eugene R](../people/goll-e.md) (1), [Stephenson, Edwin Napier](../people/stephenson-e.md) (1)
 
 ## Patents assigned (120)
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
-| [US567937](../patents/US567937.md) | 1896-09-15 | Blackstock - Conley, William M. - John | Type-Writing Machine |  |
-| [US620125](../patents/US620125.md) | 1899-02-28 | Hatch - Hillard, Walter P. - Frederic W. | Type-Writer |  |
+| [US567937](../patents/US567937.md) | 1896-09-15 | Blackstock, William M; Conley, John | Type-Writing Machine |  |
+| [US620125](../patents/US620125.md) | 1899-02-28 | Hatch, Walter P; Hillard, Frederic W | Type-Writer |  |
 | [US631144](../patents/US631144.md) | 1899-08-15 | Anderson, George S. | Type-Writer |  |
 | [US661472](../patents/US661472.md) | 1900-11-06 | Hillard, Frederic W. | Type-Writing Machine | wheel / cylinder (face on periphery) |
 | [US662790](../patents/US662790.md) | 1900-11-27 | Hopkins, Edward A. | Type-Writing Machine |  |
@@ -74,7 +74,7 @@ Name variants: The Elliott-Fisher Comp; ELLIOTT FISHER COMPANY; The Elliott & Ha
 | [US782999](../patents/US782999.md) | 1905-02-21 | Vanderpool, Albion Alexander | Type-Writing Machine |  |
 | [US793689](../patents/US793689.md) | 1905-07-04 | Smith, John A. | Type-Writing Machine | typebar |
 | [US798785](../patents/US798785.md) | 1905-09-05 | Halle, Hiram Joseph | Platen for Type-Writing Machines |  |
-| [US800507](../patents/US800507.md) | 1905-09-26 | Stackpole - Laganke, Ralph D. - Charles Frederick | Billing-Platen for Type-Writing Machines |  |
+| [US800507](../patents/US800507.md) | 1905-09-26 | Stackpole, Ralph Dow; Laganke, Charles Frederick | Billing-Platen for Type-Writing Machines |  |
 | [US820834](../patents/US820834.md) | 1906-05-15 | Twining, William A. | Automatic Ribbon-Reverse |  |
 | [US820882](../patents/US820882.md) | 1906-05-15 | Laganke, Charles Frederick | Combined Type-Writing and Calculating Machine |  |
 | [US825457](../patents/US825457.md) | 1906-07-10 | Halle, Hiram J. | Manifolding-Ribbon Mechanism for Type-Writing Machines |  |
@@ -86,13 +86,13 @@ Name variants: The Elliott-Fisher Comp; ELLIOTT FISHER COMPANY; The Elliott & Ha
 | [US843012](../patents/US843012.md) | 1907-02-05 | Halle, Hiram J. | Manifolding Means for Flat-Platen Type-Writers |  |
 | [US843022](../patents/US843022.md) | 1907-02-05 | Laganke, Charles F. | Combination Book and Billing Platen for Type-Writing Machines |  |
 | [US843057](../patents/US843057.md) | 1907-02-05 | Ziegler, Joram | Platen for Type-Writing Machines |  |
-| [US846671](../patents/US846671.md) | 1907-03-12 | King - Milstead, Clarence D. - Andrew H. | Type-Writer Attachment |  |
+| [US846671](../patents/US846671.md) | 1907-03-12 | King, Clarence D; Milstead, Andrew H | Type-Writer Attachment |  |
 | [US856344](../patents/US856344.md) | 1907-06-11 | Halle, Hiram J. | Type-Writing Machine |  |
 | [US856333](../patents/US856333.md) | 1907-06-11 | Bolton, Herbert D. | Manifolding Mechanism |  |
 | [US858597](../patents/US858597.md) | 1907-07-02 | Halle, Hiram J. | Manifolding Mechanism |  |
 | [US863065](../patents/US863065.md) | 1907-08-13 | Hillard, Frederic W. | Type-Writing Machine |  |
 | [US922534](../patents/US922534.md) | 1909-05-25 | Smith, John A. | Variable Carriage-Feed for Type-Writing Machines |  |
-| [US922601](../patents/US922601.md) | 1909-05-25 | Laganke - Smith, Charles F. - John A. | Decimal-Spacing Mechanism for Type-Writing Machines |  |
+| [US922601](../patents/US922601.md) | 1909-05-25 | Laganke, Charles Frederick; Smith, John A | Decimal-Spacing Mechanism for Type-Writing Machines |  |
 | [US927838](../patents/US927838.md) | 1909-07-13 | Dench, William L. | Variable Automatic Spacing Mechanism for Combined Type-Writing and Adding- Machines |  |
 | [US986471](../patents/US986471.md) | 1911-03-14 | Laganke, Charles F. | Type-Writing Machine |  |
 | [US996607](../patents/US996607.md) | 1911-07-04 | Bolton, Herbert D. | Rebound-Check for Type-Writer Carriages |  |
@@ -103,7 +103,7 @@ Name variants: The Elliott-Fisher Comp; ELLIOTT FISHER COMPANY; The Elliott & Ha
 | [US1062428](../patents/US1062428.md) | 1913-05-20 | Anderson, George S. | Platen for Type-Writing Machines |  |
 | [US1082057](../patents/US1082057.md) | 1913-12-23 | Watt, George F. | Tally Attachment for Type-Writing Machines |  |
 | [US1082104](../patents/US1082104.md) | 1913-12-23 | Ziegler, Joram A. | Ribbon-Mechanism for Type-Writing Machines |  |
-| [US1085131](../patents/US1085131.md) | 1914-01-27 | Julihn - Culverwell, Louis G. - Joseph Frank | Copy-Holder |  |
+| [US1085131](../patents/US1085131.md) | 1914-01-27 | Julihn, Louis G; Culverwell, Joseph Frank | Copy-Holder |  |
 | [US1089465](../patents/US1089465.md) | 1914-03-10 | Foothorap, Harry A. | Line-Spacing  Mechanism |  |
 | [US1094649](../patents/US1094649.md) | 1914-04-28 | Goll, Eugene R. | Ribbon-Mechanism |  |
 | [USRE13790](../patents/USRE13790.md) | 1914-08-25 | Fisher, Robert Joseph | Type-Writing Machine |  |
@@ -115,7 +115,7 @@ Name variants: The Elliott-Fisher Comp; ELLIOTT FISHER COMPANY; The Elliott & Ha
 | [US1146382](../patents/US1146382.md) | 1915-07-13 | Ziegler, Joram | Tally Attachment for Type-Writers |  |
 | [US1146148](../patents/US1146148.md) | 1915-07-13 | Foothorap, Harry A. | Type-Writing Machine | wheel / cylinder (face on periphery) |
 | [US1159404](../patents/US1159404.md) | 1915-11-09 | Martin, Olaf O. | Paper Supporting and Feeding Mechanism for Type-Writing Machines |  |
-| [DE421691](../patents/DE421691.md) | 1925-11-19 | Co, Elliott Fisher | Typewriter |  |
+| [DE421691](../patents/DE421691.md) | 1925-11-19 |  | Typewriter |  |
 | [DE454229](../patents/DE454229.md) | 1928-01-02 |  | Device for accounting machines for setting invoice sheets over a ledger sheet |  |
 | [DE460136](../patents/DE460136.md) | 1928-05-22 |  | Drive device for the type lever of book typewriters |  |
 | [DE465928](../patents/DE465928.md) | 1928-09-28 |  | Switching device for typewriters in which the type levers are equipped with a &hellip; | typebar |

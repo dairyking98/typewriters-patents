@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | none listed |
 | Rarity (Lexikon's scale) | X _ |
 
-## Patents (21)
+## Patents (22)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -44,6 +44,7 @@ tags: ["machine"]
 | [US415538](../patents/US415538.md) | 1889 | Lasar, Godfrey H. | Type-Writing Machine | medium | inventor = designer; patent 1889, machine 1890; both typebar |
 | [US439530](../patents/US439530.md) | 1890 | Lasar, Godfrey H. | Type-Writing Machine | medium | inventor = designer; patent 1890, machine 1890; both typebar |
 | [US336725](../patents/US336725.md) | 1886 | Lasar, Godfrey H. | Locking-Device for Key-Boards of Type-Writing Machines | low | inventor = designer; patent 1886, machine 1890 |
+| [US344933](../patents/US344933.md) | 1886 | Baldridge, George W; Lasar, Godfrey H | Escapement for Type-Writers | low | inventor = designer; patent 1886, machine 1890 |
 | [US386139](../patents/US386139.md) | 1888 | Lasar, Godfrey H. | Cover for Type-Writers | low | inventor = designer; patent 1888, machine 1890 |
 | [US415523](../patents/US415523.md) | 1889 | Lasar, Godfrey H. | Type-Writing Machine | low | inventor = designer; patent 1889, machine 1890 |
 | [US415524](../patents/US415524.md) | 1889 | Lasar, Godfrey H. | Type-Writing Machine | low | inventor = designer; patent 1889, machine 1890 |

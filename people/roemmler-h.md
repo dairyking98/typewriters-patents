@@ -1,9 +1,5 @@
 # Roemmler, Hans R
 
-## Assigned to
-
-- [HANS R ROEMMLER](../companies/roemmler.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

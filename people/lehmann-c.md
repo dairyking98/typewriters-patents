@@ -1,13 +1,9 @@
 # Lehmann, Curt
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Culema 1 - 3](../machines/culema-1-3.md) (1919)
 - [Hansa 4](../machines/hansa-4.md) (1925)
-
-## Assigned to
-
-- [CURT LEHMANN](../companies/curt.md) (4)
 
 ## Patents (4)
 

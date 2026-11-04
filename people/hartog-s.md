@@ -1,5 +1,9 @@
 # Hartog, Stephen D., Jr
 
+## Machine
+
+An engineer whose patents went into another maker's machines.
+
 ## Assigned to
 
 - [Eureka Stencil Machine Comp](../companies/eureka.md) (2)

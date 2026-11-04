@@ -2,7 +2,6 @@
 
 ## Assigned to
 
-- [PAUL KAEPPLER](../companies/kaeppler.md) (18)
 - [VORM SEIDEL & NAUMANN AG](../companies/seidel.md) (1)
 
 ## Patents (19)

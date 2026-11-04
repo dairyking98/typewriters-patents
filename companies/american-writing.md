@@ -7,17 +7,17 @@ Name variants: The American Writing Machine Comp; American Writing Machine Co; A
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Caligraph 1](../machines/caligraph-1.md) | 1880 | full keyboard (one key per character) | typebar | 2 |
-| [Caligraph 2](../machines/caligraph-2.md) | 1882 | full keyboard (one key per character) | typebar | 6 |
-| [Caligraph 3](../machines/caligraph-3.md) | 1890 | full keyboard (one key per character) | typebar | 12 |
-| [Caligraph 4](../machines/caligraph-4.md) | 1895 | full keyboard (one key per character) | typebar | 12 |
-| [Caligraph 5](../machines/caligraph-5.md) | 1897 | full keyboard (one key per character) | typebar | 12 |
-| [Caligraph 6, 7](../machines/caligraph-6-7.md) | 1897 | full keyboard (one key per character) | typebar | 12 |
+| [Caligraph 1](../machines/caligraph-1.md) | 1880 | full keyboard (one key per character) | typebar | 3 |
+| [Caligraph 2](../machines/caligraph-2.md) | 1882 | full keyboard (one key per character) | typebar | 7 |
+| [Caligraph 3](../machines/caligraph-3.md) | 1890 | full keyboard (one key per character) | typebar | 30 |
+| [Caligraph 4](../machines/caligraph-4.md) | 1895 | full keyboard (one key per character) | typebar | 32 |
+| [Caligraph 5](../machines/caligraph-5.md) | 1897 | full keyboard (one key per character) | typebar | 32 |
+| [Caligraph 6, 7](../machines/caligraph-6-7.md) | 1897 | full keyboard (one key per character) | typebar | 32 |
 | [Century 10](../machines/century-10.md) | 1919 | QWERTY-type keyboard | typebar | 0 |
 
 ## Inventors
 
-[Yost, George W. N](../people/yost-g.md) (10), [Fairfield, John M](../people/fairfield-j.md) (6), [Wallace, Casper D](../people/wallace-c.md) (3), [Barron, Walter J](../people/barron-w.md) (2), [Boyer, John J](../people/boyer-j.md) (2), [Fairfield - Francis, John M. - Graham I](../people/fairfield-francis-j.md) (2), [Perry, Louis H](../people/perry-l.md) (2), [Yost - Bracy, George W. N. - William H](../people/yost-bracy-g.md) (1), [Lake, Vincent F](../people/lake-v.md) (1), [Fairfield, George A](../people/fairfield-g.md) (1), [Barnes, James W](../people/barnes-j.md) (1), [McCormack, Ulysses Sherman](../people/mccormack-u.md) (1), [Francis, Graham Inglesby](../people/francis-g.md) (1), [Schulte, John H](../people/schulte-j.md) (1), [Mason, Jean D](../people/mason-j.md) (1), [Filstead, David W](../people/filstead-d.md) (1), [Clemons, Henry D](../people/clemons-h.md) (1), [Carthy, Florence M](../people/carthy-f.md) (1), [Steele, Herbert H](../people/steele-h.md) (1)
+[Yost, George W. N](../people/yost-g.md) (11), [Fairfield, John M](../people/fairfield-j.md) (8), [Francis, Graham I](../people/francis-g.md) (3), [Wallace, Casper D](../people/wallace-c.md) (3), [Barron, Walter J](../people/barron-w.md) (2), [Boyer, John J](../people/boyer-j.md) (2), [Perry, Louis H](../people/perry-l.md) (2), [Bracy, William H](../people/bracy-w.md) (1), [Lake, Vincent F](../people/lake-v.md) (1), [Fairfield, George A](../people/fairfield-g.md) (1), [Barnes, James W](../people/barnes-j.md) (1), [McCormack, Ulysses Sherman](../people/mccormack-u.md) (1), [Schulte, John H](../people/schulte-j.md) (1), [Mason, Jean D](../people/mason-j.md) (1), [Filstead, David W](../people/filstead-d.md) (1), [Clemons, Henry D](../people/clemons-h.md) (1), [Carthy, Florence M](../people/carthy-f.md) (1), [Steele, Herbert H](../people/steele-h.md) (1)
 
 ## Patents assigned (39)
 
@@ -26,7 +26,7 @@ Name variants: The American Writing Machine Comp; American Writing Machine Co; A
 | [US285096](../patents/US285096.md) | 1883-09-18 | Yost, George W. N. | Type-Writer |  |
 | [US295469](../patents/US295469.md) | 1884-03-18 | Yost, George W. N. | Type-Writer |  |
 | [US295475](../patents/US295475.md) | 1884-03-18 | Barron, Walter J. | Type Writing Machine |  |
-| [US304770](../patents/US304770.md) | 1884-09-09 | Yost - Bracy, George W. N. - William H. | Type Writing Machine |  |
+| [US304770](../patents/US304770.md) | 1884-09-09 | Yost, George W. N; Bracy, William H | Type Writing Machine |  |
 | [US313973](../patents/US313973.md) | 1885-03-17 | Yost, George W. N. | Type Writing Machine |  |
 | [US330198](../patents/US330198.md) | 1885-11-10 | Barron, Walter J. | Type Writing Machine |  |
 | [US336614](../patents/US336614.md) | 1886-02-23 | Yost, George W. N. | Type-Writing Machine |  |
@@ -40,7 +40,7 @@ Name variants: The American Writing Machine Comp; American Writing Machine Co; A
 | [US408061](../patents/US408061.md) | 1889-07-30 | Yost, George W. N. | Type-Writing Machine | typebar |
 | [US411488](../patents/US411488.md) | 1889-09-24 | Barnes, James W. | Type-Writing Machine |  |
 | [US414187](../patents/US414187.md) | 1889-11-05 | Boyer, John J. | Type-Writing Machine |  |
-| [US420870](../patents/US420870.md) | 1890-02-04 | Fairfield - Francis, John M. - Graham I. | Type-Writing Machine |  |
+| [US420870](../patents/US420870.md) | 1890-02-04 | Fairfield, John M; Francis, Graham I | Type-Writing Machine |  |
 | [US428264](../patents/US428264.md) | 1890-05-20 | Boyer, John J. | Type-Writing Machine |  |
 | [US428294](../patents/US428294.md) | 1890-05-20 | Yost, George W. N. | Type-Writing Machine |  |
 | [US439544](../patents/US439544.md) | 1890-10-28 | McCormack, Ulysses Sherman | Type-Writing Machine |  |
@@ -50,7 +50,7 @@ Name variants: The American Writing Machine Comp; American Writing Machine Co; A
 | [US456234](../patents/US456234.md) | 1891-07-21 | Fairfield, John M. | Type-Writing Machine |  |
 | [US458675](../patents/US458675.md) | 1891-09-01 | Fairfield, John M. | Type-Writing Machine |  |
 | [US462038](../patents/US462038.md) | 1891-10-27 | Filstead, David W. | Type-Writing Machine |  |
-| [US465042](../patents/US465042.md) | 1891-12-15 | Fairfield - Francis, John M. - Graham I. | Type-Writing Machine |  |
+| [US465042](../patents/US465042.md) | 1891-12-15 | Fairfield, John M; Francis, Graham I | Type-Writing Machine |  |
 | [US478228](../patents/US478228.md) | 1892-07-05 | Fairfield, John M. | Type-Writing Machine |  |
 | [US478223](../patents/US478223.md) | 1892-07-05 | Clemons, Henry D. | Type-Writing Machine |  |
 | [US491767](../patents/US491767.md) | 1893-02-14 | Carthy, Florence M. | Attachment for Type-Writing Machines |  |

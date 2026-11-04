@@ -12,7 +12,7 @@ strike: "top strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "92"
-patents: 0
+patents: 5
 tags: ["machine"]
 ---
 
@@ -38,11 +38,11 @@ tags: ["machine"]
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [US372516](../patents/US372516.md) | 1887 | Cash, Arthur W. | Type-Writing Machine | medium | inventor surname = designer; patent 1887, machine 1887; assignee = maker |
-| [US372602](../patents/US372602.md) | 1887 | Cash, Arthur W. | Type-Writing Machine | medium | inventor surname = designer; patent 1887, machine 1887; assignee = maker |
-| [US425931](../patents/US425931.md) | 1890 | Cash, Arthur W. | Type-Writing Machine | medium | inventor surname = designer; patent 1890, machine 1887; assignee = maker |
-| [US427500](../patents/US427500.md) | 1890 | Cash, Arthur Wise | Type-Writing Machine | medium | inventor surname = designer; patent 1890, machine 1887; assignee = maker |
-| [US428891](../patents/US428891.md) | 1890 | Cash, Arthur W. | Type-Writing Machine | medium | inventor surname = designer; patent 1890, machine 1887; assignee = maker |
+| [US372516](../patents/US372516.md) | 1887 | Cash, Arthur W. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1887, machine 1887; assignee = maker |
+| [US372602](../patents/US372602.md) | 1887 | Cash, Arthur W. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1887, machine 1887; assignee = maker |
+| [US425931](../patents/US425931.md) | 1890 | Cash, Arthur W. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1890, machine 1887; assignee = maker |
+| [US427500](../patents/US427500.md) | 1890 | Cash, Arthur Wise | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1890, machine 1887; assignee = maker |
+| [US428891](../patents/US428891.md) | 1890 | Cash, Arthur W. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1890, machine 1887; assignee = maker |
 
 ## Sources
 

@@ -1,9 +1,5 @@
 # Knotz, Franz
 
-## Assigned to
-
-- [FRANZ KNOTZ](../companies/knotz.md) (4)
-
 ## Patents (4)
 
 | Patent | Date | Title | Carrier | Index score |

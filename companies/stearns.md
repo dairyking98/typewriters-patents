@@ -5,7 +5,7 @@ Name variants: The E. C. Stearns & Co; John E. Thomas + The E. C. Stearns & Co; 
 
 ## Inventors
 
-[Schneeloch, August](../people/schneeloch-a.md) (10), [Raymond, Harry](../people/raymond-h.md) (1), [Schneeloch - Smith, August - John L](../people/schneeloch-smith-a.md) (1)
+[Schneeloch, August](../people/schneeloch-a.md) (11), [Raymond, Harry](../people/raymond-h.md) (1), [Smith, John A](../people/smith-j.md) (1)
 
 ## Patents assigned (12)
 
@@ -22,4 +22,4 @@ Name variants: The E. C. Stearns & Co; John E. Thomas + The E. C. Stearns & Co; 
 | [US1058632](../patents/US1058632.md) | 1913-04-08 | Schneeloch, August | Controlling Means for Paper-Feed Rollers |  |
 | [US1058907](../patents/US1058907.md) | 1913-04-15 | Schneeloch, August | Type-Writing Machine |  |
 | [US1060135](../patents/US1060135.md) | 1913-04-29 | Schneeloch, August | Type-Writing Machine |  |
-| [US1061018](../patents/US1061018.md) | 1913-05-06 | Schneeloch - Smith, August - John L. | Type-Bar for Type-Writing Machines | typebar |
+| [US1061018](../patents/US1061018.md) | 1913-05-06 | Schneeloch, August; Smith, John A | Type-Bar for Type-Writing Machines | typebar |

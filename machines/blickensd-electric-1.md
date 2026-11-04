@@ -35,7 +35,7 @@ tags: ["machine"]
 | Sales | few |
 | Price when new | $125, 650 marks |
 
-## Patents (25)
+## Patents (29)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -64,6 +64,10 @@ tags: ["machine"]
 | [US656086](../patents/US656086.md) | 1900 | Blickensderfer, George C. | Type-Writer | low | inventor = designer; patent 1900, machine 1901 |
 | [US666176](../patents/US666176.md) | 1901 | Blickensderfer, George C. | Type-Writing Machine | low | inventor = designer; patent 1901, machine 1901 |
 | [US802734](../patents/US802734.md) | 1905 | Blickensderfer, George C. | Type-Writing Machine | low | inventor = designer; patent 1905, machine 1901 |
+| [US864601](../patents/US864601.md) | 1907 | Blickensderfer, George C. | Carriage Feeding and Controlling Device | low | inventor = designer; patent 1907, machine 1901; granted well after the machine |
+| [US864505](../patents/US864505.md) | 1907 | Blickensderfer, George C. | Type-Writing Machine | low | inventor = designer; patent 1907, machine 1901; granted well after the machine |
+| [US864602](../patents/US864602.md) | 1907 | Blickensderfer, George C. | Type-Writing Machine | low | inventor = designer; patent 1907, machine 1901; granted well after the machine |
+| [US930136](../patents/US930136.md) | 1909 | Blickensderfer, George C. | Tabulator Mechanism | low | inventor = designer; patent 1909, machine 1901; granted well after the machine |
 
 ## Same maker
 

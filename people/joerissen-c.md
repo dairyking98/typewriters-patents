@@ -3,14 +3,14 @@
 ## Assigned to
 
 - [Underwood Typewriter Comp](../companies/underwood.md) (4)
-- [CARL A JOERISSEN](../companies/joerissen.md) (2)
 
-## Patents (11)
+## Patents (12)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
 | [US520850](../patents/US520850.md) | 1894-06-05 | Type-Cleaning Device for Type-Writing Machines |  | 0.0 |
 | [US728170](../patents/US728170.md) | 1903-05-12 | Tabulating Mechanism for Type-Writing Machines |  | -2.0 |
+| [US753797](../patents/US753797.md) | 1904-03-01 | Polychrome Type-Writer |  | -0.8 |
 | [US777286](../patents/US777286.md) | 1904-12-13 | Tabulator |  | 0.3 |
 | [US821643](../patents/US821643.md) | 1906-05-29 | Ribbon Attachment for Sight-Writing Type-Writers |  | -20.0 |
 | [US858655](../patents/US858655.md) | 1907-07-02 | Type-Writing Machine |  | 0.0 |

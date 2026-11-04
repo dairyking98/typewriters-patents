@@ -5,4 +5,4 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Cahill](../machines/cahill.md) | 1893 | QWERTY-type keyboard | typebar | 5 |
+| [Cahill](../machines/cahill.md) | 1893 | QWERTY-type keyboard | typebar | 12 |

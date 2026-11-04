@@ -1,6 +1,6 @@
 # Eddy, Oliver T
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Eddy's Typewriter](../machines/eddy-s-typewriter.md) (1850)
 

@@ -1,9 +1,5 @@
 # Suter, Heinrich
 
-## Assigned to
-
-- [HEINRICH SUTER](../companies/suter.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

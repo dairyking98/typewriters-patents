@@ -1,5 +1,9 @@
 # Aoyagi, Eiji
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Assigned to
 
 - [Tsukuda Shōe](../companies/tsukuda.md) (3)

@@ -12,7 +12,7 @@ strike: "top strike"
 inking: "ribbon"
 shift: "double shift"
 characters: "84"
-patents: 7
+patents: 15
 tags: ["machine"]
 ---
 
@@ -36,30 +36,34 @@ tags: ["machine"]
 | Price when new | 250 Frs. |
 | Rarity (Lexikon's scale) | 3-4 |
 
-## Patents (20)
+## Patents (24)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [US410662](../patents/US410662.md) | 1889 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; patent 1889, machine 1900; assignee = maker; both wheel |
-| [US432296](../patents/US432296.md) | 1890 | Blickensderfer, George C. | Type-Wheel For Type-Writing Machines | high | inventor surname = designer; patent 1890, machine 1900; assignee = maker; both wheel |
-| [US457298](../patents/US457298.md) | 1891 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; patent 1891, machine 1900; assignee = maker; both wheel |
-| [US457333](../patents/US457333.md) | 1891 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; patent 1891, machine 1900; assignee = maker; both wheel |
-| [US459093](../patents/US459093.md) | 1891 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; patent 1891, machine 1900; assignee = maker; both wheel |
-| [US459094](../patents/US459094.md) | 1891 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; patent 1891, machine 1900; assignee = maker; both wheel |
-| [US472692](../patents/US472692.md) | 1892 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; patent 1892, machine 1900; assignee = maker; both wheel |
-| [US432295](../patents/US432295.md) | 1890 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor surname = designer; patent 1890, machine 1900; assignee = maker |
-| [US432297](../patents/US432297.md) | 1890 | Blickensderfer, George C. | Paper Carriage For Type-Writing Machines | medium | inventor surname = designer; patent 1890, machine 1900; assignee = maker |
-| [US432298](../patents/US432298.md) | 1890 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor surname = designer; patent 1890, machine 1900; assignee = maker |
-| [US472693](../patents/US472693.md) | 1892 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor surname = designer; patent 1892, machine 1900; assignee = maker |
-| [US472694](../patents/US472694.md) | 1892 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor surname = designer; patent 1892, machine 1900; assignee = maker |
-| [US472695](../patents/US472695.md) | 1892 | Blickensderfer, George C. | Attachement for Type-Writing Machines | medium | inventor surname = designer; patent 1892, machine 1900; assignee = maker |
-| [US472696](../patents/US472696.md) | 1892 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor surname = designer; patent 1892, machine 1900; assignee = maker |
-| [US472850](../patents/US472850.md) | 1892 | Blickensderfer, George C. | Type-Writing Machine Attachment | medium | inventor surname = designer; patent 1892, machine 1900; assignee = maker |
-| [US583840](../patents/US583840.md) | 1897 | Blickensderfer, George C. | Type-Writing Machine | low | inventor surname = designer; patent 1897, machine 1900; both wheel |
-| [US621742](../patents/US621742.md) | 1899 | Blickensderfer, George C. | Type-Writing Machine | low | inventor surname = designer; patent 1899, machine 1900; both wheel |
-| [US656085](../patents/US656085.md) | 1900 | Blickensderfer, George C. | Type-Writing Machine | low | inventor surname = designer; patent 1900, machine 1900; both wheel |
-| [US717732](../patents/US717732.md) | 1903 | Blickensderfer, George C. | Type-Writing Machine | low | inventor surname = designer; patent 1903, machine 1900; both wheel |
-| [US749914](../patents/US749914.md) | 1904 | Blickensderfer, George C. | Type-Writing Machine | low | inventor surname = designer; patent 1904, machine 1900; both wheel |
+| [US410662](../patents/US410662.md) | 1889 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1889, machine 1900; assignee = maker; both wheel |
+| [US432295](../patents/US432295.md) | 1890 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1890, machine 1900; assignee = maker |
+| [US432296](../patents/US432296.md) | 1890 | Blickensderfer, George C. | Type-Wheel For Type-Writing Machines | high | inventor surname = designer; the only inventor of that surname in those years; patent 1890, machine 1900; assignee = maker; both wheel |
+| [US432297](../patents/US432297.md) | 1890 | Blickensderfer, George C. | Paper Carriage For Type-Writing Machines | high | inventor surname = designer; the only inventor of that surname in those years; patent 1890, machine 1900; assignee = maker |
+| [US432298](../patents/US432298.md) | 1890 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1890, machine 1900; assignee = maker |
+| [US457298](../patents/US457298.md) | 1891 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1891, machine 1900; assignee = maker; both wheel |
+| [US457333](../patents/US457333.md) | 1891 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1891, machine 1900; assignee = maker; both wheel |
+| [US459093](../patents/US459093.md) | 1891 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1891, machine 1900; assignee = maker; both wheel |
+| [US459094](../patents/US459094.md) | 1891 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1891, machine 1900; assignee = maker; both wheel |
+| [US472692](../patents/US472692.md) | 1892 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1892, machine 1900; assignee = maker; both wheel |
+| [US472693](../patents/US472693.md) | 1892 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1892, machine 1900; assignee = maker |
+| [US472694](../patents/US472694.md) | 1892 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1892, machine 1900; assignee = maker |
+| [US472695](../patents/US472695.md) | 1892 | Blickensderfer, George C. | Attachement for Type-Writing Machines | high | inventor surname = designer; the only inventor of that surname in those years; patent 1892, machine 1900; assignee = maker |
+| [US472696](../patents/US472696.md) | 1892 | Blickensderfer, George C. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1892, machine 1900; assignee = maker |
+| [US472850](../patents/US472850.md) | 1892 | Blickensderfer, George C. | Type-Writing Machine Attachment | high | inventor surname = designer; the only inventor of that surname in those years; patent 1892, machine 1900; assignee = maker |
+| [US583840](../patents/US583840.md) | 1897 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1897, machine 1900; both wheel |
+| [US621742](../patents/US621742.md) | 1899 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1899, machine 1900; both wheel |
+| [US656085](../patents/US656085.md) | 1900 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1900, machine 1900; both wheel |
+| [US717732](../patents/US717732.md) | 1903 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1903, machine 1900; both wheel |
+| [US749914](../patents/US749914.md) | 1904 | Blickensderfer, George C. | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1904, machine 1900; both wheel |
+| [US442603](../patents/US442603.md) | 1890 | Blickensderfer, George C. | Roller or Platen for Type-Writing Machines | low | inventor surname = designer; the only inventor of that surname in those years; patent 1890, machine 1900 |
+| [US491071](../patents/US491071.md) | 1893 | Blickensderfer, George C. | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1893, machine 1900 |
+| [US656086](../patents/US656086.md) | 1900 | Blickensderfer, George C. | Type-Writer | low | inventor surname = designer; the only inventor of that surname in those years; patent 1900, machine 1900 |
+| [US666176](../patents/US666176.md) | 1901 | Blickensderfer, George C. | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1901, machine 1900 |
 
 ## Same maker
 

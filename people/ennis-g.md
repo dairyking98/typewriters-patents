@@ -1,6 +1,6 @@
 # Ennis, George H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Ennis](../machines/ennis.md) (1901)
 

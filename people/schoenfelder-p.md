@@ -1,9 +1,5 @@
 # Schoenfelder, Paul Emil
 
-## Assigned to
-
-- [PAUL EMIL SCHOENFELDER](../companies/emil.md) (4)
-
 ## Patents (4)
 
 | Patent | Date | Title | Carrier | Index score |

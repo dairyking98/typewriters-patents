@@ -1,9 +1,5 @@
 # Bertrand, Otto
 
-## Assigned to
-
-- [OTTO BERTRAND](../companies/bertrand.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

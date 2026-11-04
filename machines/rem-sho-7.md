@@ -12,7 +12,7 @@ strike: "understrike (blind)"
 inking: "ribbon"
 shift: "single shift"
 characters: "86"
-patents: 0
+patents: 4
 tags: ["machine"]
 ---
 
@@ -34,10 +34,14 @@ tags: ["machine"]
 | Price when new | 460 marks |
 | Rarity (Lexikon's scale) | 5-6 |
 
-## Patents (12)
+## Patents (18)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [US578692](../patents/US578692.md) | 1897 | Fay, Charles Norman | Type-Writing Machine | confirmed | Fay, Charles N's patent for this machine (collector sources, medium confidence) |
+| [US578693](../patents/US578693.md) | 1897 | Fay, Charles Norman | Type-Writing Machine | confirmed | Fay, Charles N's patent for this machine (collector sources, medium confidence) |
+| [US629437](../patents/US629437.md) | 1899 | Fay, Charles N. | Type-Writing Machine | confirmed | Fay, Charles N's patent for this machine (collector sources, medium confidence) |
+| [US685753](../patents/US685753.md) | 1901 | Fay, Charles N. | Type-Writing Machine | confirmed | Fay, Charles N's patent for this machine (collector sources, medium confidence) |
 | [US557618](../patents/US557618.md) | 1896 | Sholes, Zalmon G. | Type-Writing Machine | medium | inventor = designer; patent 1896, machine 1901; both typebar |
 | [US658560](../patents/US658560.md) | 1900 | Sholes, Zalmon G. | Type-Writing Machine | medium | inventor = designer; patent 1900, machine 1901; both typebar |
 | [US524185](../patents/US524185.md) | 1894 | Sholes, Zalmon G. | Way for Reciprocating Parts of Machines | low | inventor = designer; patent 1894, machine 1901 |
@@ -50,6 +54,8 @@ tags: ["machine"]
 | [US578679](../patents/US578679.md) | 1897 | Sholes, Zalmon G. | Type-Writing Machine | low | inventor = designer; patent 1897, machine 1901 |
 | [US578680](../patents/US578680.md) | 1897 | Sholes, Zalmon G. | Type-Writing Machine | low | inventor = designer; patent 1897, machine 1901 |
 | [US699250](../patents/US699250.md) | 1902 | Sholes, Zalmon G. | Type-Writing Machine | low | inventor = designer; patent 1902, machine 1901 |
+| [US862591](../patents/US862591.md) | 1907 | Sholes, Zalmon G. | Type-Writing Machine | low | inventor = designer; patent 1907, machine 1901; granted well after the machine |
+| [US881350](../patents/US881350.md) | 1908 | Sholes, Zalmon G. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1901; granted well after the machine |
 
 ## Same maker
 

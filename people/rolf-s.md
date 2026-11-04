@@ -1,4 +1,4 @@
-# Rolf, Schroedter -
+# Rolf, Schroedter
 
 ## Assigned to
 

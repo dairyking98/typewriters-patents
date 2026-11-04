@@ -1,9 +1,5 @@
 # Fitzner, Ernst
 
-## Assigned to
-
-- [Ernst Fitzner](../companies/fitzner.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

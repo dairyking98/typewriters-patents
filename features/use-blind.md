@@ -11,6 +11,8 @@ For the blind (embossing
 - **Spacing and escapement:** [Pawl-and-rack escapement](../features/esc-pawl-rack.md) (12), [Prints and spaces in one stroke](../features/esc-print-and-space.md) (10), [Mainspring-drawn carriage](../features/esc-spring-drum.md) (10)
 - **Paper and carriage:** [Feed rollers and paper release](../features/pap-feed-rollers.md) (11)
 
+**Machines:** [Kleidograph](../machines/kleidograph.md) (3)
+
 ## Patents, oldest first
 
 | Patent | Year | Inventor | Solution |
@@ -57,7 +59,7 @@ For the blind (embossing
 | [US980778](../patents/US980778.md) | 1911 | Heater, John Calvin | A six-key embossing typewriter writes Braille characters directly in the usual left-to-right reading direction. |
 | [US1041696](../patents/US1041696.md) | 1912 | Summerville, William D. | A transparent key cap with raised characters, either letters or point-blind characters, that fits over an ordinary key. |
 | [JP24024](../patents/JP24024.md) | 1913 | Kishitaka, Takeo | Six finger-keys lift six pins against a die through rocking levers while a spring-driven slide steps the paper one cell left per stroke. |
-| [DE319715](../patents/DE319715.md) | 1920 | Maschb, Mechanik Automobil Und | A type wheel carries both hole patterns (Braille) and block letters, with a spring-pin stamp on the opposite side of the paper pressing paper into the holes while the type prints, so both appear on the same side, reading left to right. |
+| [DE319715](../patents/DE319715.md) | 1920 |  | A type wheel carries both hole patterns (Braille) and block letters, with a spring-pin stamp on the opposite side of the paper pressing paper into the holes while the type prints, so both appear on the same side, reading left to right. |
 | [DE324208](../patents/DE324208.md) | 1920 | Fertsch, Richard | A setting pin with a socket leaves the fingertip free to slide over a Braille character board; the print and carriage keys can be linked to pedals. |
 | [DE332596](../patents/DE332596.md) | 1921 | Schubert, Paul | A writing frame holds the sheet in place for both sides and transports it line by line on the carriage, and the frame is turned over for the second side with the position offset built into the frame's line-spacing marks. |
 | [DE334711](../patents/DE334711.md) | 1921 | Schubert, Paul | The writing frame's line-spacing marks on opposite legs are offset by half a line, and the frame guide on the carriage is placed so that the offset is produced automatically. |
@@ -66,7 +68,7 @@ For the blind (embossing
 | [DE457017](../patents/DE457017.md) | 1928 | Krapf, Emil | Six buttons each drive a needle, singly or together, through a holder to make each Braille cell. |
 | [DE469841](../patents/DE469841.md) | 1928 | Mahler, Marie Antonie | The sheet is stretched between two separated wheel rims at its unembossed edges, so the sheet never rests on the roller surface. |
 | [DE471882](../patents/DE471882.md) | 1929 | Strehl, Carl | The sheet frame is only about half the arch's height, so the front half of the arch hangs out and is turned down at the front; the hinged frame is pinned with punch tips and the keys sit close to the carriage, giving a compact portable machine. |
-| [DE488275](../patents/DE488275.md) | 1929 | B, Elek Sche Schreibmaschinen M | Key rows are offset in length by finger, arc-shaped and stepped from front to back, with straight parallel side edges so the keys form a closed surface and each finger finds a stop in three directions. |
+| [DE488275](../patents/DE488275.md) | 1929 |  | Key rows are offset in length by finger, arc-shaped and stepped from front to back, with straight parallel side edges so the keys form a closed surface and each finger finds a stop in three directions. |
 | [DE508099](../patents/DE508099.md) | 1930 | Schwarze, Hermann | Six triangular swinging frames, each carrying a stamp on a bridge near the rear tip, are pushed by cutouts under the key levers. |
 | [DE539105](../patents/DE539105.md) | 1931 | Strauss, Emil | Dots are formed in a rotary press in one pass and covered with a resistant but elastic mass on both sides, giving two or four pages per revolution. |
 | [DE539645](../patents/DE539645.md) | 1931 | Mahler, Marie Antonie | A paper roll is inserted sideways into a slotted sleeve advanced by the keystroke rack, with a spring-lifted upper guide roller so a roll can be changed with one hand in a very low machine. |
@@ -75,6 +77,6 @@ For the blind (embossing
 | [JP103830](../patents/JP103830.md) | 1933 | Yoshida, Tashi | Moving the stylus box on by one saw-tooth pitch automatically, through a lever under the key levers and two alternating catches, as the fingers leave the keys. |
 | [US1986244](../patents/US1986244.md) | 1935 | Bates, Harry | A swinging arm with a button is dropped onto a depression in a keyboard-shaped plate, which turns an arcuate type segment to that character, and pressing down tilts the keyboard and platen frame so the paper meets the type. |
 | [JP135868](../patents/JP135868.md) | 1939 | Fujii, Riichi | Grip only the two side edges of the sheet between paired upper and lower rollers on a travelling carriage, and feed the sheet in fixed steps that leave a blank band between lines for braille written from the back. |
-| [DE715203](../patents/DE715203.md) | 1941 | V, Scharberg Fritz Frhr Bedeus | Two or more cutting pins on a braille machine cut notches in the paper strip's edges on a finger press, giving a tactile overview of changes. |
-| [DE724997](../patents/DE724997.md) | 1942 | V, Scharberg Fritz Frhr Bedeus | A device clamps and unwinds the braille strip, and two movable grasping organs with rollers drop into the edge markings and ring a bell. |
+| [DE715203](../patents/DE715203.md) | 1941 |  | Two or more cutting pins on a braille machine cut notches in the paper strip's edges on a finger press, giving a tactile overview of changes. |
+| [DE724997](../patents/DE724997.md) | 1942 |  | A device clamps and unwinds the braille strip, and two movable grasping organs with rollers drop into the edge markings and ring a bell. |
 | [DE882405](../patents/DE882405.md) | 1943 | Goebel, Joseph | A small hand-held machine is operated with one hand: finger keys emboss or punch a row of dots into a ribbon tape, which feeds forward automatically after each impression. |

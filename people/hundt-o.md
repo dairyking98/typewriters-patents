@@ -1,9 +1,5 @@
 # Hundt, Otto
 
-## Assigned to
-
-- [OTTO HUNDT](../companies/hundt.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

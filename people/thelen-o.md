@@ -1,9 +1,5 @@
 # Thelen, Otto
 
-## Assigned to
-
-- [OTTO THELEN DIPL ING](../companies/thelen.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

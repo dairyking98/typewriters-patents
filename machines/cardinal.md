@@ -34,9 +34,16 @@ tags: ["machine"]
 | Price when new | 420 marks |
 | Rarity (Lexikon's scale) | 5-6 |
 
-## Patents (0)
+## Patents (6)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [DE483940](../patents/DE483940.md) | 1929 | Wallenstein, Alfred | Type lever for typewriters | medium | inventor = designer; patent 1929, machine 1923; granted well after the machine; both typebar |
+| [DE522484](../patents/DE522484.md) | 1931 | Wallenstein, Alfred | Type lever drive for typewriters | medium | inventor = designer; patent 1931, machine 1923; granted well after the machine; both typebar |
+| [DE479847](../patents/DE479847.md) | 1929 | Wallenstein, Alfred | Switching device for the paper roll of typewriters | low | inventor = designer; patent 1929, machine 1923; granted well after the machine |
+| [DE482197](../patents/DE482197.md) | 1929 | Wallenstein, Alfred | Paper roller clutch for typewriters | low | inventor = designer; patent 1929, machine 1923; granted well after the machine |
+| [DE503144](../patents/DE503144.md) | 1930 | Wallenstein, Alfred | Line switch for typewriters | low | inventor = designer; patent 1930, machine 1923; granted well after the machine |
+| [DE519815](../patents/DE519815.md) | 1931 | Wallenstein, Alfred | Paper roller bearings for typewriters | low | inventor = designer; patent 1931, machine 1923; granted well after the machine |
 
 ## Sources
 

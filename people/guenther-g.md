@@ -1,8 +1,8 @@
 # Guenther, Georg
 
-## Assigned to
+## Machine
 
-- [GEORG GUENTHER](../companies/guenther.md) (7)
+The patents are for parts and attachments, not a machine of their own.
 
 ## Patents (7)
 

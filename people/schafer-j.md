@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [Firm of  Peter Weil & Co](../companies/firm.md) (1)
+- [firm of Günther Wagner](../companies/gunther.md) (1)
 
 ## Patents (1)
 

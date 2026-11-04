@@ -1,6 +1,6 @@
 # Hammond, James B
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Hammond 1](../machines/hammond-1.md) (1884)
 - [Hammond 1B Ideal](../machines/hammond-1b-ideal.md) (1891)
@@ -13,7 +13,7 @@
 
 - [Hammond Typewriter Comp](../companies/hammond.md) (1)
 
-## Patents (24)
+## Patents (25)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@
 | [US458260](../patents/US458260.md) | 1891-08-25 | Type-Writing Machine | wheel / cylinder (face on periphery) | -13.7 |
 | [US494742](../patents/US494742.md) | 1893-04-04 | Type-Writing Machine | wheel / cylinder (face on periphery) | -0.7 |
 | [US501504](../patents/US501504.md) | 1893-07-18 | Type-Writing Machine | wheel / cylinder (face on periphery) | -2.4 |
+| [US547397](../patents/US547397.md) | 1895-10-01 | Type-Writing Machine |  | 0.0 |
 | [US701563](../patents/US701563.md) | 1902-06-03 | Adjustable Type-Writer Key |  | -14.1 |
 | [US780102](../patents/US780102.md) | 1905-01-17 | Printing Mechanism for Type-Writers | wheel / cylinder (face on periphery) | -2.5 |
 | [JP8673](../patents/JP8673.md) | 1905-02-15 | Writing machine |  | -5.4 |

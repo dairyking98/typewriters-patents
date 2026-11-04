@@ -1,5 +1,11 @@
 # Gundlfinger, Karl
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Probably Telefonbau und Normalzeit, judging by who the patents were assigned to.
+
+Sources: [Google Patents](https://patents.google.com/patent/DE670529C)
+
 ## Assigned to
 
 - [MARTIN LEBEIS](../companies/martin.md) (2)

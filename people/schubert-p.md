@@ -1,9 +1,5 @@
 # Schubert, Paul
 
-## Assigned to
-
-- [PAUL SCHUBERT](../companies/schubert.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

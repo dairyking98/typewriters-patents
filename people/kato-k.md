@@ -1,5 +1,9 @@
 # Katō, Kenjirō
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Probably Nippon Typewriter Co, judging by who the patents were assigned to.
+
 ## Assigned to
 
 - [Nippon Typewriter Co](../companies/nippon.md) (7)

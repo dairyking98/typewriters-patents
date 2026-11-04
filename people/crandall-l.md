@@ -1,6 +1,6 @@
 # Crandall, Lucien S
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Crandall 1](../machines/crandall-1.md) (?)
 - [Crandall No. 3](../machines/crandall-no-3.md) (1893)

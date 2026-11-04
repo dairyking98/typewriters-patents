@@ -34,9 +34,12 @@ tags: ["machine"]
 | Price when new | none listed |
 | Rarity (Lexikon's scale) | X |
 
-## Patents (0)
+## Patents (2)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [DE405676](../patents/DE405676.md) | 1924 | Lock, Andreas | Paper carriage switching device | low | inventor surname = designer; the only inventor of that surname in those years; patent 1924, machine 1924 |
+| [DE416148](../patents/DE416148.md) | 1925 | Lock, Andreas | Typenhebelantrieb fuer Schreibmaschinen | low | inventor surname = designer; the only inventor of that surname in those years; patent 1925, machine 1924 |
 
 ## Sources
 

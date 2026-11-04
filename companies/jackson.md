@@ -7,7 +7,7 @@ Name variants: The Jackson Typewriter Comp; Jackson Typewriter Co
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Jackson](../machines/jackson.md) | 1898 | QWERTY-type keyboard | typebar | 2 |
+| [Jackson](../machines/jackson.md) | 1898 | QWERTY-type keyboard | typebar | 3 |
 
 ## Inventors
 

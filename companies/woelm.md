@@ -9,4 +9,4 @@
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
-| [DE454130](../patents/DE454130.md) | 1927-12-31 | M, Woelm A G | Doppelampulle |  |
+| [DE454130](../patents/DE454130.md) | 1927-12-31 |  | Doppelampulle |  |

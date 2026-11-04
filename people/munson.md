@@ -1,6 +1,6 @@
 # Munson
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Chicago 2](../machines/chicago-2.md) (1897)
 - [Chicago 3](../machines/chicago-3.md) (?)

@@ -38,9 +38,18 @@ tags: ["machine"]
 
 - 1919 / 1925 (D rework 1933): typebar. Replacements for B / C. From 1927 a version with counters served as a bookkeeping machine.
 
-## Patents (0)
+## Patents (8)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US829929](../patents/US829929.md) | 1906 | Mohns, Carl Julius | Mounting of the Platen-Roller in Type-Writing Machines | medium | inventor = designer (by a middle name); patent 1906, machine 1919; both typebar |
+| [US773217](../patents/US773217.md) | 1904 | Mohns, Carl Julius | Platen-Shifting Mechanism | low | inventor = designer (by a middle name); patent 1904, machine 1919 |
+| [US814719](../patents/US814719.md) | 1906 | Mohns, Carl Julius | Interchangeable Platen for Type-Writers | low | inventor = designer (by a middle name); patent 1906, machine 1919 |
+| [US842794](../patents/US842794.md) | 1907 | Mohns, Carl Julius | Spacing-Mechanism of Type-Writers | low | inventor = designer (by a middle name); patent 1907, machine 1919 |
+| [US842795](../patents/US842795.md) | 1907 | Mohns, Carl Julius | Paper-Guide | low | inventor = designer (by a middle name); patent 1907, machine 1919 |
+| [US842796](../patents/US842796.md) | 1907 | Mohns, Carl Julius | Device for Locking the Key-Levers in Type-Writing Machines | low | inventor = designer (by a middle name); patent 1907, machine 1919 |
+| [US842797](../patents/US842797.md) | 1907 | Mohns, Carl Julius | Tabulating Device for Type-Writing Machines | low | inventor = designer (by a middle name); patent 1907, machine 1919 |
+| [US892964](../patents/US892964.md) | 1908 | Mohns, Carl Julius | Spacing Device for Type-Writing Machines | low | inventor = designer (by a middle name); patent 1908, machine 1919 |
 
 ## Same maker
 

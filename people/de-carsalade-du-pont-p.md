@@ -1,5 +1,11 @@
 # de Carsalade du Pont, Paul
 
+## Machine
+
+No machine built to these patents is known.
+
+Sources: [Google Patents](https://patents.google.com/patent/US1006061A/en)
+
 ## Patents (4)
 
 | Patent | Date | Title | Carrier | Index score |

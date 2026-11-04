@@ -1,9 +1,5 @@
 # Kuehns, Emil
 
-## Assigned to
-
-- [PAUL EMIL SCHOENFELDER](../companies/emil.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

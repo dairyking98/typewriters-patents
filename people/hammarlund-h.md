@@ -1,6 +1,6 @@
 # Hammarlund, H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Halda 1](../machines/halda-1.md) (1896)
 - [Halda 4](../machines/halda-4.md) (1902)

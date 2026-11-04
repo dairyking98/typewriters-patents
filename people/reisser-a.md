@@ -1,8 +1,8 @@
 # Reisser, Adolf
 
-## Assigned to
+## Machines designed
 
-- [ADOLF REISSER](../companies/adolf.md) (21)
+- [Maschinenfabrik J.v.Petravic & Co machine, 1923](../machines/maschinenfabrik-j-v-petravic-co-1923.md) (1923)
 
 ## Patents (22)
 

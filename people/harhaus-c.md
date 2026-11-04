@@ -1,9 +1,5 @@
 # Harhaus, Carl
 
-## Assigned to
-
-- [CARL HARHAUS](../companies/harhaus.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,9 +1,5 @@
 # Born, Oskar
 
-## Assigned to
-
-- [OSKAR BORN](../companies/born.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

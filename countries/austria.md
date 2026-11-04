@@ -16,9 +16,9 @@ Typebar machines: 6. From Dingwerth's Lexikon; the patents column counts the pat
 | Machine | Year | Maker | Kind | Patents |
 |---|---|---|---|---|
 | [Mitterhofer](../machines/mitterhofer.md) | 1864 |  | typebar |  |
-| [Albus 1](../machines/albus-1.md) | 1909 | Maschinenfabrik G.F. Grosser | typebar |  |
-| [Albus 3](../machines/albus-3.md) | 1911 | Maschinenfabrik G.F. Grosser | typebar |  |
+| [Albus 1](../machines/albus-1.md) | 1909 | Maschinenfabrik Carl Engler GmbH | typebar |  |
+| [Albus 3](../machines/albus-3.md) | 1911 | Maschinenfabrik Carl Engler GmbH | typebar |  |
 | [Unda](../machines/unda.md) | 1913 | Mach.- u. Metallwerke vorm. A.F.Bechmann | typebar |  |
-| [Maschinenfabrik J.v.Petravic & Co machine, 1923](../machines/maschinenfabrik-j-v-petravic-co-1923.md) | 1923 | Maschinenfabrik G.F. Grosser | typebar |  |
+| [Maschinenfabrik J.v.Petravic & Co machine, 1923](../machines/maschinenfabrik-j-v-petravic-co-1923.md) | 1923 | Maschinenfabrik J.v.Petravic & Co | typebar |  |
 | [Anavi](../machines/anavi.md) | 1924 | D. Anavi | typebar |  |
 

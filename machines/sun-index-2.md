@@ -32,9 +32,12 @@ tags: ["machine"]
 | Price when new | $12 |
 | Rarity (Lexikon's scale) | 8 |
 
-## Patents (0)
+## Patents (2)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US314996](../patents/US314996.md) | 1885 | Burridge, Lee S; Marshman, Newman R | Type Writing Machine | medium | inventor = designer; patent 1885, machine 1887; both typebar |
+| [US315386](../patents/US315386.md) | 1885 | Burridge, Lee S; Marshman, Newman R | Type Writing Machine | medium | inventor = designer; patent 1885, machine 1887; both typebar |
 
 ## Same maker
 

@@ -36,7 +36,7 @@ tags: ["machine/index"]
 | Price when new | $20 |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (18)
+## Patents (24)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -58,6 +58,12 @@ tags: ["machine/index"]
 | [US586351](../patents/US586351.md) | 1897 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1897, machine 1894 |
 | [US598653](../patents/US598653.md) | 1898 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1898, machine 1894 |
 | [US608831](../patents/US608831.md) | 1898 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1898, machine 1894 |
+| [US670699](../patents/US670699.md) | 1901 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1901, machine 1894; granted well after the machine; carrier differs (typebar vs wheel) |
+| [US677110](../patents/US677110.md) | 1901 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1901, machine 1894; granted well after the machine; carrier differs (typebar vs wheel) |
+| [US677111](../patents/US677111.md) | 1901 | Brooks, Byron A. | Ribbon-Feed Mechanism for Type-Writers | low | inventor = designer; patent 1901, machine 1894; granted well after the machine |
+| [US678473](../patents/US678473.md) | 1901 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1901, machine 1894; granted well after the machine |
+| [US679360](../patents/US679360.md) | 1901 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1901, machine 1894; granted well after the machine |
+| [US699784](../patents/US699784.md) | 1902 | Brooks, Byron A. | Electrically-Printing Type-Writer | low | inventor = designer; patent 1902, machine 1894; granted well after the machine |
 
 ## Same maker
 

@@ -1,6 +1,6 @@
 # Kamm, Leo
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Zerograph](../machines/zerograph.md) (1895)
 

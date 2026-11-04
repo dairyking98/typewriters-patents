@@ -100,7 +100,7 @@ Decade by decade: the library, the mechanism features first seen, the index mach
 
 ## 1870s
 
-76 patents (76 US), 76 read, 2 index-type.
+76 patents (76 US), 76 read, 4 index-type.
 
 **First seen:**
 
@@ -135,10 +135,12 @@ Decade by decade: the library, the mechanism features first seen, the index mach
 
 - [US175661](../patents/US175661.md) 1876, Calahan, Edward A.: A hand-cranked type wheel with a ratchet (rag) wheel and spring detent is turned to the letter shown on a dial, and a finger lever presses an impression pad against the…
 - [US199494](../patents/US199494.md) 1878, Barron, Walter J.: A second, reversed scale on the carriage works with the fixed scale and index so the carriage can be set to any line position when lifted.
+- [US202143](../patents/US202143.md) 1878, Brady - Warner, Gilbert A. - Francis F.: A crank arm with a spring-loaded pin is turned over a graduated face plate (geared to the type wheel) and the pin dropped in a flaring hole beside the letter, which…
+- [US215082](../patents/US215082.md) 1879, Warner, Francis F.: The type wheel is splined to a spirally ribbed shaft and swivelled to a nut on that same shaft, so turning the shaft rotates the wheel to a letter and turning the nut…
 
 ## 1880s
 
-450 patents (400 US, 49 German, 1 Japanese), 449 read, 31 index-type.
+450 patents (400 US, 49 German, 1 Japanese), 449 read, 35 index-type.
 
 **First seen:**
 
@@ -154,7 +156,7 @@ Decade by decade: the library, the mechanism features first seen, the index mach
 - 1886: Type element: [Flexible type band](../features/elem-band.md) in [US347373](../patents/US347373.md) (Perkins, Willis J.): Flexible type band or belt
 - 1886: Uses: [Check writer](../features/use-check-writer.md) in [US334264](../patents/US334264.md) (Montgommery, James M., Jr.): Check writer or amount printer
 
-**Index machines:** [Horton Index](../machines/horton-index.md) (1883, type plate), [Columbia Index 1](../machines/columbia-index-1.md) (1884, type wheel), [Mc Loughlin](../machines/mc-loughlin.md) (1884, type plate), [Westphalia](../machines/westphalia.md) (1884, linear type rule), [Columbia Index 2](../machines/columbia-index-2.md) (1885, type wheel), [Cookson](../machines/cookson.md) (1885, type ring), [Herrington](../machines/herrington.md) (1885, type wheel), [Morris](../machines/morris.md) (1885, type plate), [Pocket](../machines/pocket-2.md) (1885, type wheel), [La Parisienne](../machines/la-parisienne.md) (1886, type band), [World 1](../machines/world-1.md) (1886, type plate), [Pocket](../machines/pocket.md) (1887, type disc), [Velograph 2](../machines/velograph-2.md) (1887, type disc), [Crown Index 1](../machines/crown-index-1.md) (1888, type wheel)
+**Index machines:** [Horton Index](../machines/horton-index.md) (1883, type plate), [Columbia Index 1](../machines/columbia-index-1.md) (1884, type wheel), [Mc Loughlin](../machines/mc-loughlin.md) (1884, type plate), [Westphalia](../machines/westphalia.md) (1884, linear type rule), [Columbia Index 2](../machines/columbia-index-2.md) (1885, type wheel), [Cookson](../machines/cookson.md) (1885, type ring), [Herrington](../machines/herrington.md) (1885, type wheel), [Morris](../machines/morris.md) (1885, type plate), [Pocket](../machines/pocket-2.md) (1885, type wheel), [La Parisienne](../machines/la-parisienne.md) (1886, type band), [World 1](../machines/world-1.md) (1886, type plate), [Axial](../machines/axial.md) (1887, type wheel), [Pocket](../machines/pocket.md) (1887, type disc), [Velograph 2](../machines/velograph-2.md) (1887, type disc), [Crown Index 1](../machines/crown-index-1.md) (1888, type wheel)
 
 **Key patents:**
 
@@ -169,14 +171,14 @@ Decade by decade: the library, the mechanism features first seen, the index mach
 
 ## 1890s
 
-1493 patents (1415 US, 75 German, 3 Japanese), 1492 read, 56 index-type.
+1493 patents (1415 US, 75 German, 3 Japanese), 1492 read, 80 index-type.
 
 **First seen:**
 
 - 1890: Spacing and escapement: [Tabulator](../features/esc-tabulator.md) in [US436916](../patents/US436916.md) (Gathright, Josiah B.): Tabulator
 - 1890: Uses: [Typewriter with adding machine](../features/use-calculating.md) in [US441232](../patents/US441232.md) (Felt, Dorr E.): Combined with adding or calculating
 
-**Index machines:** [Dollar Typewriter](../machines/dollar-typewriter.md) (1890, type wheel), [Soennecken](../machines/soennecken.md) (1890, linear type rule), [World 2](../machines/world-2.md) (1890, type plate), [Smith, F. W.](../machines/smith-f-w.md) (1891, type disc), [Simplex Type Writer](../machines/simplex-type-writer.md) (1892, type disc), [American Index](../machines/american-index.md) (1893, type ring), [Crown Index 2](../machines/crown-index-2.md) (1894, type wheel), [Edland 2](../machines/edland-2.md) (1894, type disc), [Larson](../machines/larson.md) (1894, type wheel), [Victor Index](../machines/victor-index.md) (1894, type wheel), [Büttner](../machines/buttner.md) (1896, type wheel), [Eureka](../machines/eureka.md) (1896, type wheel), [Eureka](../machines/eureka-2.md) (1896, type ring), [Kochendörfer Index](../machines/kochendorfer-index.md) (1896, type plate), [Beger & Markworth](../machines/beger-markworth.md) (1897, type wheel), [Edelmann](../machines/edelmann.md) (1897, type wheel), [Volksschreibmaschine](../machines/volksschreibmaschine.md) (1898, type wheel), [Chinese (A)](../machines/chinese-a.md) (1899, type wheel), [Dart](../machines/dart.md) (1899, type wheel), [New Simplex 2](../machines/new-simplex-2.md) (1899, type disc)
+**Index machines:** [Alexis](../machines/alexis.md) (1890, type plate), [Dollar Typewriter](../machines/dollar-typewriter.md) (1890, type wheel), [Soennecken](../machines/soennecken.md) (1890, linear type rule), [World 2](../machines/world-2.md) (1890, type plate), [Smith, F. W.](../machines/smith-f-w.md) (1891, type disc), [Simplex Type Writer](../machines/simplex-type-writer.md) (1892, type disc), [Wilson Type-Writer](../machines/wilson-type-writer.md) (1892, type wheel), [American Index](../machines/american-index.md) (1893, type ring), [Crown Index 2](../machines/crown-index-2.md) (1894, type wheel), [Edison Mimeograph](../machines/edison-mimeograph.md) (1894, ), [Edland 2](../machines/edland-2.md) (1894, type disc), [Larson](../machines/larson.md) (1894, type wheel), [Victor Index](../machines/victor-index.md) (1894, type wheel), [Büttner](../machines/buttner.md) (1896, type wheel), [Eureka](../machines/eureka.md) (1896, type wheel), [Eureka](../machines/eureka-2.md) (1896, type ring), [Kochendörfer Index](../machines/kochendorfer-index.md) (1896, type plate), [Beger & Markworth](../machines/beger-markworth.md) (1897, type wheel), [Edelmann](../machines/edelmann.md) (1897, type wheel), [Volksschreibmaschine](../machines/volksschreibmaschine.md) (1898, type wheel), [Chinese (A)](../machines/chinese-a.md) (1899, type wheel), [Dart](../machines/dart.md) (1899, type wheel), [New Simplex 2](../machines/new-simplex-2.md) (1899, type disc)
 
 **Key patents:**
 
@@ -191,7 +193,7 @@ Decade by decade: the library, the mechanism features first seen, the index mach
 
 ## 1900s
 
-2446 patents (2332 US, 99 German, 15 Japanese), 2445 read, 26 index-type.
+2446 patents (2332 US, 99 German, 15 Japanese), 2445 read, 29 index-type.
 
 **First seen:**
 
@@ -212,7 +214,7 @@ Decade by decade: the library, the mechanism features first seen, the index mach
 
 ## 1910s
 
-2156 patents (2009 US, 113 German, 34 Japanese), 2155 read, 20 index-type.
+2156 patents (2009 US, 113 German, 34 Japanese), 2155 read, 22 index-type.
 
 **Index machines:** [Darling (A)](../machines/darling-a.md) (1910, type wheel), [Darling (B)](../machines/darling-b.md) (1910, type disc), [Famos](../machines/famos.md) (1910, type wheel), [Trebla](../machines/trebla.md) (1910, type wheel), [Nouveau Siècle](../machines/nouveau-siecle.md) (1912, type disc), [Aktiv](../machines/aktiv.md) (1913, type wheel), [Mignon 3](../machines/mignon-3.md) (1913, type cylinder), [Virotyp (B)](../machines/virotyp-b.md) (1914, type disc), [Nippon](../machines/nippon.md) (1917, ), [Yu Ess](../machines/yu-ess.md) (1918, type cylinder), [Gerda 1](../machines/gerda-1.md) (1919, type wheel), [Heady](../machines/heady.md) (1919, type wheel)
 

@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1904 |
 | Maker | [Franklin Typewriter Co](../companies/franklin.md) |
-| Designer | [Kidder, W. P](../people/kidder-w.md) |
+| Designer | [Kidder, Wellington Parker](../people/kidder-w.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |
@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | 350 marks |
 | Rarity (Lexikon's scale) | 5-6 |
 
-## Patents (12)
+## Patents (18)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -48,8 +48,14 @@ tags: ["machine"]
 | [US471794](../patents/US471794.md) | 1892 | Kidder, Wellington P. | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1904 |
 | [US585766](../patents/US585766.md) | 1897 | Kidder, Wellington P. | Key-Action for Type-Writing Machines | low | inventor = designer; patent 1897, machine 1904 |
 | [US871280](../patents/US871280.md) | 1907 | Kidder, Wellington Parker | Carriage Escapement Mechanism | low | inventor = designer; patent 1907, machine 1904 |
+| [US871281](../patents/US871281.md) | 1907 | Kidder, Wellington Parker; Sponsel, Charles W | Type-Writing Machine | low | inventor = designer; patent 1907, machine 1904 |
 | [US871344](../patents/US871344.md) | 1907 | Kidder, Wellington Parker | Type-Writing Machine | low | inventor = designer; patent 1907, machine 1904 |
+| [US879107](../patents/US879107.md) | 1908 | Kidder, Wellington Parker; Sponsel, Charles W | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1904 |
 | [US882829](../patents/US882829.md) | 1908 | Kidder, Wellington Parker | Ribbon-Reversing Mechanism for Type-Writing Machines | low | inventor = designer; patent 1908, machine 1904 |
+| [US938059](../patents/US938059.md) | 1909 | Kidder, Wellington Parker | Keyboard-Lock for Type-Writers | low | inventor = designer; patent 1909, machine 1904; granted well after the machine |
+| [US981657](../patents/US981657.md) | 1911 | Kidder, Wellington Parker; Sponsel, Charles W | Stop for Univaral Bars of Type-Writing Machines | low | inventor = designer; patent 1911, machine 1904; granted well after the machine |
+| [US988576](../patents/US988576.md) | 1911 | Kidder, Wellington Parker | Type-Writer | low | inventor = designer; patent 1911, machine 1904; granted well after the machine |
+| [US997562](../patents/US997562.md) | 1911 | Kidder, Wellington Parker | Type-Writer | low | inventor = designer; patent 1911, machine 1904; granted well after the machine |
 
 ## Same maker
 

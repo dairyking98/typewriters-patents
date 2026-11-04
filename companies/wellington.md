@@ -5,7 +5,7 @@ Name variants: Wellington P. Kidder + Charles R. Bishop; The Wellington Typewrit
 
 ## Inventors
 
-[Kidder, W. P](../people/kidder-w.md) (3)
+[Kidder, Wellington Parker](../people/kidder-w.md) (3)
 
 ## Patents assigned (3)
 

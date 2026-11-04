@@ -1,6 +1,6 @@
 # Odell, Levi J
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Odell 1 (Gerade)](../machines/odell-1-gerade.md) (1887)
 - [Odell 1 A (Rund)](../machines/odell-1-a-rund.md) (1888)

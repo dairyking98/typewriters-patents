@@ -1,6 +1,6 @@
 # Kraudzun, Franz
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Mitex](../machines/mitex.md) (1922)
 - [Senta 3](../machines/senta-3.md) (1913)

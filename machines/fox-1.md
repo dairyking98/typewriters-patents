@@ -12,7 +12,7 @@ strike: "understrike (blind)"
 inking: "ribbon"
 shift: "single shift"
 characters: "76"
-patents: 0
+patents: 7
 tags: ["machine"]
 ---
 
@@ -34,11 +34,20 @@ tags: ["machine"]
 | Price when new | $95 |
 | Rarity (Lexikon's scale) | 6 |
 
-## Patents (1)
+## Patents (10)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [US614943](../patents/US614943.md) | 1898 | Fox, William R; Barrett, Glenn J | Type-Writing Machine | high | inventor = designer; patent 1898, machine 1895; assignee = maker; both typebar |
+| [US633827](../patents/US633827.md) | 1899 | Fox, William R; Barrett, Glenn J | Type-Writing Machine | high | inventor = designer; patent 1899, machine 1895; assignee = maker |
+| [US633826](../patents/US633826.md) | 1899 | Fox, William R; Barrett, Glenn J | Electrically-Operated Type-Writer | high | inventor = designer; patent 1899, machine 1895; assignee = maker; both typebar |
+| [US656785](../patents/US656785.md) | 1900 | Fox, William R; Barrett, Glenn J; Ray, Albert D | Type-Writing Machine | high | inventor = designer; patent 1900, machine 1895; granted well after the machine; assignee = maker |
+| [US672523](../patents/US672523.md) | 1901 | Fox, William R; Barrett, Glenn J | Type-Writer | high | inventor = designer; patent 1901, machine 1895; granted well after the machine; assignee = maker |
+| [US697430](../patents/US697430.md) | 1902 | Barrett, Glenn J. | Type-Writing Machine | high | inventor = designer; patent 1902, machine 1895; granted well after the machine; assignee = maker |
+| [US727340](../patents/US727340.md) | 1903 | Fox, William R; Barrett, Glenn J | Escapement Mechanism for Type-Writers | high | inventor = designer; patent 1903, machine 1895; granted well after the machine; assignee = maker |
+| [US670477](../patents/US670477.md) | 1901 | Fox, William R; Barrett, Glenn J | Type-Writing Machine | medium | inventor = designer; patent 1901, machine 1895; granted well after the machine; both typebar |
 | [US545035](../patents/US545035.md) | 1895 | Barrett, Glenn J. | Type-Writing Machine Attachment | low | inventor = designer; patent 1895, machine 1895 |
+| [US706749](../patents/US706749.md) | 1902 | Fox, William R; Barrett, Glenn J | Type-Writing Machine | low | inventor = designer; patent 1902, machine 1895; granted well after the machine |
 
 ## Same maker
 

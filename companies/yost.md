@@ -7,16 +7,16 @@ Name variants: The Yost Writing Machine Comp; Yost Writing Machine Co; The Yost 
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Yost 1](../machines/yost-1.md) | 1889 | full keyboard (one key per character) | typebar | 15 |
-| [Yost 2](../machines/yost-2.md) | 1889 | full keyboard (one key per character) | typebar | 15 |
-| [Yost 4 - 9](../machines/yost-4-9.md) | 1894 | full keyboard (one key per character) | typebar | 18 |
-| [Yost 10 - 14](../machines/yost-10-14.md) | 1902 | full keyboard (one key per character) | typebar | 18 |
+| [Yost 1](../machines/yost-1.md) | 1889 | full keyboard (one key per character) | typebar | 29 |
+| [Yost 2](../machines/yost-2.md) | 1889 | full keyboard (one key per character) | typebar | 29 |
+| [Yost 4 - 9](../machines/yost-4-9.md) | 1894 | full keyboard (one key per character) | typebar | 32 |
+| [Yost 10 - 14](../machines/yost-10-14.md) | 1902 | full keyboard (one key per character) | typebar | 25 |
 | [Yost 15 - 19](../machines/yost-15-19.md) | 1908 | QWERTY-type keyboard | typebar | 13 |
 | [Yost 20](../machines/yost-20.md) | 1912 | QWERTY-type keyboard | typebar | 9 |
 
 ## Inventors
 
-[Smith, Arthur W](../people/smith-a.md) (22), [Yost, George W. N](../people/yost-g.md) (16), [Woodward, Oscar](../people/woodward-o.md) (11), [Walker, Charles W](../people/walker-c.md) (10), [Steiger, Andrew W](../people/steiger-a.md) (5), [Wallace, Casper D](../people/wallace-c.md) (5), [Turner, Samuel William](../people/turner-s.md) (5), [Merritt, Mortimer G](../people/merritt-m.md) (4), [Curtis, Henry E](../people/curtis-h.md) (3), [Davidson, Alexander](../people/davidson-a.md) (3), [Yost - Merritt, George W. N. - Charles E](../people/yost-merritt-g.md) (2), [Barron, Walter J](../people/barron-w.md) (2), [Ballou, George F](../people/ballou-g.md) (2), [Prentice, George Gordon](../people/prentice-g.md) (1), [Merritt, Charles E](../people/merritt-c.md) (1), [Cohn, Oscar](../people/cohn-o.md) (1), [Webb, George B](../people/webb-g.md) (1), [Felbel, Jacob](../people/felbel-j.md) (1), [Roberts, Lyman R](../people/roberts-l.md) (1), [Görwitz, Oskar](../people/gorwitz-o.md) (1), [Kettlewell, Robert Berrier](../people/kettlewell-r.md) (1)
+[Smith, Arthur W](../people/smith-a.md) (22), [Yost, George W. N](../people/yost-g.md) (18), [Woodward, Oscar](../people/woodward-o.md) (11), [Walker, Charles W](../people/walker-c.md) (10), [Steiger, Andrew W](../people/steiger-a.md) (5), [Wallace, Casper D](../people/wallace-c.md) (5), [Turner, Samuel William](../people/turner-s.md) (5), [Merritt, Mortimer G](../people/merritt-m.md) (4), [Curtis, Henry E](../people/curtis-h.md) (3), [Merritt, Charles E](../people/merritt-c.md) (3), [Davidson, Alexander](../people/davidson-a.md) (3), [Barron, Walter J](../people/barron-w.md) (2), [Ballou, George F](../people/ballou-g.md) (2), [Prentice, George Gordon](../people/prentice-g.md) (1), [Cohn, Oscar](../people/cohn-o.md) (1), [Webb, George B](../people/webb-g.md) (1), [Felbel, Jacob](../people/felbel-j.md) (1), [Roberts, Lyman R](../people/roberts-l.md) (1), [Görwitz, Oskar](../people/gorwitz-o.md) (1), [Kettlewell, Robert Berrier](../people/kettlewell-r.md) (1)
 
 ## Patents assigned (98)
 
@@ -31,14 +31,14 @@ Name variants: The Yost Writing Machine Comp; Yost Writing Machine Co; The Yost 
 | [US427609](../patents/US427609.md) | 1890-05-13 | Prentice, George Gordon | Type-Writing Machine |  |
 | [US428438](../patents/US428438.md) | 1890-05-20 | Yost, George W. N. | Type-Writing Machine |  |
 | [US429710](../patents/US429710.md) | 1890-06-10 | Yost, George W. N. | Type-Writing Machine | typebar |
-| [US442409](../patents/US442409.md) | 1890-12-09 | Yost - Merritt, George W. N. - Charles E. | Type-Writing Machine |  |
+| [US442409](../patents/US442409.md) | 1890-12-09 | Yost, George W. N; Merritt, Charles E | Type-Writing Machine |  |
 | [US442404](../patents/US442404.md) | 1890-12-09 | Steiger, Andrew W. | Mechanical Movement |  |
 | [US444873](../patents/US444873.md) | 1891-01-20 | Barron, Walter J. | Type-Writing Machine |  |
 | [US444889](../patents/US444889.md) | 1891-01-20 | Merritt, Mortimer G. | Type-Writing Machine |  |
 | [US446432](../patents/US446432.md) | 1891-02-17 | Curtis, Henry E. | Type-Writing Machine |  |
 | [US447859](../patents/US447859.md) | 1891-03-10 | Yost, George W. N. | Type-Writing Machine |  |
 | [US448248](../patents/US448248.md) | 1891-03-17 | Merritt, Charles E. | Type-Writing Machine |  |
-| [US450324](../patents/US450324.md) | 1891-04-14 | Yost - Merritt, George W. N. - Charles E. | Type-Writing Machine |  |
+| [US450324](../patents/US450324.md) | 1891-04-14 | Yost, George W. N; Merritt, Charles E | Type-Writing Machine |  |
 | [US450805](../patents/US450805.md) | 1891-04-21 | Yost, George W. N | Type-Writing Machine |  |
 | [US450806](../patents/US450806.md) | 1891-04-21 | Yost, George W. N | Type-Writing Machine |  |
 | [US452417](../patents/US452417.md) | 1891-05-19 | Steiger, Andrew W. | Type-Writing Machine |  |

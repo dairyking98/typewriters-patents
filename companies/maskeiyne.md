@@ -5,4 +5,4 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Maskelyne 3](../machines/maskelyne-3.md) | 1897 | QWERTY-type keyboard | typebar | 2 |
+| [Maskelyne 3](../machines/maskelyne-3.md) | 1897 | QWERTY-type keyboard | typebar | 3 |

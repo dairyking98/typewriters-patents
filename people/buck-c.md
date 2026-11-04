@@ -1,9 +1,5 @@
 # Buck, Conrad
 
-## Assigned to
-
-- [CONRAD BUCK](../companies/conrad.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -36,11 +36,13 @@ tags: ["machine/index"]
 | Price when new | about $2 |
 | Rarity (Lexikon's scale) | 4 |
 
-## Patents (1)
+## Patents (3)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US481855](../patents/US481855.md) | 1892 | English, Analdo M. | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1901 |
+| [US621628](../patents/US621628.md) | 1899 | Becker, Philip; Thompson, William J | Type-Writer | low | inventor = designer; patent 1899, machine 1901 |
+| [US696304](../patents/US696304.md) | 1902 | Thompson, William J; Becker, Philip | Type-Writer | low | inventor = designer; patent 1902, machine 1901 |
 
 ## Same maker
 

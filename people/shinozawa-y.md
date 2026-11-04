@@ -1,5 +1,9 @@
 # Shinozawa, Yūsaku
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Patents (5)
 
 | Patent | Date | Title | Carrier | Index score |

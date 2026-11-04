@@ -1,5 +1,9 @@
 # Chapin, John J
 
+## Machine
+
+An engineer whose patents went into another maker's machines: [Burroughs (A)](../machines/burroughs-a.md). Chapin's tabulator, paper feed, escapement and carriage patents were assigned to the Burroughs Adding Machine Co, so they went into Burroughs machines.
+
 ## Assigned to
 
 - [BURROUGHS ADDING MACHINE CO](../companies/burroughs.md) (3)

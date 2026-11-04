@@ -1,9 +1,5 @@
 # Stuewe, Wilhelm
 
-## Assigned to
-
-- [WILHELM STUEWE](../companies/stuewe.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

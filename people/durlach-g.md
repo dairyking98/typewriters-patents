@@ -1,9 +1,5 @@
 # Durlach, Georg
 
-## Assigned to
-
-- [GEORG DURLACH](../companies/durlach.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

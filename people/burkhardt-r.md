@@ -1,9 +1,5 @@
 # Burkhardt, Robert
 
-## Assigned to
-
-- [ROBERT BURKHARDT](../companies/burkhardt.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

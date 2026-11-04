@@ -1,6 +1,6 @@
 # Crary, Joseph M
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Crary](../machines/crary.md) (1894)
 

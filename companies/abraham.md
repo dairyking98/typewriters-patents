@@ -5,7 +5,7 @@ Name variants: ABRAHAM VAN RAAP; ABRAHAM MARTINIUM ERICHSEN
 
 ## Inventors
 
-[Raap, Abraham Van](../people/raap-a.md) (1), [Martinius, Erichsen Abraham](../people/martinius-e.md) (1)
+[Van Raap, Abraham](../people/van-raap-a.md) (1), [Martinius, Erichsen Abraham](../people/martinius-e.md) (1)
 
 ## Patents assigned (2)
 

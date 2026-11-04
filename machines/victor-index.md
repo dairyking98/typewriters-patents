@@ -36,9 +36,14 @@ tags: ["machine/index"]
 | Price when new | $15 |
 | Rarity (Lexikon's scale) | 5-6 |
 
-## Patents (0)
+## Patents (4)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US511373](../patents/US511373.md) | 1893 | Taylor, Charles Fayette; Brown, Herold P | Type-Writing Machine | low | inventor = designer (by a middle name); patent 1893, machine 1894 |
+| [US511374](../patents/US511374.md) | 1893 | Taylor, Charles Fayette | Type-Writing Machine | low | inventor = designer (by a middle name); patent 1893, machine 1894 |
+| [US514517](../patents/US514517.md) | 1894 | Taylor, Charles Fayette | Type-Writing Machine | low | inventor = designer (by a middle name); patent 1894, machine 1894 |
+| [US574970](../patents/US574970.md) | 1897 | White, Joseph A. | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1897, machine 1894 |
 
 ## Sources
 

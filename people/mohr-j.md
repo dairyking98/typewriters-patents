@@ -1,4 +1,4 @@
-# Mohr, Joseph, Dr. jur
+# Mohr, Joseph, jur
 
 ## Patents (1)
 

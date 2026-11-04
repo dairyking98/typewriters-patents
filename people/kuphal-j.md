@@ -1,6 +1,6 @@
 # Kuphal, J
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Rheinmetall Portable](../machines/rheinmetall-portable.md) (1935)
 

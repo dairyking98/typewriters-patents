@@ -1,9 +1,5 @@
 # Kriebel, Walter
 
-## Assigned to
-
-- [WALTER KRIEBEL](../companies/kriebel.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

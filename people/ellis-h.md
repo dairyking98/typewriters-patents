@@ -1,6 +1,6 @@
 # Ellis, Halcolm
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Ellis](../machines/ellis.md) (1910)
 - [M.A.P. 3](../machines/m-a-p-3.md) (1921)

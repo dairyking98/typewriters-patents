@@ -1,15 +1,15 @@
 # Roberts, Lyman R
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Blick Ninety](../machines/blick-ninety.md) (1919)
 
 ## Assigned to
 
-- [Underwood Typewriter Comp](../companies/underwood.md) (8)
+- [Underwood Typewriter Comp](../companies/underwood.md) (9)
 - [Yost Writing Machine Comp](../companies/yost.md) (1)
 
-## Patents (12)
+## Patents (13)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@
 | [US860766](../patents/US860766.md) | 1907-07-23 | Bearing for Type-Bars for Type-Writers |  | 0.0 |
 | [US867674](../patents/US867674.md) | 1907-10-08 | Type-Writer |  | 0.0 |
 | [US950029](../patents/US950029.md) | 1910-02-22 | Type-Writing Machine |  | -7.1 |
+| [US1109597](../patents/US1109597.md) | 1914-09-01 | Automatic Type-Writer Actuator |  | 2.2 |
 | [US1110648](../patents/US1110648.md) | 1914-09-15 | Type-Writing Machine | typebar | -0.5 |
 | [US1110825](../patents/US1110825.md) | 1914-09-15 | Type-Writing Machine |  | 0.0 |
 | [US1114044](../patents/US1114044.md) | 1914-10-20 | Type-Writing-Machine Operator |  | -0.6 |

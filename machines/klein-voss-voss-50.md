@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "Klein-Voss / Voss 50 (1949): a typebar typewriter by SCHREIBMASCHINENFABRIK AUGSBUR, Germany. Typebar, portable."
+description: "Klein-Voss / Voss 50 (1949): a typebar typewriter by Schreibmaschinenfabrik Voss, Germany. Typebar, portable."
 year: 1949
-maker: "SCHREIBMASCHINENFABRIK AUGSBUR"
+maker: "Schreibmaschinenfabrik Voss"
 country: "Germany"
 index_machine: false
 carrier: "typebar, portable"
@@ -18,7 +18,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1949 |
-| Maker | [SCHREIBMASCHINENFABRIK AUGSBUR](../companies/schreibmaschinenfabrik.md) |
+| Maker | [Schreibmaschinenfabrik Voss](../companies/schreibmaschinenfabrik-voss-de.md) |
 | Country | [Germany](../countries/germany.md) |
 | Type carrier | typebar, portable |
 
@@ -32,7 +32,7 @@ None linked yet.
 
 ## Same maker
 
-[Germania 2 (1898)](../machines/germania-2.md), [Germania 3 (1898)](../machines/germania-3.md), [Germania 5 (1898)](../machines/germania-5.md), [Electric Germania (1900)](../machines/electric-germania.md), [Excelsior 1 (1921)](../machines/excelsior-1.md), [Excelsior 2 (1922)](../machines/excelsior-2.md), [Voss 52 (1952)](../machines/voss-52.md), [S 24, ST 24, S 32, ST 32, SDT 24, SDT 32, SB 32 (1957)](../machines/s-24-st-24-s-32-st-32-sdt-24-sdt-32-sb-32.md), [Oliver Standard (OEM) (1958)](../machines/oliver-standard-oem.md), [Voss Karin (1959)](../machines/voss-karin.md), [Voss Privat (1960)](../machines/voss-privat.md)
+[Voss 52 (1952)](../machines/voss-52.md), [S 24, ST 24, S 32, ST 32, SDT 24, SDT 32, SB 32 (1957)](../machines/s-24-st-24-s-32-st-32-sdt-24-sdt-32-sb-32.md), [Oliver Standard (OEM) (1958)](../machines/oliver-standard-oem.md), [Voss Karin (1959)](../machines/voss-karin.md), [Voss Privat (1960)](../machines/voss-privat.md)
 
 ## Sources
 

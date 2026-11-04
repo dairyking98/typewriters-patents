@@ -1,9 +1,14 @@
 # Heath, George S
 
-## Patents (6)
+## Machine
+
+No machine built to these patents is known.
+
+## Patents (7)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
+| [US442129](../patents/US442129.md) | 1890-12-09 | Mechanism for Rotating the Platens of Type-Writing Machines |  | 0.0 |
 | [US445401](../patents/US445401.md) | 1891-01-27 | Joint for Mechanical Elements |  | 0.0 |
 | [US445402](../patents/US445402.md) | 1891-01-27 | Connecting-Rod |  | 0.0 |
 | [US475057](../patents/US475057.md) | 1892-05-17 | Type-Writing Machine |  | -2.9 |

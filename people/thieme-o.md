@@ -1,5 +1,9 @@
 # Thieme, Otto
 
+## Machine
+
+An engineer whose patents went into another maker's machines: [Moon Hopkins](../machines/moon-hopkins.md). Eight or more 1911-1915 patents for platen release, ribbon reverse, tabulator and tally roll, assigned to Moon; they went into the Moon-Hopkins billing machine.
+
 ## Assigned to
 
 - [Moon-Hopkins Billing Machine Comp](../companies/moon.md) (11)

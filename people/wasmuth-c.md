@@ -1,5 +1,11 @@
 # Wasmuth, Carl
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Probably Bernh. Stoewer AG, judging by who the patents were assigned to.
+
+Sources: [Google Patents US728340](https://patents.google.com/patent/US728340)
+
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

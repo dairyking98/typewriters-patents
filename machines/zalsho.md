@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "84"
-patents: 1
+patents: 2
 tags: ["machine"]
 ---
 
@@ -34,10 +34,11 @@ tags: ["machine"]
 | Price when new | about $50 |
 | Rarity (Lexikon's scale) | 6 7* |
 
-## Patents (11)
+## Patents (12)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [US1111868](../patents/US1111868.md) | 1914 | Sholes, Zalmon G; Fraaz, Joseph M | Type-Writer | high | inventor = designer; patent 1914, machine 1913; assignee = maker |
 | [US1112851](../patents/US1112851.md) | 1914 | Sholes, Zalmon G. | Type-Writer | high | inventor = designer; patent 1914, machine 1913; assignee = maker |
 | [US658560](../patents/US658560.md) | 1900 | Sholes, Zalmon G. | Type-Writing Machine | medium | inventor = designer; patent 1900, machine 1913; both typebar |
 | [US983941](../patents/US983941.md) | 1911 | Sholes, Zalmon G. | Type-Writing Machine | medium | inventor = designer; patent 1911, machine 1913; both typebar |

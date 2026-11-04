@@ -12,7 +12,7 @@ strike: "understrike (blind)"
 inking: "ribbon"
 shift: "none"
 characters: "72"
-patents: 0
+patents: 7
 tags: ["machine"]
 ---
 
@@ -34,16 +34,17 @@ tags: ["machine"]
 | Price when new | $85, 400 marks |
 | Rarity (Lexikon's scale) | 4-5 |
 
-## Patents (6)
+## Patents (7)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [US285096](../patents/US285096.md) | 1883 | Yost, George W. N. | Type-Writer | medium | inventor surname = designer; patent 1883, machine 1882; assignee = maker |
-| [US295469](../patents/US295469.md) | 1884 | Yost, George W. N. | Type-Writer | medium | inventor surname = designer; patent 1884, machine 1882; assignee = maker |
-| [US313973](../patents/US313973.md) | 1885 | Yost, George W. N. | Type Writing Machine | medium | inventor surname = designer; patent 1885, machine 1882; assignee = maker |
-| [US336614](../patents/US336614.md) | 1886 | Yost, George W. N. | Type-Writing Machine | medium | inventor surname = designer; patent 1886, machine 1882; assignee = maker |
-| [US341089](../patents/US341089.md) | 1886 | Yost, George W. N. | Type-Writing Machine | medium | inventor surname = designer; patent 1886, machine 1882; assignee = maker |
-| [US343655](../patents/US343655.md) | 1886 | Yost, George W. N. | Type-Writing Machine | medium | inventor surname = designer; patent 1886, machine 1882; assignee = maker |
+| [US285096](../patents/US285096.md) | 1883 | Yost, George W. N. | Type-Writer | high | inventor surname = designer; the only inventor of that surname in those years; patent 1883, machine 1882; assignee = maker |
+| [US295469](../patents/US295469.md) | 1884 | Yost, George W. N. | Type-Writer | high | inventor surname = designer; the only inventor of that surname in those years; patent 1884, machine 1882; assignee = maker |
+| [US304770](../patents/US304770.md) | 1884 | Yost, George W. N; Bracy, William H | Type Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1884, machine 1882; assignee = maker |
+| [US313973](../patents/US313973.md) | 1885 | Yost, George W. N. | Type Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1885, machine 1882; assignee = maker |
+| [US336614](../patents/US336614.md) | 1886 | Yost, George W. N. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1886, machine 1882; assignee = maker |
+| [US341089](../patents/US341089.md) | 1886 | Yost, George W. N. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1886, machine 1882; assignee = maker |
+| [US343655](../patents/US343655.md) | 1886 | Yost, George W. N. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1886, machine 1882; assignee = maker |
 
 ## Same maker
 

@@ -1,9 +1,5 @@
 # Bergmann, Jean
 
-## Assigned to
-
-- [JEAN BERGMANN](../companies/jean.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

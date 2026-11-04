@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | $100(10), $120(';) |
 | Rarity (Lexikon's scale) | 4 |
 
-## Patents (49)
+## Patents (52)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -47,6 +47,7 @@ tags: ["machine"]
 | [US708270](../patents/US708270.md) | 1902 | Spiro, Charles | Type-Writer Type-Bar and Support | medium | inventor = designer; patent 1902, machine 1900; both typebar |
 | [US714252](../patents/US714252.md) | 1902 | Spiro, Charles | Type-Writer | medium | inventor = designer; patent 1902, machine 1900; both typebar |
 | [US744253](../patents/US744253.md) | 1903 | Spiro, Charles | Type-Bar Hanger | medium | inventor = designer; patent 1903, machine 1900; both typebar |
+| [US893947](../patents/US893947.md) | 1908 | Spiro, Charles | Front-Strike Type-Writer | medium | inventor = designer; patent 1908, machine 1900; granted well after the machine; both typebar |
 | [US322989](../patents/US322989.md) | 1885 | Spiro, Charles | Type Writing Machine | low | inventor = designer; patent 1885, machine 1900 |
 | [US331337](../patents/US331337.md) | 1885 | Spiro, Charles | Type Writing Machine | low | inventor = designer; patent 1885, machine 1900 |
 | [US335392](../patents/US335392.md) | 1886 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1886, machine 1900 |
@@ -87,6 +88,8 @@ tags: ["machine"]
 | [US687867](../patents/US687867.md) | 1901 | Spiro, Charles | Type-Bar-Shifting Mechanism | low | inventor = designer; patent 1901, machine 1900 |
 | [US744254](../patents/US744254.md) | 1903 | Spiro, Charles | Paper-Guide for Type-Writer Carriages | low | inventor = designer; patent 1903, machine 1900 |
 | [US744255](../patents/US744255.md) | 1903 | Spiro, Charles | Shift-Key for Type-Writers | low | inventor = designer; patent 1903, machine 1900 |
+| [US896866](../patents/US896866.md) | 1908 | Spiro, Charles | Ribbon-Shifting Mechanism | low | inventor = designer; patent 1908, machine 1900; granted well after the machine |
+| [US902263](../patents/US902263.md) | 1908 | Spiro, Charles | Margin-Stop | low | inventor = designer; patent 1908, machine 1900; granted well after the machine |
 
 ## Same maker
 

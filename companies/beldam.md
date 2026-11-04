@@ -3,10 +3,10 @@
 
 ## Inventors
 
-[App, Beldam Werke Maschinen Und](../people/app-b.md) (1)
+
 
 ## Patents assigned (1)
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
-| [DE473945](../patents/DE473945.md) | 1929-03-28 | App, Beldam Werke Maschinen Und | Kurvenscheibe mit verstellbarer Schubkurve und Vorrichtung zur Einstellung der Schubkurve |  |
+| [DE473945](../patents/DE473945.md) | 1929-03-28 |  | Kurvenscheibe mit verstellbarer Schubkurve und Vorrichtung zur Einstellung der Schubkurve |  |

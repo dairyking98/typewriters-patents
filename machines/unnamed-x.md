@@ -17,7 +17,7 @@ tags: ["machine"]
 
 | | |
 |---|---|
-| Designer | [Paillard, Hersteller E](../people/paillard-h.md), [Schweiz, Cie. A. G. Land](../people/schweiz-c.md) |
+| Designer | [Paillard, E](../people/paillard-e.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |
 | Characters | 92 |

@@ -1,5 +1,9 @@
 # Matsumoto, Eiichi
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Assigned to
 
 - [Mitsubishi Paper Mills Ltd](../companies/mitsubishi.md) (5)

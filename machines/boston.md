@@ -12,7 +12,7 @@ strike: "top strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "84"
-patents: 0
+patents: 1
 tags: ["machine"]
 ---
 
@@ -35,11 +35,13 @@ tags: ["machine"]
 | Sales | extremely few |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (1)
+## Patents (3)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [US410266](../patents/US410266.md) | 1889 | Blount, Eugene I; Kempster, Daniel E; Currier, James H; Dore, Benjamin | Type-Writing Machine | high | inventor = designer; patent 1889, machine 1888; assignee = maker; both wheel |
 | [US342302](../patents/US342302.md) | 1886 | Kempster, Daniel E. | Type-Writing Machine | medium | inventor = designer; patent 1886, machine 1888; both wheel |
+| [US309780](../patents/US309780.md) | 1884 | Gilman, Willard Herbert; Kempster, Daniel E | Type Writing Machine | low | inventor = designer; patent 1884, machine 1888 |
 
 ## Elsewhere on the web
 

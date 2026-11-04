@@ -1,5 +1,9 @@
 # Breitling, Ernst
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Patents 1930-35 are about cash register and bookkeeping-machine details (control strip, zero printing) assigned to Krupp and NCR.
+
 ## Assigned to
 
 - [FRIED KRUPP AKT GES](../companies/fried.md) (7)

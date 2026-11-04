@@ -1,15 +1,15 @@
 # Quentell, William P
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Postal 5](../machines/postal-5.md) (1905)
 
 ## Assigned to
 
+- [Postal Typewriter Co](../companies/postal.md) (3)
 - [Keystone Typewriter Comp](../companies/keystone.md) (2)
-- [Postal Typewriter Co](../companies/postal.md) (2)
 
-## Patents (14)
+## Patents (15)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -27,3 +27,4 @@
 | [US698318](../patents/US698318.md) | 1902-04-22 | Type-Writing Machine | wheel / cylinder (face on periphery) | -2.9 |
 | [US713685](../patents/US713685.md) | 1902-11-18 | Type-Writing Machine | wheel / cylinder (face on periphery) | -3.7 |
 | [US717506](../patents/US717506.md) | 1902-12-30 | Type-Writing Machine | wheel / cylinder (face on periphery) | -5.8 |
+| [US755545](../patents/US755545.md) | 1904-03-22 | Type-Writing Machine | wheel / cylinder (face on periphery) | 8.9 |

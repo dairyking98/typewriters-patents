@@ -23,7 +23,7 @@ tags: ["machine/index"]
 |---|---|
 | Year | 1891 |
 | Maker | nicht fabrikmäßig hergestellt |
-| Designer | [Smith, F. W](../people/smith-f.md) |
+| Designer | [Smith, Friend W., Jr](../people/smith-f.md) |
 | Country | [England](../countries/england.md) |
 | Selection | index |
 | Type carrier | type disc |
@@ -33,9 +33,14 @@ tags: ["machine/index"]
 | Sales | not sold |
 | Price when new | kein X |
 
-## Patents (0)
+## Patents (4)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US413575](../patents/US413575.md) | 1889 | Smith, Friend W., Jr; Williamson, Samuel S | Check-Punch | low | inventor = designer; patent 1889, machine 1891 |
+| [US419161](../patents/US419161.md) | 1890 | Smith, Friend W., Jr; Williamson, Samuel S | Bank-Check Punch | low | inventor = designer; patent 1890, machine 1891 |
+| [US455929](../patents/US455929.md) | 1891 | Smith, Friend W., Jr; Williamson, Samuel S | Punch for Bank-Checks | low | inventor = designer; patent 1891, machine 1891 |
+| [US460164](../patents/US460164.md) | 1891 | Smith, Friend W., Jr; Williamson, Samuel S | Punch for Bank-Checks | low | inventor = designer; patent 1891, machine 1891 |
 
 ## Sources
 

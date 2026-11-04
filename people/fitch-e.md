@@ -1,6 +1,6 @@
 # Fitch, Eugene
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Fitch 1](../machines/fitch-1.md) (1886)
 - [Fitch 2 A](../machines/fitch-2-a.md) (1888)

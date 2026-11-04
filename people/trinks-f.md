@@ -1,9 +1,5 @@
 # Trinks, Franz
 
-## Assigned to
-
-- [FRANZ TRINKS DR ING](../companies/trinks.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

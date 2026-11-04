@@ -1,8 +1,12 @@
 # Reiner, Emil
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Assigned to
 
-- [Firm of  Peter Weil & Co](../companies/firm.md) (2)
+- [Firm of Johann Puch](../companies/johann-puch.md) (2)
 
 ## Patents (2)
 

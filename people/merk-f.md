@@ -1,9 +1,5 @@
 # Merk, Friedrich Paul
 
-## Assigned to
-
-- [FRIEDRICH PAUL MERK](../companies/merk.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

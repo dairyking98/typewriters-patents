@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "double shift"
 characters: "90"
-patents: 2
+patents: 3
 tags: ["machine"]
 ---
 
@@ -35,14 +35,17 @@ tags: ["machine"]
 | Sales | relatively many |
 | Price when new | $35, 200 marks |
 
-## Patents (4)
+## Patents (7)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [US446394](../patents/US446394.md) | 1891 | Seifried, Samuel J. | Type-Writing Machine | high | inventor surname = designer; patent 1891, machine 1897; assignee = maker; both wheel |
-| [US548726](../patents/US548726.md) | 1895 | Seifried, Samuel J. | Type-Writing Machine | high | inventor surname = designer; patent 1895, machine 1897; assignee = maker; both wheel |
-| [US474350](../patents/US474350.md) | 1892 | Seifried, Samuel J. | Type-Writing Machine | medium | inventor surname = designer; patent 1892, machine 1897; assignee = maker |
-| [US411066](../patents/US411066.md) | 1889 | Seifried, Samuel J. | Type-Writing Machine | low | inventor surname = designer; patent 1889, machine 1897; both wheel |
+| [US446394](../patents/US446394.md) | 1891 | Seifried, Samuel J. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1891, machine 1897; assignee = maker; both wheel |
+| [US474350](../patents/US474350.md) | 1892 | Seifried, Samuel J. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1892, machine 1897; assignee = maker |
+| [US548726](../patents/US548726.md) | 1895 | Seifried, Samuel J. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1895, machine 1897; assignee = maker; both wheel |
+| [US411066](../patents/US411066.md) | 1889 | Seifried, Samuel J. | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1889, machine 1897; both wheel |
+| [US352143](../patents/US352143.md) | 1886 | Munson, James E. | Selecting Device | low | inventor surname = designer; the only inventor of that surname in those years; patent 1886, machine 1897 |
+| [US573841](../patents/US573841.md) | 1896 | Hoff, John A; Munson, James E | Stencil-Cutting Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1896, machine 1897 |
+| [US675786](../patents/US675786.md) | 1901 | Munson, John William | Stencil-Cutting Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1901, machine 1897 |
 
 ## Same maker
 

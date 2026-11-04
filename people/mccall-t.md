@@ -1,5 +1,9 @@
 # McCall, Thomas A
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Patents are for apparatus that operates typewriters automatically and for paper/envelope feeders (National Automatic).
+
 ## Assigned to
 
 - [Automatic Typewriter Comp](../companies/automatic.md) (3)

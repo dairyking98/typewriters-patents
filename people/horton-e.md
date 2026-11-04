@@ -1,6 +1,6 @@
 # Horton, Edward E
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Horton](../machines/horton.md) (1885)
 

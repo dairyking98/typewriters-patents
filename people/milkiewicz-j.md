@@ -1,9 +1,5 @@
 # Milkiewicz, Jakob
 
-## Assigned to
-
-- [JAKOB JOST](../companies/jakob.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

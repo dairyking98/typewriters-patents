@@ -1,6 +1,6 @@
 # Schauss, Adolf
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Merz 1](../machines/merz-1.md) (1926)
 - [Merz 2](../machines/merz-2.md) (1927)

@@ -7,12 +7,12 @@ Name variants: The Corona Typewriter Comp. Inc; CORONA TYPEWRITER COMPANY INC; C
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Corona 3](../machines/corona-3.md) | 1912 | QWERTY-type keyboard | typebar | 34 |
+| [Corona 3](../machines/corona-3.md) | 1912 | QWERTY-type keyboard | typebar | 37 |
 | [Corona 3 XC-D](../machines/corona-3-xc-d.md) | 1922 | QWERTY-type keyboard | typebar | 0 |
 
 ## Inventors
 
-[Petermann, Otto](../people/petermann-o.md) (23), [Hazen, Marshman W](../people/hazen-m.md) (5), [Latta, Emmit G](../people/latta-e.md) (2), [Hazen - Petermann, Marshman W. - Otto](../people/hazen-petermann-m.md) (1)
+[Petermann, Otto](../people/petermann-o.md) (24), [Hazen, Marshman W](../people/hazen-m.md) (6), [Latta, Emmit G](../people/latta-e.md) (2)
 
 ## Patents assigned (52)
 
@@ -39,7 +39,7 @@ Name variants: The Corona Typewriter Comp. Inc; CORONA TYPEWRITER COMPANY INC; C
 | [US1121096](../patents/US1121096.md) | 1914-12-15 | Hazen, Marshman W. | Line-Spacing Mechanism |  |
 | [US1121097](../patents/US1121097.md) | 1914-12-15 | Hazen, Marshman W. | Ribbon Mechanism |  |
 | [US1121098](../patents/US1121098.md) | 1914-12-15 | Hazen, Marshman W. | Platen-Shift | sliding bars |
-| [US1130510](../patents/US1130510.md) | 1915-03-02 | Hazen - Petermann, Marshman W. - Otto | Paper-Feed |  |
+| [US1130510](../patents/US1130510.md) | 1915-03-02 | Hazen, Marshman W; Petermann, Otto | Paper-Feed |  |
 | [US1137115](../patents/US1137115.md) | 1915-04-27 | Petermann, Otto | Type-Writing Machine |  |
 | [US1140848](../patents/US1140848.md) | 1915-05-25 | Petermann, Otto | Escapement Mechanism for Type-Writing Machines |  |
 | [US1144238](../patents/US1144238.md) | 1915-06-22 | Petermann, Otto | Keyboard for Type-Writing Machines | typebar |

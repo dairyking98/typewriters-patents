@@ -1,6 +1,6 @@
 # Thurber, Charles
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Thurber](../machines/thurber.md) (1843)
 

@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "90"
-patents: 0
+patents: 8
 tags: ["machine"]
 ---
 
@@ -38,9 +38,18 @@ tags: ["machine"]
 
 - 1904-c. 1950s: typebar, visible writing. Designer Julius Mohns. Ad claims 90 characters, simple shift, universal keyboard, automatic ribbon; with or without tabulator. Output per year 1904-07: 34, 680, 1,780, over 4,000. Postwar carriage 24 cm.
 
-## Patents (0)
+## Patents (8)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US773217](../patents/US773217.md) | 1904 | Mohns, Carl Julius | Platen-Shifting Mechanism | high | inventor = designer (by a middle name); patent 1904, machine 1904; assignee = maker |
+| [US814719](../patents/US814719.md) | 1906 | Mohns, Carl Julius | Interchangeable Platen for Type-Writers | high | inventor = designer (by a middle name); patent 1906, machine 1904; assignee = maker |
+| [US829929](../patents/US829929.md) | 1906 | Mohns, Carl Julius | Mounting of the Platen-Roller in Type-Writing Machines | high | inventor = designer (by a middle name); patent 1906, machine 1904; assignee = maker; both typebar |
+| [US842794](../patents/US842794.md) | 1907 | Mohns, Carl Julius | Spacing-Mechanism of Type-Writers | high | inventor = designer (by a middle name); patent 1907, machine 1904; assignee = maker |
+| [US842795](../patents/US842795.md) | 1907 | Mohns, Carl Julius | Paper-Guide | high | inventor = designer (by a middle name); patent 1907, machine 1904; assignee = maker |
+| [US842796](../patents/US842796.md) | 1907 | Mohns, Carl Julius | Device for Locking the Key-Levers in Type-Writing Machines | high | inventor = designer (by a middle name); patent 1907, machine 1904; assignee = maker |
+| [US842797](../patents/US842797.md) | 1907 | Mohns, Carl Julius | Tabulating Device for Type-Writing Machines | high | inventor = designer (by a middle name); patent 1907, machine 1904; assignee = maker |
+| [US892964](../patents/US892964.md) | 1908 | Mohns, Carl Julius | Spacing Device for Type-Writing Machines | high | inventor = designer (by a middle name); patent 1908, machine 1904; assignee = maker |
 
 ## Same maker
 

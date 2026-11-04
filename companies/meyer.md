@@ -11,10 +11,10 @@ Name variants: Meyer to Nuese; G. Meyer
 
 ## Inventors
 
-[Meyer - Nuese, Peter - Karl](../people/meyer-nuese-p.md) (1)
+[Meyer, Peter](../people/meyer-p.md) (1), [Nuese, Karl](../people/nuese-k.md) (1)
 
 ## Patents assigned (1)
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
-| [US1030005](../patents/US1030005.md) | 1912-06-18 | Meyer - Nuese, Peter - Karl | Type-Writing Machine | wheel / cylinder (face on periphery) |
+| [US1030005](../patents/US1030005.md) | 1912-06-18 | Meyer, Peter; Nuese, Karl | Type-Writing Machine | wheel / cylinder (face on periphery) |

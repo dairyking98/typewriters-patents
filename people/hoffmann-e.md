@@ -1,9 +1,5 @@
 # Hoffmann, Edgar
 
-## Assigned to
-
-- [EDGAR HOFFMANN DIPL ING](../companies/edgar.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

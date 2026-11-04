@@ -1,6 +1,6 @@
 # Crandall
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Crandall No. 4](../machines/crandall-no-4.md) (1881)
 

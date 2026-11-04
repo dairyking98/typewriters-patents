@@ -1,8 +1,8 @@
 # Birsner, Franz
 
-## Assigned to
+## Machine
 
-- [FRANZ BIRSNER](../companies/birsner.md) (8)
+The patents are for parts and attachments, not a machine of their own.
 
 ## Patents (8)
 

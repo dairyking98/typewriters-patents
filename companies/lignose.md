@@ -11,10 +11,10 @@ Name variants: LIGNOSE AG; Aktiengesellsch=® Lignose
 
 ## Inventors
 
-[Ag, Lorenz C](../people/ag-l.md) (1)
+
 
 ## Patents assigned (1)
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
-| [DE427419](../patents/DE427419.md) | 1926-04-01 | Ag, Lignose | Paper roller clutch for typewriters |  |
+| [DE427419](../patents/DE427419.md) | 1926-04-01 |  | Paper roller clutch for typewriters |  |

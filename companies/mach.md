@@ -5,4 +5,4 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Unda](../machines/unda.md) | 1913 | QWERTY-type keyboard | typebar | 0 |
+| [Unda](../machines/unda.md) | 1913 | QWERTY-type keyboard | typebar | 1 |

@@ -1,9 +1,5 @@
 # Rothholz, Friedrich
 
-## Assigned to
-
-- [FRIEDRICH ROTHHOLZ; GEORG BRAT](../companies/rothholz.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

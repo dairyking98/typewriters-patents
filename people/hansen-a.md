@@ -1,13 +1,8 @@
 # Hansen, Andrew P
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Hammonia](../machines/hammonia.md) (1882)
-
-## Assigned to
-
-- [Arthur Henry Boulton](../companies/boulton.md) (1)
-- [AUGUST HANSEN](../companies/hansen.md) (1)
 
 ## Patents (2)
 

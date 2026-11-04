@@ -1,9 +1,5 @@
 # Florentin, Gautier Lucien
 
-## Assigned to
-
-- [LUCIEN FLORENTIN GAUTIER](../companies/florentin.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

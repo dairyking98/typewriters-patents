@@ -1,21 +1,38 @@
 # Hess, Edward B
 
+## Machines designed
+
+- [Royal Grand](../machines/royal-grand.md) (1905)
+- [Royal 1 - 4](../machines/royal-1-4.md) (1906)
+- [Royal 5 - 8](../machines/royal-5-8.md) (1911)
+- [Royal 10](../machines/royal-10.md) (1914)
+- [Royal De Luxe A](../machines/royal-de-luxe-a.md) (1936)
+
 ## Assigned to
 
-- [Royal Typewriter Comp](../companies/royal.md) (72)
-- [Mechanical Improvements Comp](../companies/mechanical.md) (6)
+- [Royal Typewriter Comp](../companies/royal.md) (78)
+- [Mechanical Improvements Comp](../companies/mechanical.md) (8)
+- [Century Machine Comp](../companies/century.md) (5)
 - [Visible Writing Machine Comp](../companies/visible.md) (1)
 - [Union Typewriter Comp](../companies/union.md) (1)
-- [BERNHARD STACKE](../companies/bernhard.md) (1)
+- [EDWARD BERNHARD HESS; ROYAL TYPEWRITER CO INC](../companies/bernhard-hess.md) (1)
 
-## Patents (81)
+## Patents (95)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
+| [US610400](../patents/US610400.md) | 1898-09-06 | Type-Writing Machine |  | -5.1 |
+| [US620774](../patents/US620774.md) | 1899-03-07 | Type-Writing Machine |  | -0.7 |
+| [US621455](../patents/US621455.md) | 1899-03-21 | Check-Perforator |  | -20.0 |
+| [US637334](../patents/US637334.md) | 1899-11-21 | Type-Writing Machine |  | -3.4 |
+| [US637335](../patents/US637335.md) | 1899-11-21 | Type-Writing Machine |  | -0.5 |
 | [US679673](../patents/US679673.md) | 1901-07-30 | Writing Machine |  | 2.3 |
+| [US679674](../patents/US679674.md) | 1901-07-30 | Writing Machine | typebar | 0.0 |
 | [US679675](../patents/US679675.md) | 1901-07-30 | Writing Machine | typebar | 0.0 |
 | [US681638](../patents/US681638.md) | 1901-08-27 | Writing Machine |  | -0.9 |
+| [US686610](../patents/US686610.md) | 1901-11-12 | Type-Writing Machine |  | -13.9 |
 | [US688642](../patents/US688642.md) | 1901-12-10 | Writing Machine | typebar | -17.8 |
+| [US691626](../patents/US691626.md) | 1902-01-21 | Writing Machine |  | 0.0 |
 | [US694015](../patents/US694015.md) | 1902-02-25 | Writing Machine | typebar | -7.0 |
 | [US697250](../patents/US697250.md) | 1902-04-08 | Type-Writing Machine | typebar | -4.9 |
 | [US700687](../patents/US700687.md) | 1902-05-20 | Writing Machine | typebar | -1.2 |
@@ -23,6 +40,8 @@
 | [US822858](../patents/US822858.md) | 1906-06-05 | Writing-Machine | typebar | -10.6 |
 | [US823121](../patents/US823121.md) | 1906-06-12 | Writing-Machine | typebar | -7.3 |
 | [US827976](../patents/US827976.md) | 1906-08-07 | Type-Writing Machine |  | -2.1 |
+| [US830478](../patents/US830478.md) | 1906-09-04 | Writing-Machine | typebar | -1.2 |
+| [US831511](../patents/US831511.md) | 1906-09-18 | Writing-Machine | typebar | -13.2 |
 | [US839995](../patents/US839995.md) | 1907-01-01 | Writing Machine |  | -3.1 |
 | [US856869](../patents/US856869.md) | 1907-06-11 | Writing-Machine |  | 0.0 |
 | [US856870](../patents/US856870.md) | 1907-06-11 | Writing-Machine | typebar | 0.0 |
@@ -40,6 +59,7 @@
 | [US874892](../patents/US874892.md) | 1907-12-24 | Writing Machine |  | -0.3 |
 | [US875430](../patents/US875430.md) | 1907-12-31 | Writing Machine | typebar | 0.0 |
 | [US884155](../patents/US884155.md) | 1908-04-07 | Type-Writing Machine |  | 0.0 |
+| [US888438](../patents/US888438.md) | 1908-05-19 | Writing Machine |  | 0.0 |
 | [US894497](../patents/US894497.md) | 1908-07-28 | Writing Machine | typebar | 0.0 |
 | [US895267](../patents/US895267.md) | 1908-08-04 | Writing Machine | typebar | -6.5 |
 | [US896539](../patents/US896539.md) | 1908-08-18 | Writing Machine |  | 0.0 |
@@ -60,6 +80,8 @@
 | [US958498](../patents/US958498.md) | 1910-05-17 | Ball-Bearing for Type-Writing-Machine Carriages |  | 0.0 |
 | [US958497](../patents/US958497.md) | 1910-05-17 | Writing Machine |  | 0.0 |
 | [US958702](../patents/US958702.md) | 1910-05-17 | Writing Machine |  | 0.0 |
+| [US967915](../patents/US967915.md) | 1910-08-23 | Writing Machine | typebar | -3.5 |
+| [US967916](../patents/US967916.md) | 1910-08-23 | Writing Machine |  | -11.1 |
 | [US974882](../patents/US974882.md) | 1910-11-08 | Type-Writing Machine |  | 0.0 |
 | [US974883](../patents/US974883.md) | 1910-11-08 | Type-Writing Machine |  | 0.0 |
 | [US984275](../patents/US984275.md) | 1911-02-14 | Type-Writing Machine |  | 0.0 |
@@ -77,6 +99,7 @@
 | [US1044783](../patents/US1044783.md) | 1912-11-19 | Type-Writing Machine |  | -0.3 |
 | [US1072118](../patents/US1072118.md) | 1913-09-02 | Escapement-Mechanism for Type-Writing Machines |  | 0.0 |
 | [US1074093](../patents/US1074093.md) | 1913-09-23 | Type-Writing Machine |  | 0.0 |
+| [US1084547](../patents/US1084547.md) | 1914-01-13 | Type-Writing Machine | typebar | -0.7 |
 | [US1085382](../patents/US1085382.md) | 1914-01-27 | Writing-Machine |  | -1.5 |
 | [US1094146](../patents/US1094146.md) | 1914-04-21 | Writing-Machine |  | 0.0 |
 | [US1100301](../patents/US1100301.md) | 1914-06-16 | Writing-Machine |  | 0.0 |

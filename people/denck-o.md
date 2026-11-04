@@ -1,9 +1,5 @@
 # Denck, Oscar
 
-## Assigned to
-
-- [Oscar Denck](../companies/denck.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

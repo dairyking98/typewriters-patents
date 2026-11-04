@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1907 |
 | Maker | [Rose Typewriter Co](../companies/rose.md) |
-| Designer | [Rose, Frank S](../people/rose-f.md) |
+| Designer | [Frank](../people/frank.md), [Rose, George F](../people/rose-g.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |
@@ -34,11 +34,13 @@ tags: ["machine"]
 | Price when new | $50, 275 marks |
 | Rarity (Lexikon's scale) | 3 |
 
-## Patents (1)
+## Patents (3)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [US754242](../patents/US754242.md) | 1904 | Rose, Frank S. | Type-Writing Machine | medium | inventor = designer; patent 1904, machine 1907; both typebar |
+| [US995186](../patents/US995186.md) | 1911 | Rose, George F. | Platen-Carriage for Type-Writers | low | inventor = designer; patent 1911, machine 1907 |
+| [US1138317](../patents/US1138317.md) | 1915 | Rose, George F. | Type-Writer | low | inventor = designer; patent 1915, machine 1907; granted well after the machine |
+| [US1138318](../patents/US1138318.md) | 1915 | Rose, George F. | Type-Writer | low | inventor = designer; patent 1915, machine 1907; granted well after the machine |
 
 ## Elsewhere on the web
 

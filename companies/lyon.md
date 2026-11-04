@@ -5,4 +5,4 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Merritt](../machines/merritt.md) | 1889 | single key |  | 0 |
+| [Merritt](../machines/merritt.md) | 1889 | single key |  | 15 |

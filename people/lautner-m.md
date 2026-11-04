@@ -1,9 +1,5 @@
 # Lautner, Max
 
-## Assigned to
-
-- [MAX LAUTNER](../companies/lautner.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

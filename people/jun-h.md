@@ -1,9 +1,5 @@
 # Jun, Heinrich Hartung
 
-## Assigned to
-
-- [HEINRICH HARTUNG JUN](../companies/hartung.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

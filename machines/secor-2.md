@@ -11,7 +11,7 @@ carrier: "typebar"
 strike: "front strike"
 shift: "single shift"
 characters: "84"
-patents: 2
+patents: 3
 tags: ["machine"]
 ---
 
@@ -32,12 +32,13 @@ tags: ["machine"]
 | Price when new | 250 D marks |
 | Rarity (Lexikon's scale) | 6- 7 |
 
-## Patents (22)
+## Patents (23)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US982885](../patents/US982885.md) | 1911 | Secor, Jerome B. | Controlling Mechanism of Type-Writing Machines | high | inventor = designer; patent 1911, machine 1908; assignee = maker |
 | [US1033124](../patents/US1033124.md) | 1912 | Secor, Jerome B. | Ribbon Feed and Movement Mechanism | high | inventor = designer; patent 1912, machine 1908; assignee = maker |
+| [US1140190](../patents/US1140190.md) | 1915 | Secor, Jerome B. | Type-Writing Machine | high | inventor = designer; patent 1915, machine 1908; granted well after the machine; assignee = maker |
 | [US786056](../patents/US786056.md) | 1905 | Secor, Jerome B. | Alining Device for Type-Writing Machines | medium | inventor = designer; patent 1905, machine 1908; both typebar |
 | [US798929](../patents/US798929.md) | 1905 | Secor, Jerome B. | Type-Writing Machine | medium | inventor = designer; patent 1905, machine 1908; both typebar |
 | [US847702](../patents/US847702.md) | 1907 | Secor, Jerome B. | Type-Writing Machine | medium | inventor = designer; patent 1907, machine 1908; both typebar |

@@ -36,7 +36,7 @@ tags: ["machine"]
 | Price when new | 185 / 275 marks |
 | Rarity (Lexikon's scale) | 3-4 |
 
-## Patents (21)
+## Patents (22)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -61,6 +61,7 @@ tags: ["machine"]
 | [US930136](../patents/US930136.md) | 1909 | Blickensderfer, George C. | Tabulator Mechanism | low | inventor = designer; patent 1909, machine 1907 |
 | [US956879](../patents/US956879.md) | 1910 | Blickensderfer, George C. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1907 |
 | [US972152](../patents/US972152.md) | 1910 | Blickensderfer, George C. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1907 |
+| [US1116553](../patents/US1116553.md) | 1914 | Blickensderfer, George C. | Tabulator Mechanism | low | inventor = designer; patent 1914, machine 1907; granted well after the machine |
 
 ## Same maker
 

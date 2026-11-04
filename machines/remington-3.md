@@ -34,13 +34,21 @@ tags: ["machine"]
 | Price when new | $105, 460 marks |
 | Rarity (Lexikon's scale) | 7 8 * |
 
-## Patents (3)
+## Patents (11)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [US273454](../patents/US273454.md) | 1883 | Brooks, Byron A. | Type-Writer | low | inventor surname = designer; patent 1883, machine 1879; both typebar |
-| [US274262](../patents/US274262.md) | 1883 | Brooks, Byron A. | Type Writing Machine | low | inventor surname = designer; patent 1883, machine 1879; both typebar |
+| [US273454](../patents/US273454.md) | 1883 | Brooks, Byron A. | Type-Writer | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1883, machine 1879; both typebar |
+| [US274262](../patents/US274262.md) | 1883 | Brooks, Byron A. | Type Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1883, machine 1879; both typebar |
+| [US202923](../patents/US202923.md) | 1878 | Brooks, Byron A. | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1878, machine 1879 |
+| [US272023](../patents/US272023.md) | 1883 | Brooks, Byron A. | Type Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1883, machine 1879; carrier differs (wheel vs typebar) |
 | [US285096](../patents/US285096.md) | 1883 | Yost, George W. N. | Type-Writer | low | inventor = designer; patent 1883, machine 1879 |
+| [US295469](../patents/US295469.md) | 1884 | Yost, George W. N. | Type-Writer | low | inventor = designer; patent 1884, machine 1879; granted well after the machine |
+| [US304770](../patents/US304770.md) | 1884 | Yost, George W. N; Bracy, William H | Type Writing Machine | low | inventor = designer; patent 1884, machine 1879; granted well after the machine |
+| [US313973](../patents/US313973.md) | 1885 | Yost, George W. N. | Type Writing Machine | low | inventor = designer; patent 1885, machine 1879; granted well after the machine |
+| [US336614](../patents/US336614.md) | 1886 | Yost, George W. N. | Type-Writing Machine | low | inventor = designer; patent 1886, machine 1879; granted well after the machine |
+| [US341089](../patents/US341089.md) | 1886 | Yost, George W. N. | Type-Writing Machine | low | inventor = designer; patent 1886, machine 1879; granted well after the machine |
+| [US343655](../patents/US343655.md) | 1886 | Yost, George W. N. | Type-Writing Machine | low | inventor = designer; patent 1886, machine 1879; granted well after the machine |
 
 ## Same maker
 

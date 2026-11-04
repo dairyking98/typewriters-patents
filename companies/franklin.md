@@ -7,10 +7,10 @@ Name variants: Franklin Typewriter Co; The Franklin Type-Writer Comp
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Franklin 1, 2](../machines/franklin-1-2.md) | 1891 | QWERTY-type keyboard | typebar | 3 |
-| [Franklin 3, 4](../machines/franklin-3-4.md) | 1892 | QWERTY-type keyboard | typebar | 6 |
-| [Franklin 5, 6](../machines/franklin-5-6.md) | 1896 | QWERTY-type keyboard | typebar | 8 |
-| [Franklin 9, 10](../machines/franklin-9-10.md) | 1904 | QWERTY-type keyboard | typebar | 12 |
+| [Franklin 1, 2](../machines/franklin-1-2.md) | 1891 | QWERTY-type keyboard | typebar | 9 |
+| [Franklin 3, 4](../machines/franklin-3-4.md) | 1892 | QWERTY-type keyboard | typebar | 9 |
+| [Franklin 5, 6](../machines/franklin-5-6.md) | 1896 | QWERTY-type keyboard | typebar | 9 |
+| [Franklin 9, 10](../machines/franklin-9-10.md) | 1904 | QWERTY-type keyboard | typebar | 18 |
 
 ## Inventors
 

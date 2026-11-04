@@ -1,5 +1,9 @@
 # Lehmann, Karl August
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own.
+
 ## Assigned to
 
 - [FRIED KRUPP AKT GES](../companies/fried.md) (7)

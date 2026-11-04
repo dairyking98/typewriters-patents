@@ -32,11 +32,14 @@ tags: ["machine"]
 | Price when new | $100 |
 | Rarity (Lexikon's scale) | 8-9 |
 
-## Patents (21)
+## Patents (34)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US322495](../patents/US322495.md) | 1885 | Spiro, Charles | Type Writing Machine | medium | inventor = designer; patent 1885, machine 1887; both typebar |
+| [US476903](../patents/US476903.md) | 1892 | Spiro, Charles | Type-Writing Machine | medium | inventor = designer; patent 1892, machine 1887; granted well after the machine; both typebar |
+| [US529208](../patents/US529208.md) | 1894 | Spiro, Charles | Type-Writing Machine | medium | inventor = designer; patent 1894, machine 1887; granted well after the machine; both typebar |
+| [US540078](../patents/US540078.md) | 1895 | Spiro, Charles | Type-Writing Machine | medium | inventor = designer; patent 1895, machine 1887; granted well after the machine; both typebar |
 | [US322989](../patents/US322989.md) | 1885 | Spiro, Charles | Type Writing Machine | low | inventor = designer; patent 1885, machine 1887 |
 | [US331337](../patents/US331337.md) | 1885 | Spiro, Charles | Type Writing Machine | low | inventor = designer; patent 1885, machine 1887 |
 | [US335392](../patents/US335392.md) | 1886 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1886, machine 1887 |
@@ -57,6 +60,16 @@ tags: ["machine"]
 | [US458241](../patents/US458241.md) | 1891 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1887; carrier differs (wheel vs typebar) |
 | [US463464](../patents/US463464.md) | 1891 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1887; carrier differs (wheel vs typebar) |
 | [US464398](../patents/US464398.md) | 1891 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1887; carrier differs (wheel vs typebar) |
+| [US475623](../patents/US475623.md) | 1892 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1887; granted well after the machine |
+| [US481376](../patents/US481376.md) | 1892 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1887; granted well after the machine |
+| [US481377](../patents/US481377.md) | 1892 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1887; granted well after the machine |
+| [US534585](../patents/US534585.md) | 1895 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1895, machine 1887; granted well after the machine |
+| [US535179](../patents/US535179.md) | 1895 | Spiro, Charles | Type-Writing Machine Attachment | low | inventor = designer; patent 1895, machine 1887; granted well after the machine |
+| [US536766](../patents/US536766.md) | 1895 | Spiro, Charles | Type-Writing-Machine Attachment | low | inventor = designer; patent 1895, machine 1887; granted well after the machine |
+| [US543111](../patents/US543111.md) | 1895 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1895, machine 1887; granted well after the machine |
+| [US543112](../patents/US543112.md) | 1895 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1895, machine 1887; granted well after the machine |
+| [US544599](../patents/US544599.md) | 1895 | Spiro, Charles | Type-Writing Machine | low | inventor = designer; patent 1895, machine 1887; granted well after the machine |
+| [US545637](../patents/US545637.md) | 1895 | Spiro, Charles | Teletyper | low | inventor = designer; patent 1895, machine 1887; granted well after the machine |
 
 ## Same maker
 

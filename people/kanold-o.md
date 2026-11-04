@@ -1,9 +1,5 @@
 # Kanold, Otto
 
-## Assigned to
-
-- [OTTO KANOLD](../companies/kanold.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

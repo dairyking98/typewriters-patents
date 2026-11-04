@@ -1,5 +1,9 @@
 # Fisher, Harvey L
 
+## Machines designed
+
+- [Fisher (Chicago)](../machines/fisher-chicago.md) (1907)
+
 ## Assigned to
 
 - [Fisher Book Typewriter Comp](../companies/fisher.md) (6)

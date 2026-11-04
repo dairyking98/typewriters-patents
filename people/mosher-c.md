@@ -1,5 +1,11 @@
 # Mosher, Charles P
 
+## Machine
+
+An engineer whose patents went into another maker's machines.
+
+Sources: [Oz Typewriter on the Union trust](https://oztypewriter.blogspot.de/2014/08/how-union-typewriter-trusts-tentacles.html)
+
 ## Assigned to
 
 - [Monarch Typewriter Comp](../companies/monarch.md) (3)

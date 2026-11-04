@@ -1,8 +1,10 @@
 # Becker, Richard M
 
-## Assigned to
+## Machine
 
-- [Underwood Typewriter Comp](../companies/underwood.md) (1)
+An engineer whose patents went into another maker's machines: [Hanson-Lee](../machines/hanson-lee.md). Becker's combined typewriting and computing machine patents were assigned to John T. Underwood and Underwood Computing Machine Co, i.e. the Underwood-Hanson type.
+
+Sources: [Rechnerlexikon](https://rechnerlexikon.de/artikel/Patent:US1104468) · [Google Patents](https://patents.google.com/patent/US1243669A/en)
 
 ## Patents (3)
 

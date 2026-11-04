@@ -1,4 +1,4 @@
-# Frie, Albrecht - Hermann
+# Frie, Albrecht
 
 ## Assigned to
 

@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | 420 marks |
 | Rarity (Lexikon's scale) | 4 |
 
-## Patents (10)
+## Patents (11)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -43,6 +43,7 @@ tags: ["machine"]
 | [US586255](../patents/US586255.md) | 1897 | Williams, John N. | Type-Writing Machine | medium | inventor = designer; patent 1897, machine 1896; both typebar |
 | [US588522](../patents/US588522.md) | 1897 | Williams, John N. | Type-Writing Machine | medium | inventor = designer; patent 1897, machine 1896; both typebar |
 | [US614917](../patents/US614917.md) | 1898 | Williams, John N. | Type-Writing Machine | medium | inventor = designer; patent 1898, machine 1896; both typebar |
+| [US743366](../patents/US743366.md) | 1903 | Williams, Albert Keith, Jr. | Carriage for Type-Writing Machines | medium | inventor = designer (by a middle name); patent 1903, machine 1896; granted well after the machine; both typebar |
 | [US385741](../patents/US385741.md) | 1888 | Williams, J. Newton | Check-Punching Machine | low | inventor = designer; patent 1888, machine 1896 |
 | [US387705](../patents/US387705.md) | 1888 | Williams, J. Newton | Check-Punching Machine | low | inventor = designer; patent 1888, machine 1896 |
 | [US511313](../patents/US511313.md) | 1893 | Williams, John N. | Machine for Punching Checks | low | inventor = designer; patent 1893, machine 1896 |

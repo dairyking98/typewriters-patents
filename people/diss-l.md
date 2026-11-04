@@ -2,10 +2,10 @@
 
 ## Assigned to
 
-- [Wyckoff](../companies/wyckoff.md) (16)
+- [Wyckoff](../companies/wyckoff.md) (17)
 - [Remington Typewriter Comp](../companies/remington.md) (1)
 
-## Patents (20)
+## Patents (21)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@
 | [US671267](../patents/US671267.md) | 1901-04-02 | Type-Writing Machine |  | -2.3 |
 | [US678552](../patents/US678552.md) | 1901-07-16 | Type-Writing Machine |  | 9.4 |
 | [US681846](../patents/US681846.md) | 1901-09-03 | Type-Writing Machine |  | 0.0 |
+| [US749538](../patents/US749538.md) | 1904-01-12 | Type-Writing Machine |  | -0.2 |
 | [US752210](../patents/US752210.md) | 1904-02-16 | Type-Writing Machine |  | 2.0 |
 | [US762290](../patents/US762290.md) | 1904-06-14 | Type-Writing Machine |  | -2.7 |
 | [US788758](../patents/US788758.md) | 1905-05-02 | Type-Writing Machine |  | -1.3 |

@@ -1,5 +1,9 @@
 # Southerden, John Stephen
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Type-inking apparatus and line-spacer patents 1904-08, accessories only.
+
 ## Patents (5)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,9 +1,5 @@
 # Lamy, Carl Gustav
 
-## Assigned to
-
-- [CARL GUSTAV LAMY](../companies/lamy.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

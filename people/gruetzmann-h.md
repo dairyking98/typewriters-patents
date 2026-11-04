@@ -1,8 +1,8 @@
 # Gruetzmann, Heinrich
 
-## Assigned to
+## Machine
 
-- [HEINRICH GRUETZMANN](../companies/gruetzmann.md) (7)
+Their machine is in the library: [Triumph 1](../machines/triumph-1.md), [Triumph 10](../machines/triumph-10.md), [Triumph 12](../machines/triumph-12.md), [Dt. TriumphFahrradwerke AG machine, ?](../machines/dt-triumphfahrradwerke-ag-x.md), [Bing 2](../machines/bing-2.md), [Bingwerke vorm. Gebr. Bing A.G machine, 1925](../machines/bingwerke-vorm-gebr-bing-a-g-1925.md). Heinrich Grützmann is the designer credited in the library for Triumph typewriters; his 1922-23 patents (column stops, decimal tab, ribbon reversal) date from his Bing-Werke period, where the digest says he led typewriter work.
 
 ## Patents (7)
 

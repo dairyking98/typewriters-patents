@@ -12,7 +12,7 @@ strike: "top strike"
 inking: "ribbon"
 shift: "double shift"
 characters: "84"
-patents: 2
+patents: 3
 tags: ["machine"]
 ---
 
@@ -36,12 +36,13 @@ tags: ["machine"]
 | Price when new | $35, 150 marks |
 | Rarity (Lexikon's scale) | 5 |
 
-## Patents (14)
+## Patents (15)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US713685](../patents/US713685.md) | 1902 | Quentell, William P. | Type-Writing Machine | high | inventor = designer; patent 1902, machine 1905; assignee = maker; both wheel |
 | [US717506](../patents/US717506.md) | 1902 | Quentell, William P. | Type-Writing Machine | high | inventor = designer; patent 1902, machine 1905; assignee = maker; both wheel |
+| [US755545](../patents/US755545.md) | 1904 | Quentell, William P; Judge, Franklin | Type-Writing Machine | high | inventor = designer; patent 1904, machine 1905; assignee = maker; both wheel |
 | [US433820](../patents/US433820.md) | 1890 | Quentell, William P. | Type-Writing Machine | medium | inventor = designer; patent 1890, machine 1905; both wheel |
 | [US517663](../patents/US517663.md) | 1894 | Quentell, William P. | Type-Writing Machine | medium | inventor = designer; patent 1894, machine 1905; both wheel |
 | [US551404](../patents/US551404.md) | 1895 | Quentell, William P. | Type-Writing Machine | medium | inventor = designer; patent 1895, machine 1905; both wheel |

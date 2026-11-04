@@ -1,6 +1,6 @@
 # Condé, Samuel L
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Condé](../machines/conde.md) (1885)
 

@@ -1,9 +1,5 @@
 # Hahn, Paul
 
-## Assigned to
-
-- [PAUL HAHN](../companies/hahn.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

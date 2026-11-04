@@ -1,15 +1,23 @@
 # Richards, Francis H
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own.
+
+Sources: [oz typewriter blog on Dodson](https://oztypewriter.blogspot.com/2012/12/on-this-day-in-typewriter-history_7.html)
+
 ## Assigned to
 
 - [American Typographic Corp](../companies/american-typographic.md) (18)
 - [Amercian Typographic Corp](../companies/amercian.md) (8)
-- [Office Speciality Manufacturing Comp](../companies/office.md) (1)
+- [Richards to Dodson](../companies/richards.md) (1)
+- [Office Speciality Manufacturing Comp](../companies/office-speciality.md) (1)
 
-## Patents (40)
+## Patents (41)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
+| [US399746](../patents/US399746.md) | 1889-03-19 | Mechanical Movement | typebar | -0.4 |
 | [US401371](../patents/US401371.md) | 1889-04-16 | Mechanical Movement | typebar | -0.3 |
 | [US401904](../patents/US401904.md) | 1889-04-23 | Mechanical Movement | wheel / cylinder (face on periphery) | -3.1 |
 | [US403217](../patents/US403217.md) | 1889-05-14 | Mechanical Movement | wheel / cylinder (face on periphery) | 0.0 |

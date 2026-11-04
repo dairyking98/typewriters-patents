@@ -1,5 +1,9 @@
 # Remnsnider, George
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Assigned to
 
 - [Ideal Stencil Co](../companies/ideal.md) (4)

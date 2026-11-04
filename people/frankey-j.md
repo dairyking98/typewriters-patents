@@ -1,5 +1,9 @@
 # Frankey, James F
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own.
+
 ## Patents (4)
 
 | Patent | Date | Title | Carrier | Index score |

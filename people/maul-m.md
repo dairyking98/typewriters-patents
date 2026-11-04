@@ -1,10 +1,13 @@
 # Maul, Michael
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. German patents for paper transport, cutting and printing devices of Hollerith/Dehomag tabulating machines.
+
 ## Assigned to
 
 - [HOLLERITH MASCHINEN GES M B H](../companies/hollerith.md) (5)
 - [TABULATING MACHINE COMPANY](../companies/tabulating.md) (1)
-- [MICHAEL BURGER](../companies/michael.md) (1)
 
 ## Patents (7)
 

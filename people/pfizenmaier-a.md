@@ -1,9 +1,5 @@
 # Pfizenmaier, Albert
 
-## Assigned to
-
-- [ALBERT PFIZENMAIER; RUDOLF SCHULZ](../companies/pfizenmaier.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

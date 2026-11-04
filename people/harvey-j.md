@@ -1,5 +1,9 @@
 # Harvey, Joseph C
 
+## Machine
+
+An engineer whose patents went into another maker's machines: [Moon Hopkins](../machines/moon-hopkins.md). Patents 1913-15 for tally-roll and ribbon details of a typewriter-computing machine, assigned to Moon-Hopkins Billing Machine Co.
+
 ## Assigned to
 
 - [Moon-Hopkins Billing Machine Comp](../companies/moon.md) (1)

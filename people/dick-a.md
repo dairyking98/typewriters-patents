@@ -1,5 +1,9 @@
 # Dick, Albert B
 
+## Machines designed
+
+- [Edison Mimeograph](../machines/edison-mimeograph.md) (1894)
+
 ## Assigned to
 
 - [A. B. Dick Comp](../companies/dick.md) (3)

@@ -1,9 +1,5 @@
 # Kelly, Charles R
 
-## Assigned to
-
-- [Lawrence Manufacturing Comp. Ltd](../companies/lawrence.md) (1)
-
 ## Patents (4)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,5 +1,9 @@
 # Farnum, William C
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Probably Wyckoff, Seamans & Benedict / Union Typewriter Co, judging by who the patents were assigned to.
+
 ## Assigned to
 
 - [Wyckoff](../companies/wyckoff.md) (7)

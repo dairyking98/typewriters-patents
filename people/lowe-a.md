@@ -1,5 +1,11 @@
 # Lowe, Austin
 
+## Machine
+
+No machine of theirs has been found yet. A possible lead: Lowe Unlimited (1891), not confirmed.
+
+Sources: [antikeychop](https://www.antikeychop.com/lowestypewriter)
+
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

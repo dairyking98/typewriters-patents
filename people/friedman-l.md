@@ -1,5 +1,9 @@
 # Friedman, Leslie Harold
 
+## Machine
+
+No machine built to these patents is known.
+
 ## Patents (4)
 
 | Patent | Date | Title | Carrier | Index score |

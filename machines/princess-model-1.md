@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "Princess (model 1) (1949): a typebar typewriter by GEORG KELLER, Germany. Typebar portable."
+description: "Princess (model 1) (1949): a typebar typewriter by Keller & Knappich GmbH, Germany. Typebar portable."
 year: 1949
-maker: "GEORG KELLER"
+maker: "Keller & Knappich GmbH"
 country: "Germany"
 index_machine: false
 carrier: "typebar portable"
@@ -18,7 +18,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1949 |
-| Maker | [GEORG KELLER](../companies/keller.md) |
+| Maker | [Keller & Knappich GmbH](../companies/keller.md) |
 | Country | [Germany](../countries/germany.md) |
 | Type carrier | typebar portable |
 

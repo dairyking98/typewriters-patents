@@ -1,5 +1,11 @@
 # Waldheim, John
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Probably Union Typewriter Co / Remington, judging by who the patents were assigned to.
+
+Sources: [oz typewriter](https://oztypewriter.blogspot.com/)
+
 ## Assigned to
 
 - [Union Typewriter Comp](../companies/union.md) (13)

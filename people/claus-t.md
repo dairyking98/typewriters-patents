@@ -1,9 +1,5 @@
 # Claus, Theodor
 
-## Assigned to
-
-- [THEODOR FICKER](../companies/theodor.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

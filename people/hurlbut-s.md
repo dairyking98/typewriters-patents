@@ -1,5 +1,11 @@
 # Hurlbut, Samuel C
 
+## Machine
+
+Their machine is in the library: [Dart](../machines/dart.md). Hurlbut improved the Dart index typewriter (patent 441,068, 1890, assigned to the Type-Writing Co of Hartford) and then designed a drum index machine with W. E. Goodwin that is not known to have been sold.
+
+Sources: [Antikeychop Dart page](https://www.antikeychop.com/dart-marking-machine) · [oz.Typewriter](https://oztypewriter.blogspot.com.es/2011/07/on-this-day-in-typewriter-history-lvi.html)
+
 ## Assigned to
 
 - [Writing Machine Manufacturing Comp](../companies/writing.md) (1)

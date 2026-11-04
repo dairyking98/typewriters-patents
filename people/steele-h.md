@@ -2,12 +2,12 @@
 
 ## Assigned to
 
-- [Monarch Typewriter Comp](../companies/monarch.md) (91)
+- [Monarch Typewriter Comp](../companies/monarch.md) (92)
 - [Union Typewriter Comp](../companies/union.md) (4)
 - [American Writing Machine Comp](../companies/american-writing.md) (1)
 - [Wyckoff](../companies/wyckoff.md) (1)
 
-## Patents (97)
+## Patents (98)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@
 | [US878574](../patents/US878574.md) | 1908-02-11 | Type-Writing Machine |  | -0.1 |
 | [US880591](../patents/US880591.md) | 1908-03-03 | Type-Writing Machine |  | 0.0 |
 | [US892627](../patents/US892627.md) | 1908-07-07 | Type-Writing Machine |  | 0.0 |
+| [US896791](../patents/US896791.md) | 1908-08-25 | Type-Writing Machine |  | -4.9 |
 | [US902012](../patents/US902012.md) | 1908-10-27 | Type-Writing Machine |  | 0.0 |
 | [US905013](../patents/US905013.md) | 1908-11-24 | Type-Writing Machine |  | 0.0 |
 | [US909473](../patents/US909473.md) | 1909-01-12 | Type-Writing Machine |  | -2.2 |

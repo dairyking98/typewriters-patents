@@ -1,5 +1,9 @@
 # Wallace, James G
 
+## Machines designed
+
+- [Alexis](../machines/alexis.md) (1890)
+
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

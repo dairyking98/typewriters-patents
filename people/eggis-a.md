@@ -1,6 +1,6 @@
 # Eggis, Adolphe Prosper
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Velograph 2](../machines/velograph-2.md) (1887)
 

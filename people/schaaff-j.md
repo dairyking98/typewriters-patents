@@ -1,5 +1,9 @@
 # Schaaff, John T
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Probably Underwood Typewriter Co, judging by who the patents were assigned to.
+
 ## Assigned to
 
 - [Union Typewriter Comp](../companies/union.md) (10)

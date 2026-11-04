@@ -1,6 +1,6 @@
 # Granville, Bernard
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Granville Automatic](../machines/granville-automatic.md) (1896)
 - [Rapid 1 (Vierreihig)](../machines/rapid-1-vierreihig.md) (1888)

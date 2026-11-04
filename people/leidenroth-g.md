@@ -1,8 +1,10 @@
 # Leidenroth, Gustav
 
-## Assigned to
+## Machine
 
-- [GUSTAV LEIDENROTH](../companies/leidenroth.md) (10)
+The patents are for parts and attachments, not a machine of their own.
+
+Sources: [Google Patents FR536949A](https://patents.google.com/patent/FR536949A/enExample)
 
 ## Patents (10)
 

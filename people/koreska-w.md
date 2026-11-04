@@ -3,7 +3,7 @@
 ## Assigned to
 
 - [KORES AKT GES FABRIK FUER BUER](../companies/kores.md) (1)
-- [Robert Koreska](../companies/koreska.md) (1)
+- [Koreska](../companies/koreska.md) (1)
 
 ## Patents (2)
 

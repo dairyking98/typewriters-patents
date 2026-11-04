@@ -1,9 +1,5 @@
 # Charles, Ernest Ridley Debenham
 
-## Assigned to
-
-- [ERNEST RIDLEY DEBENHAM CHARLES; HAROLD ISHERWOOD](../companies/ridley.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

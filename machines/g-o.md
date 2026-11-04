@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "G & O (1939): a typebar typewriter by KARL GRAF, Germany. Typebar, 86 characters, front strike, ribbon, single shift. Sales: 18.000 Exemplare. Price when new: 96 marks."
+description: "G & O (1939): a typebar typewriter by Graf & Oertel, Germany. Typebar, 86 characters, front strike, ribbon, single shift. Sales: 18.000 Exemplare. Price when new: 96 marks."
 year: 1939
-maker: "KARL GRAF"
+maker: "Graf & Oertel"
 country: "Germany"
 index_machine: false
 selection: "QWERTY-type keyboard"
@@ -21,7 +21,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1939 |
-| Maker | [KARL GRAF](../companies/graf.md) |
+| Maker | [Graf & Oertel](../companies/graf.md) |
 | Designer | [Kersting, Erich](../people/kersting-e.md) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | QWERTY-type keyboard |

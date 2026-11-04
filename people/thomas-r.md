@@ -1,6 +1,6 @@
 # Thomas, Robert S
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Pearl](../machines/pearl.md) (1854)
 - [Thomas](../machines/thomas.md) (1854)

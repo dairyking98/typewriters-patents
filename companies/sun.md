@@ -7,15 +7,15 @@ Name variants: Sun Typewriter Co; The Sun Typewriter Comp; Sun Typewr. Co.+ Fris
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Sun Index 1](../machines/sun-index-1.md) | 1884 | single key | type bar (straight) | 0 |
-| [Sun Index 2](../machines/sun-index-2.md) | 1887 | single key | type bar (straight) | 0 |
-| [Sun 2, 4](../machines/sun-2-4.md) | 1901 | QWERTY-type keyboard | typebar | 18 |
-| [Sun 3](../machines/sun-3.md) | 1902 | QWERTY-type keyboard | typebar | 18 |
-| [Sun 2 Aluminium](../machines/sun-2-aluminium.md) | 1906 | QWERTY-type keyboard | typebar | 21 |
-| [Sun 6](../machines/sun-6.md) | 1907 | QWERTY-type keyboard | typebar | 21 |
-| [Star](../machines/star.md) | 1908 | QWERTY-type keyboard | typebar | 21 |
-| [Sun Standard](../machines/sun-standard.md) | 1909 | QWERTY-type keyboard | typebar | 22 |
-| [Sun 2 B](../machines/sun-2-b.md) | 1910 | QWERTY-type keyboard | typebar | 22 |
+| [Sun Index 1](../machines/sun-index-1.md) | 1884 | single key | type bar (straight) | 2 |
+| [Sun Index 2](../machines/sun-index-2.md) | 1887 | single key | type bar (straight) | 2 |
+| [Sun 2, 4](../machines/sun-2-4.md) | 1901 | QWERTY-type keyboard | typebar | 25 |
+| [Sun 3](../machines/sun-3.md) | 1902 | QWERTY-type keyboard | typebar | 27 |
+| [Sun 2 Aluminium](../machines/sun-2-aluminium.md) | 1906 | QWERTY-type keyboard | typebar | 28 |
+| [Sun 6](../machines/sun-6.md) | 1907 | QWERTY-type keyboard | typebar | 28 |
+| [Star](../machines/star.md) | 1908 | QWERTY-type keyboard | typebar | 28 |
+| [Sun Standard](../machines/sun-standard.md) | 1909 | QWERTY-type keyboard | typebar | 28 |
+| [Sun 2 B](../machines/sun-2-b.md) | 1910 | QWERTY-type keyboard | typebar | 28 |
 | [Star Neues Modell](../machines/star-neues-modell.md) | 1912 | QWERTY-type keyboard | typebar | 0 |
 
 ## Inventors

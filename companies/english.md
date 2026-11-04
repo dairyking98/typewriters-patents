@@ -5,4 +5,4 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [English](../machines/english.md) | 1890 | Ideal (DHIATENSOR) keyboard | typebar | 0 |
+| [English](../machines/english.md) | 1890 | Ideal (DHIATENSOR) keyboard | typebar | 1 |

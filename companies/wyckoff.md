@@ -5,15 +5,15 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Remington 5](../machines/remington-5.md) | 1886 | QWERTY-type keyboard | typebar | 19 |
-| [Remington 6](../machines/remington-6.md) | 1894 | QWERTY-type keyboard | typebar | 35 |
-| [Remington 7](../machines/remington-7.md) | 1896 | QWERTY-type keyboard | typebar | 35 |
-| [Remington 8](../machines/remington-8.md) | 1898 | QWERTY-type keyboard | typebar | 37 |
-| [Remington 9](../machines/remington-9.md) | 1903 | QWERTY-type keyboard | typebar | 31 |
+| [Remington 5](../machines/remington-5.md) | 1886 | QWERTY-type keyboard | typebar | 38 |
+| [Remington 6](../machines/remington-6.md) | 1894 | QWERTY-type keyboard | typebar | 50 |
+| [Remington 7](../machines/remington-7.md) | 1896 | QWERTY-type keyboard | typebar | 50 |
+| [Remington 8](../machines/remington-8.md) | 1898 | QWERTY-type keyboard | typebar | 56 |
+| [Remington 9](../machines/remington-9.md) | 1903 | QWERTY-type keyboard | typebar | 34 |
 
 ## Inventors
 
-[Shepard, Charles H](../people/shepard-c.md) (37), [Webb, George B](../people/webb-g.md) (36), [Yaw, Clio B](../people/yaw-c.md) (17), [Diss, Louis P](../people/diss-l.md) (16), [Woodward, Oscar](../people/woodward-o.md) (12), [Briggs, Daniel](../people/briggs-d.md) (10), [Farnum, William C](../people/farnum-w.md) (7), [Cram, Edwin B](../people/cram-e.md) (5), [Jenne, William K](../people/jenne-w.md) (4), [Briggs - Shepard, Daniel - William H](../people/briggs-shepard-d.md) (4), [Berry, Edgar H](../people/berry-e.md) (4), [Brooks, Byron A](../people/brooks-b.md) (3), [Hewitt, Allin W](../people/hewitt-a.md) (3), [Ferguson, Harry C](../people/ferguson-h.md) (3), [Barron, Walter J](../people/barron-w.md) (2), [Felbel, Jacob](../people/felbel-j.md) (2), [Higham, Harry William](../people/higham-h.md) (2), [White, Herbert R](../people/white-h.md) (2), [Smith, Arthur W](../people/smith-a.md) (2), [Ballou, George F](../people/ballou-g.md) (2), [Steiger, Andrew W](../people/steiger-a.md) (2), [Walker, Charles W](../people/walker-c.md) (2), [Dunham, William G](../people/dunham-w.md) (2), [Ray, Harvey](../people/ray-h.md) (1), [Lewis, William P](../people/lewis-w.md) (1), [Heston, David](../people/heston-d.md) (1), [Martin, Harrison Smith](../people/martin-h.md) (1), [Gifford, Harry E](../people/gifford-h.md) (1), [Warriner, Chester G](../people/warriner-c.md) (1), [Elliott - Mawhinney, Jerre B. - Robert J](../people/elliott-mawhinney-j.md) (1), [Ackley, Warren C](../people/ackley-w.md) (1), [Sholes, C. Latham](../people/sholes-c.md) (1), [Seamens, Clarence W](../people/seamens-c.md) (1), [Peck, Carlton C. W](../people/peck-c.md) (1), [Stackhouse, Thomas H](../people/stackhouse-t.md) (1), [Southgate, Philip W](../people/southgate-p.md) (1), [Brigham, Ernest A](../people/brigham-e.md) (1), [Merk, Martin](../people/merk-m.md) (1), [Burridge, Lee S](../people/burridge-l.md) (1), [Bullard, Royal M](../people/bullard-r.md) (1)
+[Shepard, Charles H](../people/shepard-c.md) (37), [Webb, George B](../people/webb-g.md) (36), [Diss, Louis P](../people/diss-l.md) (17), [Yaw, Clio B](../people/yaw-c.md) (17), [Briggs, Daniel](../people/briggs-d.md) (15), [Woodward, Oscar](../people/woodward-o.md) (12), [Farnum, William C](../people/farnum-w.md) (7), [Cram, Edwin B](../people/cram-e.md) (5), [Jenne, William K](../people/jenne-w.md) (4), [Shepard, William H](../people/shepard-w.md) (4), [Berry, Edgar H](../people/berry-e.md) (4), [Brooks, Byron A](../people/brooks-b.md) (3), [Hewitt, Allin W](../people/hewitt-a.md) (3), [Ferguson, Harry C](../people/ferguson-h.md) (3), [Barron, Walter J](../people/barron-w.md) (2), [Felbel, Jacob](../people/felbel-j.md) (2), [Higham, Harry William](../people/higham-h.md) (2), [Farnham, Stephen H](../people/farnham-s.md) (2), [Schmidt, William A](../people/schmidt-w.md) (2), [White, Herbert R](../people/white-h.md) (2), [Smith, Arthur W](../people/smith-a.md) (2), [Ballou, George F](../people/ballou-g.md) (2), [Steiger, Andrew W](../people/steiger-a.md) (2), [Walker, Charles W](../people/walker-c.md) (2), [Dunham, William G](../people/dunham-w.md) (2), [Ray, Harvey](../people/ray-h.md) (1), [Lewis, William P](../people/lewis-w.md) (1), [Heston, David](../people/heston-d.md) (1), [Martin, Harrison Smith](../people/martin-h.md) (1), [Gifford, Harry E](../people/gifford-h.md) (1), [Warriner, Chester G](../people/warriner-c.md) (1), [Elliott, Jerre B](../people/elliott-j.md) (1), [Mawhinney, Robert J](../people/mawhinney-r.md) (1), [Ackley, Warren C](../people/ackley-w.md) (1), [Sholes, C. Latham](../people/sholes-c.md) (1), [Seamens, Clarence W](../people/seamens-c.md) (1), [Peck, Carlton C. W](../people/peck-c.md) (1), [Stackhouse, Thomas H](../people/stackhouse-t.md) (1), [Southgate, Philip W](../people/southgate-p.md) (1), [Brigham, Ernest A](../people/brigham-e.md) (1)
 
 ## Patents assigned (232)
 
@@ -40,7 +40,7 @@
 | [US526894](../patents/US526894.md) | 1894-10-02 | Diss, Louis P. | Type-Writing Machine |  |
 | [US541113](../patents/US541113.md) | 1895-06-18 | Jenne, William McKendree | Type-Writing Machine | typebar |
 | [US543117](../patents/US543117.md) | 1895-07-23 | Warriner, Chester G. | Type-Writing Machine |  |
-| [US547002](../patents/US547002.md) | 1895-10-01 | Elliott - Mawhinney, Jerre B. - Robert J. | Type-Writing Machine Attachment |  |
+| [US547002](../patents/US547002.md) | 1895-10-01 | Elliott, Jerre B; Mawhinney, Robert J | Type-Writing Machine Attachment |  |
 | [US548553](../patents/US548553.md) | 1895-10-22 | Jenne, William McKendree | Type-Writing Machine |  |
 | [US551343](../patents/US551343.md) | 1895-12-10 | Ackley, Warren C. | Type-Writing Machine |  |
 | [US551842](../patents/US551842.md) | 1895-12-24 | Webb, George B. | Type-Writing Machine | sliding bars |
@@ -84,10 +84,10 @@
 | [US639300](../patents/US639300.md) | 1899-12-19 | Shepard, Charles H. | Type-Writing Machine | typebar |
 | [US652063](../patents/US652063.md) | 1900-06-19 | Webb, George B. | Type-Writing Machine |  |
 | [US657187](../patents/US657187.md) | 1900-09-04 | Webb, George B. | Type-Writing Machine |  |
-| [US660287](../patents/US660287.md) | 1900-10-23 | Briggs - Shepard, Daniel - William H. | Type-Bar for Type-Writing Machines | typebar |
+| [US660287](../patents/US660287.md) | 1900-10-23 | Briggs, Daniel; Shepard, William H | Type-Bar for Type-Writing Machines | typebar |
 | [US666411](../patents/US666411.md) | 1901-01-22 | Diss, Louis P. | Type-Writing Machine |  |
-| [US671261](../patents/US671261.md) | 1901-04-02 | Briggs - Shepard, Daniel - William H. | Type-Writing Machine |  |
-| [US671262](../patents/US671262.md) | 1901-04-02 | Briggs - Shepard, Daniel - William H. | Type-Writing Machine |  |
+| [US671261](../patents/US671261.md) | 1901-04-02 | Briggs, Daniel; Shepard, William H | Type-Writing Machine |  |
+| [US671262](../patents/US671262.md) | 1901-04-02 | Briggs, Daniel; Shepard, William H | Type-Writing Machine |  |
 | [US671267](../patents/US671267.md) | 1901-04-02 | Diss, Louis P. | Type-Writing Machine |  |
 | [US673514](../patents/US673514.md) | 1901-05-07 | Cram, Edwin Beecher | Type-Writing Machine |  |
 | [US677706](../patents/US677706.md) | 1901-07-02 | Shepard, Charles H. | Type-Writing Machine | typebar |
@@ -112,7 +112,7 @@
 | [US715943](../patents/US715943.md) | 1902-12-16 | Barron, Walter J. | Type-Writing Machine |  |
 | [US716770](../patents/US716770.md) | 1902-12-23 | Shepard, Charles H. | Type-Writing Machine |  |
 | [US717149](../patents/US717149.md) | 1902-12-30 | Webb, George B. | Type-Writing Machine |  |
-| [US719300](../patents/US719300.md) | 1903-01-27 | Briggs - Farnham, Daniel - Stephen H. | Type-Writing Machine |  |
+| [US719300](../patents/US719300.md) | 1903-01-27 | Briggs, Daniel; Farnham, Stephen H | Type-Writing Machine |  |
 | [US720302](../patents/US720302.md) | 1903-02-10 | Webb, George B. | Type-Writing Machine |  |
 | [US727001](../patents/US727001.md) | 1903-05-05 | Shepard, Charles H. | Type-Writing Machine |  |
 | [US727216](../patents/US727216.md) | 1903-05-05 | Shepard, Charles H. | Type-Writing Machine |  |
@@ -122,7 +122,7 @@
 | [US747485](../patents/US747485.md) | 1903-12-22 | Roberts, William Evans | Electrical Type-Writing Machine |  |
 | [US748111](../patents/US748111.md) | 1903-12-29 | Shepard, Charles H. | Type-Writing Machine |  |
 | [US749106](../patents/US749106.md) | 1904-01-05 | Shepard, Charles H. | Type-Writing Machine |  |
-| [US749538](../patents/US749538.md) | 1904-01-12 | Diss - Schmidt, Louis P. - William A. | Type-Writing Machine |  |
+| [US749538](../patents/US749538.md) | 1904-01-12 | Diss, Louis P; Schmidt, William A | Type-Writing Machine |  |
 | [US750712](../patents/US750712.md) | 1904-01-26 | Shepard, Charles H. | Type-Writing Machine |  |
 | [US752210](../patents/US752210.md) | 1904-02-16 | Diss, Louis P. | Type-Writing Machine |  |
 | [US752885](../patents/US752885.md) | 1904-02-23 | Champion, Charles S. | Type-Writing Machine |  |
@@ -130,7 +130,7 @@
 | [US762290](../patents/US762290.md) | 1904-06-14 | Diss, Louis P. | Type-Writing Machine |  |
 | [US767429](../patents/US767429.md) | 1904-08-16 | Oppenheim, James | Type-Writing Machine |  |
 | [US770933](../patents/US770933.md) | 1904-09-27 | Shepard, Charles H. | Type-Writing Machine |  |
-| [US774346](../patents/US774346.md) | 1904-11-08 | Yates - Summers, Edgar - Louis A. | Type-Writing Machine |  |
+| [US774346](../patents/US774346.md) | 1904-11-08 | Yates, Edgar; Summers, Louis A | Type-Writing Machine |  |
 | [US775394](../patents/US775394.md) | 1904-11-22 | Cram, Edwin B. | Type-Writing Machine |  |
 | [US777169](../patents/US777169.md) | 1904-12-13 | Woodward, Oscar | Type-Writing Machine |  |
 | [US779188](../patents/US779188.md) | 1905-01-03 | Shepard, Charles H. | Type-Writing Machine |  |
@@ -173,7 +173,7 @@
 | [US885764](../patents/US885764.md) | 1908-04-28 | Labofish, Charles S. | Type-Writing Machine |  |
 | [US886418](../patents/US886418.md) | 1908-05-05 | Schmidt, Wilhelm Armine | Writing Machine |  |
 | [US892724](../patents/US892724.md) | 1908-07-07 | Hewitt, Allin W. | Type-Writing Machine |  |
-| [US893564](../patents/US893564.md) | 1908-07-14 | Briggs - Shepard, Daniel - William H. | Type-Writing Machine |  |
+| [US893564](../patents/US893564.md) | 1908-07-14 | Briggs, Daniel; Shepard, William H | Type-Writing Machine |  |
 | [US895238](../patents/US895238.md) | 1908-08-04 | Brown, Chester W. | Type-Writing Machine |  |
 | [US896502](../patents/US896502.md) | 1908-08-18 | Yaw, Clio B. | Type-Writing Machine |  |
 | [US897272](../patents/US897272.md) | 1908-09-01 | Decker, Adolph F. | Type-Writing Machine |  |

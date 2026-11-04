@@ -1,5 +1,9 @@
 # Downing, Thomas J
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own.
+
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

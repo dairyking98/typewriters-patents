@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "index"
-description: "Chinese (B) (1920): an index typewriter by Commercial Visible Typewriter Co, China. Individual type, 2.500 characters, front strike, ribbon. Sales: not very many. Price when new: $240."
+description: "Chinese (B) (1920): an index typewriter by Commercial Press, China. Individual type, 2.500 characters, front strike, ribbon. Sales: not very many. Price when new: $240."
 year: 1920
-maker: "Commercial Visible Typewriter Co"
+maker: "Commercial Press"
 country: "China"
 index_machine: true
 selection: "index"
@@ -23,7 +23,7 @@ tags: ["machine/index"]
 | | |
 |---|---|
 | Year | 1920 |
-| Maker | [Commercial Visible Typewriter Co](../companies/commercial.md) |
+| Maker | [Commercial Press](../companies/commercial-press.md) |
 | Designer | [Tung, Shu Chen](../people/tung-s.md) |
 | Country | China |
 | Selection | index |
@@ -39,10 +39,6 @@ tags: ["machine/index"]
 ## Patents (0)
 
 None linked yet.
-
-## Same maker
-
-[Commercial Visible 1 (1898)](../machines/commercial-visible-1.md), [Commercial Visible 6 (1902)](../machines/commercial-visible-6.md)
 
 ## Sources
 

@@ -34,12 +34,13 @@ tags: ["machine"]
 | Price when new | 75 marks |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (2)
+## Patents (3)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [US565482](../patents/US565482.md) | 1896 | Mayer, Otto Friedrich | Type-Writing Machine | low | inventor surname = designer; patent 1896, machine 1893; both plate |
-| [US572348](../patents/US572348.md) | 1896 | Mayer, Otto Ferdinand | Type-Writing Machine | low | inventor surname = designer; patent 1896, machine 1893; both plate |
+| [US565482](../patents/US565482.md) | 1896 | Mayer, Otto Friedrich | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1896, machine 1893; both plate |
+| [US572348](../patents/US572348.md) | 1896 | Mayer, Otto Ferdinand | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1896, machine 1893; both plate |
+| [US584480](../patents/US584480.md) | 1897 | Mayer, Otto Ferdinand | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1897, machine 1893; carrier differs (wheel vs plate) |
 
 ## Elsewhere on the web
 

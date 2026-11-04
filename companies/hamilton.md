@@ -1,7 +1,13 @@
 # Hamilton Type-Writer Comp
 
-Name variants: Hamilton Type-Writer Comp; The Hamilton Type Writer Comp
+Name variants: Hamilton Type-Writer Comp; The Hamilton Type Writer Comp; Hamilton Type-Writer Co
 
+
+## Machines (1)
+
+| Machine | Year | Selection | Carrier | Patents linked |
+|---|---|---|---|---|
+| [Hamilton Automatic](../machines/hamilton-automatic.md) | 1888 | full keyboard (one key per character) | typebar | 19 |
 
 ## Inventors
 

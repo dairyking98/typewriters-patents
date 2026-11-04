@@ -1,8 +1,11 @@
 # Fries, Rudolf
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Soundproof casings and sound-damping parts for typewriters (1921-23); accessories only.
+
 ## Assigned to
 
-- [RUDOLF FRIES](../companies/rudolf.md) (7)
 - [RUDOLPH FRIES](../companies/rudolph.md) (1)
 
 ## Patents (8)

@@ -36,7 +36,7 @@ tags: ["machine"]
 | Price when new | $75 |
 | Rarity (Lexikon's scale) | 8-9 |
 
-## Patents (4)
+## Patents (6)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -44,6 +44,8 @@ tags: ["machine"]
 | [US528484](../patents/US528484.md) | 1894 | Oliver, Thomas | Type-Writing Machine | low | inventor = designer; patent 1894, machine 1893 |
 | [US542275](../patents/US542275.md) | 1895 | Oliver, Thomas | Type-Writing Machine | low | inventor = designer; patent 1895, machine 1893 |
 | [US562337](../patents/US562337.md) | 1896 | Oliver, Thomas | Type-Writing Machine | low | inventor = designer; patent 1896, machine 1893 |
+| [US599863](../patents/US599863.md) | 1898 | Oliver, Thomas | Type-Writing Machine | low | inventor = designer; patent 1898, machine 1893; granted well after the machine |
+| [US617350](../patents/US617350.md) | 1899 | Oliver, Thomas | Attachment for Type-Writing Machines | low | inventor = designer; patent 1899, machine 1893; granted well after the machine |
 
 ## Same maker
 

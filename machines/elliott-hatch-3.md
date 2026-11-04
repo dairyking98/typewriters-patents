@@ -12,7 +12,7 @@ strike: "top strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "80"
-patents: 1
+patents: 2
 tags: ["machine"]
 ---
 
@@ -34,12 +34,15 @@ tags: ["machine"]
 | Price when new | 575 to 700 marks |
 | Rarity (Lexikon's scale) | 8 - 9 |
 
-## Patents (4)
+## Patents (7)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [US620125](../patents/US620125.md) | 1899 | Hatch, Walter P; Hillard, Frederic W | Type-Writer | high | inventor = designer; patent 1899, machine 1900; assignee = maker |
 | [US665774](../patents/US665774.md) | 1901 | Elliott, Crawford | Type-Writing Machine | high | inventor = designer; patent 1901, machine 1900; assignee = maker |
 | [US588135](../patents/US588135.md) | 1897 | Elliott, Crawford | Key-Action for Type-Writing Machines | medium | inventor = designer; patent 1897, machine 1900; both typebar |
+| [US440307](../patents/US440307.md) | 1890 | Elliott, George Crawford | Type-Writing Machine | low | inventor = designer (by a middle name); patent 1890, machine 1900 |
+| [US573081](../patents/US573081.md) | 1896 | Elliott, George Crawford | Type-Writing Machine | low | inventor = designer (by a middle name); patent 1896, machine 1900 |
 | [US583675](../patents/US583675.md) | 1897 | Elliott, Crawford | Key-Action for Type-Writing Machines | low | inventor = designer; patent 1897, machine 1900 |
 | [US615017](../patents/US615017.md) | 1898 | Elliott, Crawford | Type-Writing Machine | low | inventor = designer; patent 1898, machine 1900 |
 

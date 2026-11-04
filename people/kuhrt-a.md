@@ -1,6 +1,6 @@
 # Kührt, Amo
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Reliable](../machines/reliable.md) (1921)
 

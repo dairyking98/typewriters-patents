@@ -2,15 +2,16 @@
 
 ## Assigned to
 
-- [Royal Typewriter Comp](../companies/royal.md) (19)
+- [Royal Typewriter Comp](../companies/royal.md) (21)
 - [Underwood Typewriter Comp](../companies/underwood.md) (15)
-- [Century Machine Comp](../companies/century.md) (1)
+- [Century Machine Comp](../companies/century.md) (2)
 - [Williams Typewriter Comp](../companies/williams.md) (1)
 
-## Patents (38)
+## Patents (41)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
+| [US637340](../patents/US637340.md) | 1899-11-21 | Type for Type-Writing Machines | individual type | 0.0 |
 | [US637347](../patents/US637347.md) | 1899-11-21 | Ribbon-Feed Mechanism |  | -0.3 |
 | [US649669](../patents/US649669.md) | 1900-05-15 | Cleaning Attachment for Type-Writing Machines |  | -20.0 |
 | [US738927](../patents/US738927.md) | 1903-09-15 | Margin Paper-Guide for Type-Writing Machines |  | 0.0 |
@@ -29,6 +30,7 @@
 | [US779436](../patents/US779436.md) | 1905-01-10 | Type-Bar Bearing for Type-Writers | typebar | -1.1 |
 | [US784585](../patents/US784585.md) | 1905-03-14 | Carriage-Return Mechanism for Type-Writers or the Like |  | -1.3 |
 | [US800754](../patents/US800754.md) | 1905-10-03 | Writing-Machine |  | -11.6 |
+| [US831511](../patents/US831511.md) | 1906-09-18 | Writing-Machine | typebar | -13.2 |
 | [US839503](../patents/US839503.md) | 1906-12-25 | Type-Writing Machine |  | -18.9 |
 | [US918354](../patents/US918354.md) | 1909-04-13 | Writing Machine |  | 0.0 |
 | [US932307](../patents/US932307.md) | 1909-08-24 | Type-Writing Machine |  | 0.0 |
@@ -41,6 +43,7 @@
 | [US1058688](../patents/US1058688.md) | 1913-04-08 | Type-Bar Guide for Type-Writing Machines | typebar | 0.0 |
 | [US1072148](../patents/US1072148.md) | 1913-09-02 | Ribbon Mechanism for Type-Writing Machines |  | 1.3 |
 | [US1072149](../patents/US1072149.md) | 1913-09-02 | Spring-Barrel Mechanism for Type-Writing Machines |  | 0.0 |
+| [US1084547](../patents/US1084547.md) | 1914-01-13 | Type-Writing Machine | typebar | -0.7 |
 | [US1084656](../patents/US1084656.md) | 1914-01-20 | Ribbon-Mechanism for Type-Writing Machines |  | 0.0 |
 | [US1088790](../patents/US1088790.md) | 1914-03-03 | Ribbon-Mechanism for Type-Writing Machines |  | 1.1 |
 | [US1092380](../patents/US1092380.md) | 1914-04-07 | Type-Writing Machine |  | 0.0 |

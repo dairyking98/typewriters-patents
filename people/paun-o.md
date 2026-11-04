@@ -1,9 +1,5 @@
 # Paun, Otto
 
-## Assigned to
-
-- [OTTO PAUN](../companies/paun.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

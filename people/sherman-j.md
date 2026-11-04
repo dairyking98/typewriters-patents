@@ -1,10 +1,5 @@
 # Sherman, John Q
 
-## Assigned to
-
-- [JOHN Q SHERMAN](../companies/sherman.md) (1)
-- [JOHN QUIRK SHERMAN](../companies/quirk.md) (1)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

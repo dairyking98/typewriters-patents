@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [BRUNO WOJCIECHOWSKI; NAT BUEROBEDARFSGESELLSCHAFT M](../companies/bruno.md) (1)
+- [BRUNO WOJCIECHOWSKI; NAT BUEROBEDARFSGESELLSCHAFT M](../companies/bruno-wojciechowski.md) (1)
 
 ## Patents (1)
 

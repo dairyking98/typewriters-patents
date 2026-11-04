@@ -1,6 +1,6 @@
 # Mill, Henry
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Mill Henry](../machines/mill-henry.md) (?)
 

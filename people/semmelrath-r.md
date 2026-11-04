@@ -1,9 +1,5 @@
 # Semmelrath, Robert
 
-## Assigned to
-
-- [ROBERT SEMMELRATH](../companies/semmelrath.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

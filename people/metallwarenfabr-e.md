@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [EDUARD BERNEBURG](../companies/eduard.md) (1)
+- [EDUARD WALTHER METALLWARENFABR](../companies/eduard-walther.md) (1)
 
 ## Patents (1)
 

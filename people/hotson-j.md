@@ -1,5 +1,9 @@
 # Hotson, John H
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Thumb shift-bar and key-shape keyboard patents (1903-1915); keyboard improvements.
+
 ## Assigned to
 
 - [Typewriter Speed Key Comp](../companies/speed.md) (2)

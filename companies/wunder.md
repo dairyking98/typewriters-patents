@@ -5,4 +5,4 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Kneist](../machines/kneist.md) | 1893 | single key | type plate | 2 |
+| [Kneist](../machines/kneist.md) | 1893 | single key | type plate | 3 |

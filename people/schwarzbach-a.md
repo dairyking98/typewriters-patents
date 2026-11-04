@@ -1,9 +1,5 @@
 # Schwarzbach, Alfred
 
-## Assigned to
-
-- [ALFRED WALLENSTEIN](../companies/alfred.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

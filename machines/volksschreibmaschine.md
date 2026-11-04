@@ -23,7 +23,7 @@ tags: ["machine/index"]
 | | |
 |---|---|
 | Year | 1898 |
-| Maker | [Friedr. Rehmann](../companies/rehmann.md) |
+| Maker | Friedr. Rehmann |
 | Designer | [Beyer](../people/beyer.md), [Markworth](../people/markworth.md) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | index |

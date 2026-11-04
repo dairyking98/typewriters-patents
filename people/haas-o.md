@@ -1,12 +1,8 @@
 # Haas, Otto
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Patria](../machines/patria.md) (1936)
-
-## Assigned to
-
-- [OTTO HAAS](../companies/haas.md) (3)
 
 ## Patents (3)
 

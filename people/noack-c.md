@@ -1,6 +1,6 @@
 # Noack, Charles ©
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Hammond Folding](../machines/hammond-folding.md) (1921)
 

@@ -1,9 +1,5 @@
 # Zuckrigl, Max
 
-## Assigned to
-
-- [Max Zuckrigl](../companies/zuckrigl.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

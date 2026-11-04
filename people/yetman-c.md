@@ -1,6 +1,6 @@
 # Yetman, Charles E
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Yetman](../machines/yetman.md) (1896)
 

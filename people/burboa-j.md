@@ -1,8 +1,8 @@
 # Burboa, Juan G. Holguin
 
-## Assigned to
+## Machine
 
-- [JUAN GUALBERTO HOLGUIN BURBOA](../companies/juan.md) (1)
+No machine of theirs has been found yet.
 
 ## Patents (3)
 

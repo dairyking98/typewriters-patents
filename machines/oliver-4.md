@@ -12,7 +12,7 @@ strike: "top strike"
 inking: "ribbon"
 shift: "double shift"
 characters: "84"
-patents: 3
+patents: 4
 tags: ["machine"]
 ---
 
@@ -36,13 +36,14 @@ tags: ["machine"]
 | Price when new | 440 marks |
 | Rarity (Lexikon's scale) | 5-6 |
 
-## Patents (10)
+## Patents (11)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US693057](../patents/US693057.md) | 1902 | Oliver, Thomas | Paper-Guide for Type-Writing Machines | high | inventor = designer; patent 1902, machine 1904; assignee = maker |
 | [US799490](../patents/US799490.md) | 1905 | Oliver, Thomas | Tabulating Attachment for Type-Writing Machines | high | inventor = designer; patent 1905, machine 1904; assignee = maker |
 | [US895671](../patents/US895671.md) | 1908 | Oliver, Thomas | Ribbon-Throw Mechanism for Type-Writing Machines | high | inventor = designer; patent 1908, machine 1904; assignee = maker |
+| [US922027](../patents/US922027.md) | 1909 | Oliver, Thomas | Type-Writing Machine | high | inventor = designer; patent 1909, machine 1904; granted well after the machine; assignee = maker |
 | [US450107](../patents/US450107.md) | 1891 | Oliver, Thomas | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1904; carrier differs (sphere vs plate) |
 | [US528484](../patents/US528484.md) | 1894 | Oliver, Thomas | Type-Writing Machine | low | inventor = designer; patent 1894, machine 1904 |
 | [US542275](../patents/US542275.md) | 1895 | Oliver, Thomas | Type-Writing Machine | low | inventor = designer; patent 1895, machine 1904 |

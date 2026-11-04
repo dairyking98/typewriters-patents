@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1884 |
 | Maker | wahrscheinlich nicht fabriziert |
-| Designer | [Daw, T. G](../people/daw-t.md) |
+| Designer | [Daw, Thomas George](../people/daw-t.md) |
 | Country | [England](../countries/england.md) |
 | Selection | Ideal (DHIATENSOR) keyboard |
 | Type carrier | typebar |

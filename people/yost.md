@@ -1,6 +1,6 @@
 # Yost
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Caligraph 1](../machines/caligraph-1.md) (1880)
 - [Caligraph 2](../machines/caligraph-2.md) (1882)

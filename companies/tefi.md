@@ -9,4 +9,4 @@
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
-| [DE894463](../patents/DE894463.md) | 1950-04-06 | G, Tefi Appbau Daniel K | Cassetted sound tape with mechanically scannable sound writing |  |
+| [DE894463](../patents/DE894463.md) | 1950-04-06 |  | Cassetted sound tape with mechanically scannable sound writing |  |

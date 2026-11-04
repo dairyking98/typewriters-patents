@@ -1,9 +1,5 @@
 # Gronemann, Albert
 
-## Assigned to
-
-- [ALBERT GRONEMANN](../companies/gronemann.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

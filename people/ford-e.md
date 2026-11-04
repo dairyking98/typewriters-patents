@@ -1,8 +1,8 @@
 # Ford, Eugene A
 
-## Assigned to
+## Machines designed
 
-- [George Holl](../companies/holl.md) (1)
+- [Ford](../machines/ford.md) (1895)
 
 ## Patents (4)
 

@@ -33,12 +33,13 @@ tags: ["machine"]
 | Sales | extremely few |
 | Price when new | $20 |
 
-## Patents (4)
+## Patents (5)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US363452](../patents/US363452.md) | 1887 | Donnelly, Alex G. | Type-Writing Machine | low | inventor = designer; patent 1887, machine 1887 |
 | [US365370](../patents/US365370.md) | 1887 | Donnelly, Alexander G. | Type-Writing Machine | low | inventor = designer; patent 1887, machine 1887 |
+| [US365371](../patents/US365371.md) | 1887 | Donnelly, Alexander G; Ayer | Type-Writing Machine | low | inventor = designer; patent 1887, machine 1887 |
 | [US365372](../patents/US365372.md) | 1887 | Donnelly, Alexander G. | Type-Writing Machine | low | inventor = designer; patent 1887, machine 1887 |
 | [US365373](../patents/US365373.md) | 1887 | Donnelly, Alexander G. | Type-Writing Machine | low | inventor = designer; patent 1887, machine 1887 |
 

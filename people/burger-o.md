@@ -1,9 +1,5 @@
 # Burger, Oskar
 
-## Assigned to
-
-- [OSKAR BURGER](../companies/burger.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

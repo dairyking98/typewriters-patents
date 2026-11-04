@@ -31,10 +31,11 @@ tags: ["machine"]
 | Sales | not sold |
 | Price when new | none listed |
 
-## Patents (1)
+## Patents (2)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
+| [US335972](../patents/US335972.md) | 1886 | Slocum, William H. | Type-Writing Machine | medium | inventor = designer; patent 1886, machine 1879; granted well after the machine; both typebar |
 | [US215251](../patents/US215251.md) | 1879 | Slocum, William A. | Type Writing Machine | low | inventor = designer; patent 1879, machine 1879; carrier differs (wheel vs typebar) |
 
 ## Sources

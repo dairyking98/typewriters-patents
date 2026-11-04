@@ -3,7 +3,6 @@
 ## Assigned to
 
 - [Underwood Typewriter Comp](../companies/underwood.md) (2)
-- [JOHN ASHLAND WHERRY](../companies/ashland.md) (1)
 
 ## Patents (3)
 

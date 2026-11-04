@@ -1,6 +1,6 @@
 # Brooks, Byron A
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Brooks](../machines/brooks.md) (1887)
 - [Crown Index 1](../machines/crown-index-1.md) (1888)

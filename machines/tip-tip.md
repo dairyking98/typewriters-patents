@@ -23,7 +23,7 @@ tags: ["machine/index"]
 | | |
 |---|---|
 | Year | 1936 |
-| Maker | [Franz Hübl](../companies/hubl.md) |
+| Maker | Franz Hübl |
 | Designer | [Hübl, Franz](../people/hubl-f.md) |
 | Country | Czechoslovakia |
 | Selection | index |

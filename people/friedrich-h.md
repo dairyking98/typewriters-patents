@@ -1,9 +1,5 @@
 # Friedrich, Heinrich
 
-## Assigned to
-
-- [HEINRICH FRIEDRICH](../companies/heinrich.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

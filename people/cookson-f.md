@@ -1,6 +1,6 @@
 # Cookson, Frederick Nesfield
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Cookson](../machines/cookson.md) (1885)
 

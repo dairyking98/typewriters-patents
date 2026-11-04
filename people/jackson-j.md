@@ -1,6 +1,6 @@
 # Jackson, Joseph H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Jackson](../machines/jackson.md) (1898)
 

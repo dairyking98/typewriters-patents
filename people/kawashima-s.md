@@ -1,5 +1,9 @@
 # Kawashima, Saichirō
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Assigned to
 
 - [Sakurai Hyōgorō](../companies/sakurai.md) (1)

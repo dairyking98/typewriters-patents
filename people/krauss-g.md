@@ -1,9 +1,5 @@
 # Krauss, Georg
 
-## Assigned to
-
-- [GEORG KRAUSS; GERHARD DIECKMANN; JOSEPH HONINGS; PAUL ZANDER DIPL ING](../companies/krauss.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

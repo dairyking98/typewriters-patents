@@ -36,7 +36,7 @@ tags: ["machine"]
 | Price when new | about $50 |
 | Rarity (Lexikon's scale) | 8-9 |
 
-## Patents (8)
+## Patents (9)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -48,6 +48,7 @@ tags: ["machine"]
 | [US833971](../patents/US833971.md) | 1906 | Paulson, Charles J. | Escapement Mechanism for Type-Writers | low | inventor = designer; patent 1906, machine 1912 |
 | [US861314](../patents/US861314.md) | 1907 | Paulson, Charles J. | Type-Writer Carriage Mechanism | low | inventor = designer; patent 1907, machine 1912; carrier differs (typebar vs plate) |
 | [US872447](../patents/US872447.md) | 1907 | Paulson, Charles J. | Ribbon-Shift for Type-Writers | low | inventor = designer; patent 1907, machine 1912 |
+| [US1150382](../patents/US1150382.md) | 1915 | Paulson, Charles J; Simpson, James E | Type-Writing Machine | low | inventor = designer; patent 1915, machine 1912; carrier differs (wheel vs plate) |
 
 ## Same maker
 

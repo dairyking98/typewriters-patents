@@ -1,6 +1,6 @@
 # Dennis, Adolphus S
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Duplex 1](../machines/duplex-1.md) (1892)
 - [Duplex 2](../machines/duplex-2.md) (1895)
@@ -9,7 +9,7 @@
 
 - [Underwood Typewriter Comp](../companies/underwood.md) (5)
 - [Dennis Duplex Writing Machines Comp](../companies/dennis.md) (2)
-- [Firm of  Peter Weil & Co](../companies/firm.md) (1)
+- [Bates Manufacturing Comp](../companies/bates.md) (1)
 
 ## Patents (10)
 

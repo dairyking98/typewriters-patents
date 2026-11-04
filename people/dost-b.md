@@ -1,6 +1,6 @@
 # Dost, B
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Kappel 1](../machines/kappel-1.md) (1913)
 - [Kappel 2](../machines/kappel-2.md) (1921)

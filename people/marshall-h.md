@@ -1,5 +1,11 @@
 # Marshall, Holmes
 
+## Machine
+
+An engineer whose patents went into another maker's machines. Cleveland and New York inventor of combined typewriter-and-adding machines from 1897; patents passed to National Addograph, Addograph, then Underwood Computing Machine Co and Remington Accounting Machine Co.
+
+Sources: [rechnerlexikon](https://rechnerlexikon.de/artikel/Patent:US654992) · [rechnerlexikon](https://rechnerlexikon.de/artikel/Patent:US1285297)
+
 ## Assigned to
 
 - [National Addograph Comp](../companies/national-addograph.md) (2)

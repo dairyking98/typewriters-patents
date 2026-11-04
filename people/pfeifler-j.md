@@ -1,9 +1,5 @@
 # Pfeifler, John William
 
-## Assigned to
-
-- [John Bartram Pickett](../companies/bartram.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

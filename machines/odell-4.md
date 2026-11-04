@@ -36,13 +36,14 @@ tags: ["machine"]
 | Price when new | $6.50/$5 |
 | Rarity (Lexikon's scale) | 5 |
 
-## Patents (3)
+## Patents (4)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US457840](../patents/US457840.md) | 1891 | Odell, Levi J. | Type-Writing Machine | high | inventor = designer; patent 1891, machine 1904; assignee = maker; both typebar |
 | [US399205](../patents/US399205.md) | 1889 | Odell, Levi J. | Type-Writing Machine | medium | inventor = designer; patent 1889, machine 1904; both typebar |
 | [US437791](../patents/US437791.md) | 1890 | Odell, Levi J. | Type-Writing Machine | medium | inventor = designer; patent 1890, machine 1904; both typebar |
+| [US932167](../patents/US932167.md) | 1909 | Odell, Levi J. | Type-Writer | medium | inventor = designer; patent 1909, machine 1904; granted well after the machine; both typebar |
 
 ## Same maker
 

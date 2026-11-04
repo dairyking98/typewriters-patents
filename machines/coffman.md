@@ -24,7 +24,7 @@ tags: ["machine/index"]
 |---|---|
 | Year | 1902 |
 | Maker | [Sears](../companies/sears.md) |
-| Designer | [Coffman, Dr.G. W](../people/coffman-d.md) |
+| Designer | [Coffman, George W](../people/coffman-g.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | index |
 | Type carrier | type band |
@@ -36,9 +36,12 @@ tags: ["machine/index"]
 | Price when new | $3.99/5 s |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (0)
+## Patents (2)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US702706](../patents/US702706.md) | 1902 | Coffman, George W. | Type-Writing Machine | low | inventor = designer; patent 1902, machine 1902; carrier differs (plate vs band) |
+| [US810468](../patents/US810468.md) | 1906 | Coffman, George Williamson | Marking-Machine | low | inventor = designer; patent 1906, machine 1902 |
 
 ## Elsewhere on the web
 

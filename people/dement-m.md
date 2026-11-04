@@ -1,6 +1,12 @@
 # Dement, Merritt H
 
-## Patents (6)
+## Machine
+
+No machine built to these patents is known.
+
+Sources: [Google Patents](https://patents.google.com/patent/US302654) · [oz.Typewriter](https://oztypewriter.blogspot.com.es/2011/07/on-this-day-in-typewriter-history-xlix.html)
+
+## Patents (7)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -10,3 +16,4 @@
 | [US301487](../patents/US301487.md) | 1884-07-08 | Type Writing Machine |  | -1.1 |
 | [US301488](../patents/US301488.md) | 1884-07-08 | Type Writing Machine |  | 0.5 |
 | [US302654](../patents/US302654.md) | 1884-07-29 | Type Writing Machine |  | -0.6 |
+| [US307445](../patents/US307445.md) | 1884-11-04 | Type Writing Machine |  | -2.0 |

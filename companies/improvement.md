@@ -7,8 +7,8 @@ Name variants: The Typewriter Improvement Comp; Typewriter Improvement Co; The T
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [World 1](../machines/world-1.md) | 1886 | index | type plate | 1 |
-| [World 2](../machines/world-2.md) | 1890 | index | type plate | 2 |
+| [World 1](../machines/world-1.md) | 1886 | index | type plate | 3 |
+| [World 2](../machines/world-2.md) | 1890 | index | type plate | 3 |
 
 ## Inventors
 

@@ -1,6 +1,6 @@
 # Kersting, Erich
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [G & O](../machines/g-o.md) (1939)
 

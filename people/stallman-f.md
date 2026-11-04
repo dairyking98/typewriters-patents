@@ -1,5 +1,9 @@
 # Stallman, Ferdinand G
 
+## Machines designed
+
+- [Stallman](../machines/stallman.md) (1923)
+
 ## Patents (4)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,6 +1,6 @@
 # Dart, L
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Dart](../machines/dart.md) (1899)
 

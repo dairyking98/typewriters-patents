@@ -3,7 +3,7 @@
 
 ## Inventors
 
-[Morteza, Vaziri -](../people/morteza-v.md) (1)
+[Morteza, Vaziri](../people/morteza-v.md) (1)
 
 ## Patents assigned (1)
 

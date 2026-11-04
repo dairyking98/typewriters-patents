@@ -1,5 +1,9 @@
 # McCool, William A
 
+## Machines designed
+
+- [Mc Cool](../machines/mc-cool.md) (1903)
+
 ## Assigned to
 
 - [Acme-Keystone Manufacturing Comp](../companies/acme.md) (3)

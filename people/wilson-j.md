@@ -1,5 +1,9 @@
 # Wilson, James E
 
+## Machines designed
+
+- [Wilson Type-Writer](../machines/wilson-type-writer.md) (1892)
+
 ## Assigned to
 
 - [Liberty Mfg. Co](../companies/liberty.md) (1)

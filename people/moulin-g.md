@@ -1,6 +1,6 @@
 # Moulin, Georges
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Dactygam](../machines/dactygam.md) (1920)
 

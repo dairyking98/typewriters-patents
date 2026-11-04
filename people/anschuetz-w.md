@@ -1,9 +1,5 @@
 # Anschuetz, Wilhelm
 
-## Assigned to
-
-- [WILHELM ANSCHUETZ](../companies/anschuetz.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

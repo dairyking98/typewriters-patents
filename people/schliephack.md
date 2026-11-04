@@ -1,6 +1,6 @@
 # Schliephack
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Dea 1](../machines/dea-1.md) (1908)
 - [Dea 2](../machines/dea-2.md) (1909)

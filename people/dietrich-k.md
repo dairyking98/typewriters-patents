@@ -1,13 +1,9 @@
 # Dietrich, Karl
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Karli 1 Einreihig](../machines/karli-1-einreihig.md) (1927)
 - [Karli 2 Zweireihig](../machines/karli-2-zweireihig.md) (1928)
-
-## Assigned to
-
-- [Karl Dietrich](../companies/dietrich.md) (3)
 
 ## Patents (3)
 

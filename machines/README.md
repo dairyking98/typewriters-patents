@@ -1,4 +1,4 @@
-# Machines (1,045)
+# Machines (1,057)
 
 Every machine, oldest first, with the country it was made in ([by country](../countries/README.md)).
 
@@ -32,6 +32,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Livermore](livermore.md) | 1863 |  |  |  |  |
 | [Pratt](pratt.md) | 1863 | nicht fabrikmäßig hergestellt | USA | type plate |  |
 | [Mitterhofer](mitterhofer.md) | 1864 | nicht fabrikmäßig hergestellt | Austria | typebar |  |
+| [Halstead](halstead.md) | 1865 |  | USA | typebar |  |
 | [House](house.md) | 1865 | nicht fabrikmäßig hergestellt | USA |  |  |
 | [Malling Hansen](malling-hansen-2.md) | 1867 | Jürgens Mekaniske Etablissement | Denmark | type rods |  |
 | [Malling Hansen](malling-hansen.md) | 1867 | Jürgens Mekaniske Etablissement | Denmark | type rods |  |
@@ -74,8 +75,9 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [La Parisienne](la-parisienne.md) | 1886 | Emest Enjalbert | France | type band | yes |
 | [Remington 5](remington-5.md) | 1886 | Wyckoff | USA | typebar |  |
 | [World 1](world-1.md) | 1886 | Typewriter Improvement Comp | USA | type plate | yes |
+| [Axial](axial.md) | 1887 | Axial Type Writer Company | USA | type wheel | yes |
 | [Bar-Lock 1](bar-lock-1.md) | 1887 | Columbia Typewriter Mfg. Co | USA | typebar |  |
-| [Brooks](brooks.md) | 1887 | United States Wireless Printing Telegraph Comp | USA | typebar |  |
+| [Brooks](brooks.md) | 1887 | United Typewriter & Supplies Co | USA | typebar |  |
 | [Cash](cash.md) | 1887 | Typograph Comp | USA | typebar |  |
 | [Crown (Rund)](crown-rund.md) | 1887 | Crown Typewriter Mfg. Co | USA | typebar |  |
 | [Hall 2](hall-2.md) | 1887 | Hall Type Writer Co | USA | type plate |  |
@@ -88,6 +90,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Boston](boston.md) | 1888 | Boston Type Writer Company | USA | type wheel |  |
 | [Crown Index 1](crown-index-1.md) | 1888 | National Meter Co | USA | type wheel | yes |
 | [Fitch 2 A](fitch-2-a.md) | 1888 | Brady Manufactoring Co | USA | typebar |  |
+| [Hamilton Automatic](hamilton-automatic.md) | 1888 | Hamilton Type-Writer Comp | USA | typebar |  |
 | [Kosmopolit](kosmopolit.md) | 1888 | Guhl & Harbeck | Germany | type plate |  |
 | [Odell 1 A (Rund)](odell-1-a-rund.md) | 1888 | Odell Typewriter Co | USA | type bar (straight) |  |
 | [Odell 1 B](odell-1-b.md) | 1888 | Odell Typewriter Co | USA | type bar (straight) |  |
@@ -100,13 +103,14 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Waverley](waverley.md) | 1889 | Waverley Typewriter Co. Lid | England | typebar |  |
 | [Yost 1](yost-1.md) | 1889 | Yost Writing Machine Comp | USA | typebar |  |
 | [Yost 2](yost-2.md) | 1889 | Yost Writing Machine Comp | USA | typebar |  |
+| [Alexis](alexis.md) | 1890 | Alexis Manufacturing Co | USA | type plate | yes |
 | [American Standard](american-standard.md) | 1890 | wahrscheinlich nicht fabriziert | USA | typebar |  |
 | [Burns](burns.md) | 1890 | Bums Typewriter Co | USA | typebar |  |
 | [Caligraph 3](caligraph-3.md) | 1890 | American Writing Machine Comp | USA | typebar |  |
 | [Dollar Typewriter](dollar-typewriter.md) | 1890 | R.Ingersoll & Bros | USA | type wheel | yes |
 | [English](english.md) | 1890 | English Typewriter Co. Ltd | England | typebar |  |
 | [Essex 1, 2](essex-1-2.md) | 1890 | Essex Typewriter Comp | USA | type segment |  |
-| [Gardner](gardner.md) | 1890 | KARL LIPP | England, Germany, France | type cylinder |  |
+| [Gardner](gardner.md) | 1890 | Schreibm.fabrik Karl Lipp | England, Germany, France | type cylinder |  |
 | [Gilman](gilman.md) | 1890 | Gilman Typewniter Co | USA | type wheel |  |
 | [Hammond 1B Univers.](hammond-1b-univers.md) | 1890 |  | USA | type shuttle |  |
 | [Lasar](lasar.md) | 1890 | Lasar Typewris= Co | USA | typebar |  |
@@ -122,7 +126,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Franklin 1, 2](franklin-1-2.md) | 1891 | Franklin Typewriter Co | USA | typebar |  |
 | [Hammond 1B Ideal](hammond-1b-ideal.md) | 1891 | Hammond Typewriter Comp | USA | type shuttle |  |
 | [Odell 2](odell-2.md) | 1891 | Odell Typewriter Co | USA | type bar (straight) |  |
-| [Peoples](peoples.md) | 1891 | Garvin Machine Comp | USA | type wheel |  |
+| [Peoples](peoples.md) | 1891 | Garvin Machine Co | USA | type wheel |  |
 | [Rapid 2 (Dreireihig)](rapid-2-dreireihig.md) | 1891 | Mead | USA | push-rod typebars |  |
 | [Smith, F. W.](smith-f-w.md) | 1891 | nicht fabrikmäßig hergestellt | England | type disc | yes |
 | [Williams 1 C](williams-1-c.md) | 1891 | Williams Typewriter Comp | USA | typebar |  |
@@ -143,6 +147,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Pneumatic (B)](pneumatic-b.md) | 1892 | Pneumatic Typewriter Co | England | push-rod typebars |  |
 | [Salter 5](salter-5.md) | 1892 | George Salter & Co | England | typebar |  |
 | [Simplex Type Writer](simplex-type-writer.md) | 1892 | Simplex Typewr. Co | USA | type disc | yes |
+| [Wilson Type-Writer](wilson-type-writer.md) | 1892 |  | USA | type wheel | yes |
 | [American Index](american-index.md) | 1893 | American Typewriter Co | USA | type ring | yes |
 | [Bar-Lock 4, 5](bar-lock-4-5.md) | 1893 | Columbia Typewniter Mfg. Co | USA | typebar |  |
 | [Blickensderfer 5 (A)](blickensderfer-5-a.md) | 1893 | Blickensderfer Manufacturing Comp | USA | type wheel |  |
@@ -151,11 +156,13 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Kneist](kneist.md) | 1893 | Wunder & Kneist Hannover | Germany | type plate |  |
 | [Maskelyne 1, 2](maskelyne-1-2.md) | 1893 | Maskelyne Typewriter Mfg. Co | England | typebar |  |
 | [Oliver 1](oliver-1.md) | 1893 | Oliver Typewriter Comp | USA | type bow |  |
-| [Crary](crary.md) | 1894 | Garvin Machine Comp | USA | typebar |  |
+| [Crary](crary.md) | 1894 | Garvin Machine Co | USA | typebar |  |
 | [Crown Index 2](crown-index-2.md) | 1894 | National Meter Co | USA | type wheel | yes |
+| [Edison Mimeograph](edison-mimeograph.md) | 1894 | A. B. Dick Comp | USA |  | yes |
 | [Edland 2](edland-2.md) | 1894 | Liberty Mfg. Co | USA | type disc | yes |
 | [Fisher 1](fisher-1.md) | 1894 | Fisher Book Typewriter Comp | USA | typebar |  |
 | [Hartford 1](hartford-1.md) | 1894 | Hartford Typewriter Comp | USA | typebar |  |
+| [Kleidograph](kleidograph.md) | 1894 | Garvin Machine Co | USA |  |  |
 | [Larson](larson.md) | 1894 | nicht fabrikmäßig hergestellt | USA | type wheel | yes |
 | [Mahron](mahron.md) | 1894 | nicht fabrikmäßig hergestellt | Germany | type cylinder |  |
 | [Odell 3](odell-3.md) | 1894 | Odell Typewriter Co | USA | type bar (straight) |  |
@@ -167,6 +174,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Caligraph 4](caligraph-4.md) | 1895 | American Writing Machine Comp | USA | typebar |  |
 | [Duplex 2](duplex-2.md) | 1895 | Duplex Typewriter Comp | USA | typebar |  |
 | [Excelsior Script](excelsior-script.md) | 1895 | Excelsior Script and Typewniting Co | USA | typebar |  |
+| [Ford](ford.md) | 1895 | Ford Typewriter Co | USA | typebar |  |
 | [Fox 1](fox-1.md) | 1895 | Fox Machine Comp | USA | typebar |  |
 | [Graphic 1, 2](graphic-1-2.md) | 1895 | C. F. Kindermann & Co | Germany | type plate |  |
 | [Hammond 2 Ideal](hammond-2-ideal.md) | 1895 | Hammond Typewriter Comp | USA | type shuttle |  |
@@ -223,9 +231,9 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Elliott & Hatch 2](elliott-hatch-2.md) | 1898 | Elliott-Fisher Comp | USA | typebar |  |
 | [Eureka](eureka-3.md) | 1898 | Nähmasch.fabrik H. Kochendörfer | Germany | type plate |  |
 | [Fox 2, 3](fox-2-3.md) | 1898 | Fox Machine Comp | USA | typebar |  |
-| [Germania 2](germania-2.md) | 1898 | SCHREIBMASCHINENFABRIK AUGSBUR | Germany | typebar |  |
-| [Germania 3](germania-3.md) | 1898 | SCHREIBMASCHINENFABRIK AUGSBUR | Germany | typebar |  |
-| [Germania 5](germania-5.md) | 1898 | SCHREIBMASCHINENFABRIK AUGSBUR | Germany | typebar |  |
+| [Germania 2](germania-2.md) | 1898 | Schreibmaschinenfabrik Sundern (Germania) | Germany | typebar |  |
+| [Germania 3](germania-3.md) | 1898 | Schreibmaschinenfabrik Sundern (Germania) | Germany | typebar |  |
+| [Germania 5](germania-5.md) | 1898 | Schreibmaschinenfabrik Sundern (Germania) | Germany | typebar |  |
 | [Hazen](hazen.md) | 1898 | nicht fabrikmäßig hergestellt | USA | type wheel |  |
 | [Jackson](jackson.md) | 1898 | Jackson Typewriter Comp | USA | typebar |  |
 | [Manhattan A](manhattan-a.md) | 1898 | Manhattan Typewriter Comp | USA | typebar |  |
@@ -250,7 +258,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Century Typenhebel](century-typenhebel.md) | 1900 | Century Machine Comp | USA | typebar |  |
 | [Dactyle](dactyle.md) | 1900 | Blickensderfer Manufacturing Comp | USA, France | type wheel |  |
 | [Deutsche Imperial](deutsche-imperial.md) | 1900 |  |  |  |  |
-| [Electric Germania](electric-germania.md) | 1900 | SCHREIBMASCHINENFABRIK AUGSBUR | Germany | typebar |  |
+| [Electric Germania](electric-germania.md) | 1900 | Schreibmaschinenfabrik Sundern (Germania) | Germany | typebar |  |
 | [Elliott & Hatch 3](elliott-hatch-3.md) | 1900 | Elliott-Fisher Comp | USA | typebar |  |
 | [Germania visible](germania-visible.md) | 1900 |  |  |  |  |
 | [Ideal A1 / 1](ideal-a1-1.md) | 1900 | VORM SEIDEL & NAUMANN AG | Germany | typebar (front strike, visible) |  |
@@ -301,7 +309,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Bar-Lock Columbia](bar-lock-columbia.md) | 1903 | Columbia Typewriter Mfg. Co | USA | typebar |  |
 | [Bennington](bennington.md) | 1903 | Bennington Typewriter Co | USA | typebar |  |
 | [Elliott-Fisher 1](elliott-fisher-1.md) | 1903 | Elliott-Fisher Comp | USA | typebar |  |
-| [Kanzler 1](kanzler-1.md) | 1903 | Dt.-Am. Masch.- fabrik vorm. G. Krebs | Germany | typebar (thrust-swing) |  |
+| [Kanzler 1](kanzler-1.md) | 1903 | Dt. Schreibmaschinen GmbH | Germany | typebar (thrust-swing) |  |
 | [Mc Cool](mc-cool.md) | 1903 | Acme-Keystone Manufacturing Comp | USA | type wheel |  |
 | [Model 1 (original)](model-1-original.md) | 1903 | Bernh. Stoewer A.G | Germany | typebar |  |
 | [Moya Visible 1](moya-visible-1.md) | 1903 | Moya Typewniter Co | England | type cylinder |  |
@@ -315,7 +323,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Franklin 9, 10](franklin-9-10.md) | 1904 | Franklin Typewriter Co | USA | typebar |  |
 | [Frister & Rossmann](frister-rossmann.md) | 1904 | A.G. vorm. Fris & Rossmann | Germany | typebar |  |
 | [Ideal Polyglott 1](ideal-polyglott-1.md) | 1904 | VORM SEIDEL & NAUMANN AG | Germany | typebar |  |
-| [Kanzler 2](kanzler-2.md) | 1904 | Dt.-Am. Masch.- fabrik vorm. G. Krebs | Germany | typebar (thrust-swing) |  |
+| [Kanzler 2](kanzler-2.md) | 1904 | Dt. Schreibmaschinen GmbH | Germany | typebar (thrust-swing) |  |
 | [L. C. Smith 2](l-c-smith-2.md) | 1904 | L. C. Smith and Bros. Typewriter Comp | USA | typebar |  |
 | [Mignon 2](mignon-2.md) | 1904 | AEG (Allgemeine Elektricitäts-Gesellschaft) and its typewriter companies | Germany | type cylinder | yes |
 | [Monarch 1](monarch-1.md) | 1904 | Monarch Typewriter Comp | USA | typebar |  |
@@ -350,19 +358,20 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Model 3](model-3.md) | 1906 | Bernh. Stoewer A.G | Germany | typebar |  |
 | [Monarch 3, 4](monarch-3-4.md) | 1906 | Monarch Typewriter Comp | USA | typebar |  |
 | [Moya Visible 2](moya-visible-2.md) | 1906 | Moya Typewniter Co | England | type cylinder |  |
-| [Phönix 1](phonix-1.md) | 1906 | Maschinenfabrik G.F. Grosser | Germany | type wheel |  |
+| [Phönix 1](phonix-1.md) | 1906 | Maschinenfabrik Merkur GmbH | Germany | type wheel |  |
 | [Polygraph 3](polygraph-3.md) | 1906 | PolyphonMusikwerke | Germany | typebar |  |
 | [Postal 6](postal-6.md) | 1906 | Postal Typewriter Co | USA | type wheel |  |
 | [Royal 1 - 4](royal-1-4.md) | 1906 | Royal Typewriter Comp | USA | typebar |  |
 | [Simplex Spezial 1](simplex-spezial-1.md) | 1906 | Simplex Typewr. Co | USA | type disc | yes |
 | [Stoewer 3](stoewer-3.md) | 1906 | Bemh. Stoewer A.G | Germany | typebar |  |
 | [Sun 2 Aluminium](sun-2-aluminium.md) | 1906 | Sun Typewriter Co | USA | typebar |  |
-| [Torpedo 2](torpedo-2.md) | 1906 | PETER WILHELM BRANDENBURG | Germany | typebar |  |
+| [Torpedo 2](torpedo-2.md) | 1906 | Firm of  Peter Weil & Co | Germany | typebar |  |
 | [Adler 9](adler-9.md) | 1907 | ADLERWERKE KLEYER AG H | Germany | push-rod typebars |  |
 | [Bar-Lock 12](bar-lock-12.md) | 1907 | Columbia Typewriter Mfg. Co | USA | typebar |  |
 | [Blickensderfer 8](blickensderfer-8.md) | 1907 | Blickensderfer Manufacturing Comp | USA | type wheel |  |
 | [Emerson 1](emerson-1.md) | 1907 | Emerson Typewriter Comp | USA | typebar |  |
-| [Hassia](hassia.md) | 1907 | JEAN BERGMANN | Germany | typebar |  |
+| [Fisher (Chicago)](fisher-chicago.md) | 1907 | Fisher Book Typewriter Comp | USA | typebar |  |
+| [Hassia](hassia.md) | 1907 | Jean Voelker & Co | Germany | typebar |  |
 | [Kanzler 3](kanzler-3.md) | 1907 | Kanzler Schreibmaschinen A.-G | Germany | typebar (thrust-swing) |  |
 | [L. C. Smith 3, 4](l-c-smith-3-4.md) | 1907 | L. C. Smith and Bros. Typewriter Comp | USA | typebar |  |
 | [Liliput A](liliput-a.md) | 1907 | Justin Wm. Bamberger & Co | Germany | type disc |  |
@@ -388,7 +397,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Dea 1](dea-1.md) | 1908 | Dt.-Am. Masch.- fabrik vorm. G. Krebs | Germany | typebar |  |
 | [Ideal Polyglott 2](ideal-polyglott-2.md) | 1908 | VORM SEIDEL & NAUMANN AG | Germany | typebar |  |
 | [Imperial A](imperial-a.md) | 1908 | Imperial Typewriter Co. Ltd | England | typebar |  |
-| [Liliput Minima](liliput-minima.md) | 1908 | Dt.-Am. Masch.- fabrik vorm. G. Krebs | Germany | type disc |  |
+| [Liliput Minima](liliput-minima.md) | 1908 | Dt. KleinmaschinenWerke (Bamberger) | Germany | type disc |  |
 | [Pittsburg 11](pittsburg-11.md) | 1908 | Pittsburg Writing Machine Co | USA | typebar |  |
 | [Regina 4](regina-4.md) | 1908 |  | Germany | typebar |  |
 | [Remington 10](remington-10.md) | 1908 | Remington Typewriter Comp | USA | typebar |  |
@@ -402,7 +411,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Yost 15 - 19](yost-15-19.md) | 1908 | Yost Writing Machine Comp | USA | typebar |  |
 | [Adler 11](adler-11.md) | 1909 | ADLERWERKE KLEYER AG H | Germany | push-rod typebars |  |
 | [Adler 15](adler-15.md) | 1909 | ADLERWERKE KLEYER AG H | Germany | push-rod typebars |  |
-| [Albus 1](albus-1.md) | 1909 | Maschinenfabrik G.F. Grosser | Austria | typebar |  |
+| [Albus 1](albus-1.md) | 1909 | Maschinenfabrik Carl Engler GmbH | Austria | typebar |  |
 | [Aluminium-Adler](aluminium-adler.md) | 1909 | ADLERWERKE KLEYER AG H | Germany | push-bar |  |
 | [Bar-Lock 14](bar-lock-14.md) | 1909 | Columbia Typewriter Mfg. Co | USA | typebar |  |
 | [Blickensderfer 5 Alu](blickensderfer-5-alu.md) | 1909 | Blickensderfer Manufacturing Comp | USA | type wheel |  |
@@ -411,16 +420,17 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Emerson 3](emerson-3.md) | 1909 | Emerson Typewriter Comp | USA | typebar |  |
 | [Empire 2 (Canada)](empire-2-canada.md) | 1909 | Williams Typewriter Comp | USA | push-rod typebars |  |
 | [Franconia 1](franconia-1.md) | 1909 | Kührt & Riegelmann GmbH | Germany | typebar |  |
-| [Helios 1, 2](helios-1-2.md) | 1909 | Dt.-Am. Masch.- fabrik vorm. G. Krebs | Germany | type wheel |  |
+| [Helios 1, 2](helios-1-2.md) | 1909 | Dt. KleinmaschinenWerke (Bamberger) | Germany | type wheel |  |
 | [Helios 3](helios-3.md) | 1909 | Kanzler Schreibmaschinen A.-G | Germany | type wheel |  |
 | [Ideal A4 / A5](ideal-a4-a5.md) | 1909 | VORM SEIDEL & NAUMANN AG | Germany | typebar |  |
 | [L. C. Smith 6](l-c-smith-6.md) | 1909 | L. C. Smith and Bros. Typewriter Comp | USA | typebar |  |
-| [Liliput Excelsior](liliput-excelsior.md) | 1909 | Dt.-Am. Masch.- fabrik vorm. G. Krebs | Germany | type disc |  |
+| [Liliput Excelsior](liliput-excelsior.md) | 1909 | Dt. Kleinmasch nen-Werke J.W.Bamberger & C» | Germany | type disc |  |
 | [Mentor 1](mentor-1.md) | 1909 | Metall-Industrie Schönbeck A.-G | Germany | typebar |  |
 | [Mentor 2](mentor-2.md) | 1909 | Metall-Industrie Schönbeck A.-G | Germany | typebar |  |
 | [Mercedes 2](mercedes-2.md) | 1909 | MERCEDES BUEROMASCHINEN WERKE | Germany | typebar |  |
-| [Minerva 1](minerva-1.md) | 1909 | Dt.-Am. Masch.- fabrik vorm. G. Krebs | Germany | typebar |  |
-| [Phönix 2](phonix-2.md) | 1909 | Maschinenfabrik G.F. Grosser | Germany | type wheel |  |
+| [Minerva 1](minerva-1.md) | 1909 | Dt. Schreibm.werke Hövelmann | Germany | typebar |  |
+| [Nickerson Automatic](nickerson-automatic.md) | 1909 | Nickerson Typewriter Comp | USA | typebar |  |
+| [Phönix 2](phonix-2.md) | 1909 | Maschinenfabrik Merkur GmbH | Germany | type wheel |  |
 | [Sholes Visible 2](sholes-visible-2.md) | 1909 | A. D. Meiselbach Typewriter Co | USA | typebar |  |
 | [Stoewer 5 (Record)](stoewer-5-record.md) | 1909 | Bemh. Stoewer A.G | Germany | typebar |  |
 | [Sun Standard](sun-standard.md) | 1909 | Sun Typewriter Co | USA | typebar |  |
@@ -431,7 +441,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Blickensderfer 6](blickensderfer-6.md) | 1910 | Blickensderfer Manufacturing Comp | USA | type wheel |  |
 | [Darling (A)](darling-a.md) | 1910 | R.Ingersoll & Bros |  | type wheel | yes |
 | [Darling (B)](darling-b.md) | 1910 | R.Ingersoll & Bros | USA | type disc | yes |
-| [Ellis](ellis.md) | 1910 | Ellis-Southwick Comp | USA | typebar |  |
+| [Ellis](ellis.md) | 1910 | Ellis Adding-Typewriter Co. (Newark, New Jersey) | USA | typebar |  |
 | [Erika 1, 2](erika-1-2.md) | 1910 | VORM SEIDEL & NAUMANN AG | Germany | typebar |  |
 | [Famos](famos.md) | 1910 | Gustav Tietze A.G | Germany | type wheel | yes |
 | [Japy 3](japy-3.md) | 1910 | Japy Freres & Cie | France | typebar |  |
@@ -444,12 +454,12 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Sun 2 B](sun-2-b.md) | 1910 | Sun Typewriter Co | USA | typebar |  |
 | [Torpedo 4](torpedo-4.md) | 1910 | WEILWERKE A G | Germany | typebar |  |
 | [Trebla](trebla.md) | 1910 | Sullivan & Cie | Germany | type wheel | yes |
-| [Triumph 1](triumph-1.md) | 1910 | Dt.-Am. Masch.- fabrik vorm. G. Krebs | Germany | typebar |  |
+| [Triumph 1](triumph-1.md) | 1910 | Dt. TriumphFahrradwerke AG | Germany | typebar |  |
 | [Ultima (Bial & Freund)](ultima-bial-freund.md) | 1910 | Helios Schreibmaschinen GmbH | Germany | same machine, other name |  |
 | [Victor 2](victor-2.md) | 1910 | Victor Typewr.Co | USA | typebar |  |
 | [Visigraph](visigraph.md) | 1910 | Visigraph Typewriter Mfg. Co | USA | typebar |  |
 | [Adler 16](adler-16.md) | 1911 | ADLERWERKE KLEYER AG H | Germany | push-rod typebars |  |
-| [Albus 3](albus-3.md) | 1911 | Maschinenfabrik G.F. Grosser | Austria | typebar |  |
+| [Albus 3](albus-3.md) | 1911 | Maschinenfabrik Carl Engler GmbH | Austria | typebar |  |
 | [Bar-Lock 15](bar-lock-15.md) | 1911 | Bar-Lock Typewriter Comp. Ltd | England | typebar |  |
 | [Erika 2](erika-2.md) | 1911 | VORM SEIDEL & NAUMANN AG | Germany | typebar |  |
 | [L. C. Smith 7](l-c-smith-7.md) | 1911 | L. C. Smith and Bros. Typewriter Comp | USA | typebar |  |
@@ -469,14 +479,15 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Ideal A 5](ideal-a-5.md) | 1912 | VORM SEIDEL & NAUMANN AG | Germany | typebar |  |
 | [Ideal B](ideal-b.md) | 1912 | VORM SEIDEL & NAUMANN AG | Germany | typebar |  |
 | [Klein-Adler](klein-adler.md) | 1912 | ADLERWERKE KLEYER AG H | Germany | push-rod typebars |  |
-| [Minerva 2](minerva-2.md) | 1912 | Dt.-Am. Masch.- fabrik vorm. G. Krebs | Germany | typebar |  |
+| [Minerva 2](minerva-2.md) | 1912 | Dt. Schreibmaschinenwerke Nbg | Germany | typebar |  |
 | [Model 1 / 2 (bronze), AEG 3](model-1-2-bronze-aeg-3.md) | 1912 | AEG (Allgemeine Elektricitäts-Gesellschaft) and its typewriter companies | Germany | typebar |  |
 | [Nocoblick](nocoblick.md) | 1912 | Blickensderfer Manufacturing Comp | USA | type wheel |  |
 | [Nouveau Siècle](nouveau-siecle.md) | 1912 | Meyer to Nuese | France | type disc | yes |
 | [Peirce](peirce.md) | 1912 | Peirce Accounting Machine Co | USA | typebar |  |
 | [Perkeo 1](perkeo-1.md) | 1912 | CLEMENS MUELLER AKT GES | Germany | typebar |  |
-| [Regina 5](regina-5.md) | 1912 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
+| [Regina 5](regina-5.md) | 1912 | Maschinenfabrik Schilling & Krämer | Germany | typebar |  |
 | [Soblick](soblick.md) | 1912 | Soblick Schreibmaschinen GmbH | Germany | type wheel |  |
+| [Soblik Pneumatic](soblik-pneumatic.md) | 1912 | Soblik Schreibmaschinen Gesellschaft m. b. H | Germany | type wheel |  |
 | [Star Neues Modell](star-neues-modell.md) | 1912 | Sun Typewriter Co | USA | typebar |  |
 | [Sterling 2](sterling-2.md) | 1912 | Sterling Typewriter Comp | USA | type shuttle |  |
 | [Stoewer Elite](stoewer-elite.md) | 1912 | Bemh. Stoewer A.G | Germany | typebar |  |
@@ -490,13 +501,13 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Arlington](arlington.md) | 1913 | Arlington (Uhlig) Typewriter Co | USA | typebar |  |
 | [Carlem](carlem.md) | 1913 | Carl E. Lehmann | Germany | typebar |  |
 | [Electric typewriter (unnamed)](electric-typewriter-unnamed.md) | 1913 | Deutsche Waffenund Munitions-Fabriken | Germany | typebar (presumably) |  |
-| [Faktotum 2](faktotum-2.md) | 1913 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
+| [Faktotum 2](faktotum-2.md) | 1913 | Maschinenfabrik Robert Fabig | Germany | typebar |  |
 | [Hammond Multiplex](hammond-multiplex-2.md) | 1913 | Hammond Typewriter Comp | USA | type shuttle |  |
 | [Hammond Multiplex](hammond-multiplex.md) | 1913 | Hammond Typewriter Comp | USA | type shuttle |  |
-| [Kappel 1](kappel-1.md) | 1913 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
+| [Kappel 1](kappel-1.md) | 1913 | Maschinenfabrik Kappel GmbH | Germany | typebar |  |
 | [Mentor 3](mentor-3.md) | 1913 | Metall-Industrie Schönbeck A.-G | Germany | typebar |  |
 | [Mignon 3](mignon-3.md) | 1913 | AEG (Allgemeine Elektricitäts-Gesellschaft) and its typewriter companies | Germany | type cylinder | yes |
-| [Minerva 3](minerva-3.md) | 1913 | Dt.-Am. Masch.- fabrik vorm. G. Krebs | Germany | typebar |  |
+| [Minerva 3](minerva-3.md) | 1913 | Dt. Schreibmaschinen GmbH | Germany | typebar |  |
 | [Rossmannia](rossmannia.md) | 1913 | A.G. vorm. Frister & Rossmann | Germany | typebar |  |
 | [Salter Visible](salter-visible.md) | 1913 | George Salter & Co | England | typebar |  |
 | [Senta 3](senta-3.md) | 1913 | A.G. vorm. Frister & Rossmann | Germany | typebar |  |
@@ -517,7 +528,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Elliott-Fisher 2](elliott-fisher-2.md) | 1914 | Elliott-Fisher Comp | USA | typebar |  |
 | [Halda 8](halda-8.md) | 1914 | A.B. Halda Fabriker | Sweden | typebar |  |
 | [Helios Klimax](helios-klimax.md) | 1914 | Schreibmaschinenfabrik A. Ney | Germany | type wheel |  |
-| [Minerva 4](minerva-4.md) | 1914 | Dt.-Am. Masch.- fabrik vorm. G. Krebs | Germany | typebar |  |
+| [Minerva 4](minerva-4.md) | 1914 | Dt. Schreibmaschinen GmbH | Germany | typebar |  |
 | [Monarch 3 Wahl](monarch-3-wahl.md) | 1914 | Monarch Typewriter Comp | USA | typebar |  |
 | [Nora](nora.md) | 1914 | Nora-Werk GmbH | Germany | typebar |  |
 | [Oliver 7, 8](oliver-7-8.md) | 1914 | Oliver Typewriter Comp | USA | type bow |  |
@@ -553,7 +564,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Century 10](century-10.md) | 1919 | American Writing Machine Comp | USA | typebar |  |
 | [Culema 1 - 3](culema-1-3.md) | 1919 | LEHMANN GEB | Germany | typebar |  |
 | [Garbell](garbell.md) | 1919 | Garbell Typewriter Co | USA | push-rod typebars |  |
-| [Gerda 1](gerda-1.md) | 1919 | GEORG EMIG; WALTER OEHMKE | Germany | type wheel | yes |
+| [Gerda 1](gerda-1.md) | 1919 | Gerog Emig | Germany | type wheel | yes |
 | [Groma Standard](groma-standard.md) | 1919 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
 | [Heady](heady.md) | 1919 | Rooy Sa | France | type wheel | yes |
 | [Ideal C / D](ideal-c-d.md) | 1919 | VORM SEIDEL & NAUMANN AG | Germany | typebar |  |
@@ -563,12 +574,12 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Victor 10](victor-10.md) | 1919 | Victor Typewr.Co | USA | typebar |  |
 | [Allen 9](allen-9.md) | 1920 | Allen Typewriter Mfg. Co | USA | typebar |  |
 | [Celtic 1](celtic-1.md) | 1920 | GEORGES PERPETE; HUBERT PUTTEMANS | France | typebar |  |
-| [Chinese (B)](chinese-b.md) | 1920 | Commercial Visible Typewriter Co | China | individual type | yes |
+| [Chinese (B)](chinese-b.md) | 1920 | Commercial Press | China | individual type | yes |
 | [Chinese typewriter](chinese-typewriter.md) | 1920 |  |  |  |  |
 | [Commercial 7](commercial-7.md) | 1920 | CommercialSchreibm.-Fabrik K.F. Kührt | Germany | typebar |  |
 | [Continental special models](continental-special-models.md) | 1920 | WANDERER WERKE VORM WINKLHOFER | Germany | typebar |  |
 | [Dactygam](dactygam.md) | 1920 | wahrscheinlich nicht fabriziert | France | type wheel |  |
-| [Gescha](gescha.md) | 1920 | MAX SCHMID | Germany | type wheel | yes |
+| [Gescha](gescha.md) | 1920 | Gebr. Schmid | Germany | type wheel | yes |
 | [Gourland](gourland.md) | 1920 | GOURLAND TYPEWRITER CORP | USA | typebar |  |
 | [Junior GSN](junior-gsn.md) | 1920 | SCHMIDT OTTO | Germany | type wheel | yes |
 | [Monarch Pioneer](monarch-pioneer.md) | 1920 | Remington Typewriter Comp | USA | typebar |  |
@@ -584,17 +595,17 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Demountable 1](demountable-1.md) | 1921 | Demountable Typewriter Co | USA | typebar |  |
 | [Diamant 1](diamant-1.md) | 1921 | DIAMANT SCHREIBMASCHINENFABRIK | Germany | typebar |  |
 | [Elektra, Elektra 2, 3](elektra-elektra-2-3.md) | 1921 | MERCEDES BUEROMASCHINEN WERKE | Germany | electric typebar |  |
-| [Excelsior 1](excelsior-1.md) | 1921 | SCHREIBMASCHINENFABRIK AUGSBUR | Germany | typebar |  |
+| [Excelsior 1](excelsior-1.md) | 1921 | Schreibmaschinenfabrik Augsburg AG | Germany | typebar |  |
 | [Fontana](fontana.md) | 1921 | S. A. Fratelli Fontana | Italy | typebar |  |
-| [Gerda 2](gerda-2.md) | 1921 | GEORG EMIG; WALTER OEHMKE | Germany | type wheel | yes |
+| [Gerda 2](gerda-2.md) | 1921 | Georg Emig | Germany | type wheel | yes |
 | [Gisela](gisela.md) | 1921 | Gisela-Schreibm.- Werk Günther & Co | Germany | typebar |  |
 | [Hammond Folding](hammond-folding.md) | 1921 | Hammond Typewriter Comp | USA |  |  |
 | [Hogar](hogar.md) | 1921 | Mech. Werkstatt Matias Pastor | Spain | type cylinder | yes |
 | [Invicta 1](invicta-1.md) | 1921 | Soc. Anonima Invicta | Italy | typebar |  |
-| [Kappel 2](kappel-2.md) | 1921 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
+| [Kappel 2](kappel-2.md) | 1921 | Maschinenfabrik Kappel GmbH | Germany | typebar |  |
 | [M.A.P. 3](m-a-p-3.md) | 1921 | Manufacture Franc. d’ Armes et Cycles | France | typebar |  |
 | [Noiseless Portable](noiseless-portable.md) | 1921 | Noiseless Typewriter Comp | USA | typebar |  |
-| [Odo Maschinenfabrik E. Eßwein machine, 1921](odo-maschinenfabrik-e-e-wein-1921.md) | 1921 | Odo Maschinenfabrik E. Eßwein | Germany | typebar |  |
+| [Odo Maschinenfabrik E. Eßwein machine, 1921](odo-maschinenfabrik-e-esswein-1921.md) | 1921 | Odo Maschinenfabrik E. Eßwein | Germany | typebar |  |
 | [Orga Standard](orga-standard.md) | 1921 | BING WERKE VORM GEBR BING A G | Germany | typebar |  |
 | [Presto](presto.md) | 1921 | Presto Büromaschinenbau GmbH | Germany | typebar |  |
 | [Reliable](reliable.md) | 1921 | Reliable Schreibmaschinenfabrik | Germany | typebar |  |
@@ -615,7 +626,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Contin A](contin-a.md) | 1922 | Etablissement Continsouza | France | typebar |  |
 | [Corona 3 XC-D](corona-3-xc-d.md) | 1922 | Corona Typewriter Comp. Inc | USA | typebar |  |
 | [DWF](dwf.md) | 1922 | Berlin-Karlsruher Industrie-Werke AG | Germany | push-rod typebars |  |
-| [Excelsior 2](excelsior-2.md) | 1922 | SCHREIBMASCHINENFABRIK AUGSBUR | Germany | typebar |  |
+| [Excelsior 2](excelsior-2.md) | 1922 | Schreibmaschinenfabrik Augsburg AG | Germany | typebar |  |
 | [Glashütte (Modell 1922)](glashutte-modell-1922.md) | 1922 | Schreibm.industrie Glashütte GmbH | Germany | typebar, visible writing |  |
 | [Hermes 1](hermes-1.md) | 1922 | PAILLARD & CIE SA E | Switzerland | typebar |  |
 | [Hesperia](hesperia.md) | 1922 | Comp. Italiana Macchine da Scrivere Hesperia | Italy | typebar |  |
@@ -641,7 +652,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Erika 3, 4](erika-3-4.md) | 1923 | VORM SEIDEL & NAUMANN AG | Germany | typebar |  |
 | [Hermes 2](hermes-2.md) | 1923 | PAILLARD & CIE SA E | Switzerland | typebar |  |
 | [Imperial Portable](imperial-portable.md) | 1923 | Imperial Typewriter Co. Ltd | England | typebar |  |
-| [Maschinenfabrik J.v.Petravic & Co machine, 1923](maschinenfabrik-j-v-petravic-co-1923.md) | 1923 | Maschinenfabrik G.F. Grosser | Austria | typebar |  |
+| [Maschinenfabrik J.v.Petravic & Co machine, 1923](maschinenfabrik-j-v-petravic-co-1923.md) | 1923 | Maschinenfabrik J.v.Petravic & Co | Austria | typebar |  |
 | [Noiseless 5](noiseless-5.md) | 1923 | Noiseless Typewriter Comp | USA |  |  |
 | [Olivetti M 20 Tab](olivetti-m-20-tab.md) | 1923 | Ing. C. Olovetti & C | Italy | typebar |  |
 | [Orga Privat 1-5](orga-privat-1-5.md) | 1923 | BING WERKE VORM GEBR BING A G | Germany | typebar |  |
@@ -652,6 +663,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Rofa 4](rofa-4.md) | 1923 | Rofa Schreibmaschinen G.m.b.H | Germany | typebar |  |
 | [Smith Premier 60](smith-premier-60-2.md) | 1923 | Smith Premier Typewriter Comp | USA | typebar |  |
 | [Smith Premier 60](smith-premier-60.md) | 1923 | Smith Premier Typewriter Comp | USA | typebar |  |
+| [Stallman](stallman.md) | 1923 |  | USA |  |  |
 | [Tell](tell.md) | 1923 | Tell Schreibmaschinen G.m.b.H | Germany | typebar |  |
 | [Vasanta (model IV)](vasanta-model-iv.md) | 1923 | Sächsische Strickmaschinen-Fabrik \"Meteor\" / Vasanta Schreibund Strickmaschinenfabrik AG | Germany | typebar portable, three-row |  |
 | [Venus](venus.md) | 1923 | Venus-Werke Müller & Zentsch | Germany | typebar |  |
@@ -667,7 +679,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Halda 12](halda-12.md) | 1924 | A.B. Halda Fabriker | Sweden | typebar |  |
 | [Invicta 5](invicta-5.md) | 1924 | Soc. Anonima Invicta | Italy |  |  |
 | [Klein-Protos](klein-protos.md) | 1924 | ZIMMER & CO KOMMANDITGESELLSCH | Germany | push-rod typebars |  |
-| [Kontor](kontor.md) | 1924 | PAUL KOCH | Germany | typebar |  |
+| [Kontor](kontor.md) | 1924 | J. Max Koch | Germany | typebar |  |
 | [Lignose](lignose.md) | 1924 | LIGNOSE AG | Germany | typebar |  |
 | [Lock](lock.md) | 1924 | nicht in Serie gebaut | Germany | typebar |  |
 | [Mercedes 4](mercedes-4.md) | 1924 | MERCEDES BUEROMASCHINEN WERKE | Germany | typebar |  |
@@ -676,7 +688,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Odoma 2](odoma-2.md) | 1924 | Odo Maschinenfabrik E. Eßwein | Germany | typebar |  |
 | [Orga Privat 2](orga-privat-2.md) | 1924 | BING WERKE VORM GEBR BING A G | Germany | typebar |  |
 | [Perkeo 3](perkeo-3.md) | 1924 | CLEMENS MUELLER AKT GES | Germany | small portable |  |
-| [Phönix](phonix.md) | 1924 | AUGUST HEGELING C | Germany | typebar |  |
+| [Phönix](phonix.md) | 1924 | Hegeling-Werke A.G | Germany | typebar |  |
 | [Torpedo 12, 14](torpedo-12-14.md) | 1924 | WEILWERKE A G | Germany |  |  |
 | [Typen](typen.md) | 1924 | Wetherill | USA | type wheel | yes |
 | [Venus Portable](venus-portable.md) | 1924 | Venus-Werke Müller & Zentsch | USA | typebar |  |
@@ -762,13 +774,13 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Halda Norden 3, 4](halda-norden-3-4.md) | 1930 | A.B. Halda Fabriker | Sweden | typebar |  |
 | [Halda-Norden 2](halda-norden-2.md) | 1930 | A.B. Halda Fabriker | Sweden | typebar |  |
 | [Ludolf](ludolf.md) | 1930 | noch unbekannt | Germany | type disc | yes |
-| [Mercedes 6 Expreß (S 6)](mercedes-6-expre-s-6.md) | 1930 | MERCEDES BUEROMASCHINEN WERKE | Germany | typebar |  |
+| [Mercedes 6 Expreß (S 6)](mercedes-6-express-s-6.md) | 1930 | MERCEDES BUEROMASCHINEN WERKE | Germany | typebar |  |
 | [Merz Standard](merz-standard.md) | 1930 | MERZ GEB; MERZ WERKE | Germany | typebar |  |
 | [Merz Universal](merz-universal.md) | 1930 | MERZ GEB; MERZ WERKE | Germany | typebar |  |
 | [Oliver Portable 4](oliver-portable-4.md) | 1930 | Oliver Typewriter Comp | Italy | typebar |  |
 | [Olivetti M 40](olivetti-m-40.md) | 1930 | Ing. C. Olovetti & C | Italy | typebar |  |
 | [Olympia 7](olympia-7.md) | 1930 | EUROPA SCHREIBMASCHINEN A G | Germany | typebar |  |
-| [Pettypet](pettypet.md) | 1930 | E D A M S A FA | Germany | type wheel |  |
+| [Pettypet](pettypet.md) | 1930 | CARL WINTERLING; SCHAEFER KARL | Germany | type wheel |  |
 | [Royal (Master) SX](royal-master-sx.md) | 1930 | Royal Typewriter Comp | USA | typebar |  |
 | [Simplex](simplex.md) | 1930 | TRIUMPH WERKE NUERNBERG AG | Germany | typebar |  |
 | [Underwood Noiseless](underwood-noiseless.md) | 1930 | Underwood Typewriter Comp | USA |  |  |
@@ -780,12 +792,12 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Everest](everest.md) | 1931 | A.u.G. Carisch & Cie | Italy | typebar |  |
 | [Fortuna portable (1931 ads)](fortuna-portable-1931-ads.md) | 1931 | WAFFENFABRIK; WALTHER CARL | Germany | typebar |  |
 | [Japy Portable 5](japy-portable-5.md) | 1931 | Japy Freres & Cie | France | typebar |  |
-| [Klein-Kappel](klein-kappel.md) | 1931 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
+| [Klein-Kappel](klein-kappel.md) | 1931 | Maschinenfabrik Kappel GmbH | Germany | typebar |  |
 | [Klein-Mercedes, 33, Prima, Selecta, Superba](klein-mercedes-33-prima-selecta-superba.md) | 1931 | MERCEDES BUEROMASCHINEN WERKE | Germany | typebar |  |
 | [Leningrad](leningrad.md) | 1931 | Fabrik in Ligov bei Leningrad | Russia | typebar |  |
 | [Olivetti Portable](olivetti-portable.md) | 1931 | Ing. C. Olovetti & C | Italy | typebar |  |
 | [Olympia Portable](olympia-portable.md) | 1931 | EUROPA SCHREIBMASCHINEN A G | Germany | typebar |  |
-| [Progreß (first small Olympia)](progre-first-small-olympia.md) | 1931 | AEG (Allgemeine Elektricitäts-Gesellschaft) and its typewriter companies | Germany | typebar portable |  |
+| [Progreß (first small Olympia)](progress-first-small-olympia.md) | 1931 | AEG (Allgemeine Elektricitäts-Gesellschaft) and its typewriter companies | Germany | typebar portable |  |
 | [Remington Nois. 7](remington-nois-7.md) | 1931 | Remington Typewriter Comp | USA | typebar |  |
 | [Remington Nois. 7X](remington-nois-7x.md) | 1931 | Remington Typewriter Comp | USA | typebar |  |
 | [Rheinita Record](rheinita-record.md) | 1931 | Rhein. Metallwarenu.Maschinenfabrik | Germany | typebar |  |
@@ -809,7 +821,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Imperial Good Compan. 1](imperial-good-compan-1.md) | 1932 | Imperial Typewriter Co. Ltd | England | typebar |  |
 | [Masspro](masspro.md) | 1932 | Mass Production Corporation | USA |  |  |
 | [Mercedes Favorit (S 5)](mercedes-favorit-s-5.md) | 1932 | MERCEDES BUEROMASCHINEN WERKE | Germany | typebar |  |
-| [New Kappel](new-kappel.md) | 1932 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
+| [New Kappel](new-kappel.md) | 1932 | Maschinenfabrik Kappel GmbH | Germany | typebar |  |
 | [Olivetti MP 1](olivetti-mp-1.md) | 1932 | Ing. C. Olovetti & C | Italy | typebar |  |
 | [Olympia Progress](olympia-progress.md) | 1932 | EUROPA SCHREIBMASCHINEN A G | Germany | typebar |  |
 | [Orga Privat 6-9](orga-privat-6-9.md) | 1932 | BING WERKE VORM GEBR BING A G | Germany | typebar |  |
@@ -827,7 +839,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [F. K.](f-k.md) | 1933 | National Anmaments Factory | Poland | typebar |  |
 | [Groma S](groma-s.md) | 1933 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
 | [Ideal D (B)](ideal-d-b.md) | 1933 | VORM SEIDEL & NAUMANN AG | Germany | typebar |  |
-| [Kappel Privat](kappel-privat.md) | 1933 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
+| [Kappel Privat](kappel-privat.md) | 1933 | Maschinenfabrik Kappel GmbH | Germany | typebar |  |
 | [Mercedes Elektra 3](mercedes-elektra-3.md) | 1933 | MERCEDES BUEROMASCHINEN WERKE | Germany | typebar |  |
 | [Mercedes Prima](mercedes-prima.md) | 1933 | MERCEDES BUEROMASCHINEN WERKE | Germany | typebar |  |
 | [Odoma 3](odoma-3.md) | 1933 | Odoma-Werk Eugen Eßwein | Germany | typebar |  |
@@ -852,7 +864,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Herold](herold.md) | 1934 | RHEINMETALL BORSIG AKT GES | Germany | typebar standard |  |
 | [Japy 10](japy-10.md) | 1934 | Japy Freres & Cie | France | typebar |  |
 | [Japy 50](japy-50.md) | 1934 | Japy Freres & Cie | France | typebar |  |
-| [Kappel Knirps / Fips](kappel-knirps-fips.md) | 1934 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
+| [Kappel Knirps / Fips](kappel-knirps-fips.md) | 1934 | Maschinenfabrik Kappel GmbH | Germany | typebar |  |
 | [L. C. Smith 8/11 Silent](l-c-smith-8-11-silent.md) | 1934 | L C SMITH & CORONA TYPEWRITERS | USA | typebar |  |
 | [Mercedes Selecta](mercedes-selecta.md) | 1934 | MERCEDES BUEROMASCHINEN WERKE | Germany | typebar |  |
 | [Norm / Perfekt](norm-perfekt.md) | 1934 | TRIUMPH WERKE NUERNBERG AG | Germany | portable |  |
@@ -895,7 +907,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Juwel 1](juwel-1.md) | 1936 | Juwel Schreibmaschinen GmbH | Germany | typebar |  |
 | [Juwel 2](juwel-2.md) | 1936 | Juwel Schreibmaschinen GmbH | Germany | typebar |  |
 | [Juwel 3](juwel-3.md) | 1936 | Juwel Schreibmaschinen GmbH | Germany | typebar |  |
-| [Kappel Fips 2](kappel-fips-2.md) | 1936 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
+| [Kappel Fips 2](kappel-fips-2.md) | 1936 | Maschinenfabrik Kappel GmbH | Germany | typebar |  |
 | [Mercedes Superba](mercedes-superba.md) | 1936 | MERCEDES BUEROMASCHINEN WERKE | Germany | typebar |  |
 | [Olympia 8 A / 8 B](olympia-8-a-8-b.md) | 1936 | AEG (Allgemeine Elektricitäts-Gesellschaft) and its typewriter companies | Germany | typebar |  |
 | [Olympia Filia B](olympia-filia-b.md) | 1936 | OLYMPIA BUEROMASCHINENWERKE A | Germany | typebar |  |
@@ -917,14 +929,14 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Everest 90](everest-90.md) | 1937 | A.u.G. Carisch & Cie | Italy | typebar |  |
 | [Imperial 55](imperial-55.md) | 1937 | Imperial Typewriter Co. Ltd | England | typebar |  |
 | [Japy Portable 6](japy-portable-6.md) | 1937 | Japy Freres & Cie | France | typebar |  |
-| [Kappel 75](kappel-75.md) | 1937 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
+| [Kappel 75](kappel-75.md) | 1937 | Maschinenfabrik Kappel GmbH | Germany | typebar |  |
 | [Klein-Concordia](klein-concordia.md) | 1937 |  | Germany | typebar |  |
 | [L. C. Smith Super-Speed](l-c-smith-super-speed.md) | 1937 | L C SMITH & CORONA TYPEWRITERS | USA | typebar |  |
 | [Underwood Champion](underwood-champion.md) | 1937 | Underwood Typewriter Comp | USA | typebar |  |
 | [Underwood Universal](underwood-universal.md) | 1937 | UnderwoodElliott-Fisher Co | USA | typebar |  |
 | [Corona Zephyr](corona-zephyr.md) | 1938 | L C SMITH & CORONA TYPEWRITERS | USA | typebar |  |
 | [Klein-Groma N](klein-groma-n.md) | 1938 | Maschinenfabrik G. F. Grosser | Germany | typebar |  |
-| [Klein-Kappel V.A. (B)](klein-kappel-v-a-b.md) | 1938 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
+| [Klein-Kappel V.A. (B)](klein-kappel-v-a-b.md) | 1938 | Maschinenfabrik Kappel GmbH | Germany | typebar |  |
 | [Olivetti Studio 42](olivetti-studio-42.md) | 1938 | Ing. C. Olovetti & C | Italy | typebar |  |
 | [Remington Remette](remington-remette.md) | 1938 | Remington Typewriter Comp | USA | typebar |  |
 | [Rheinmetall Port. 2](rheinmetall-port-2.md) | 1938 | RheinmetallBorsig AG | Germany | typebar |  |
@@ -937,7 +949,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Bar-Lock 20](bar-lock-20.md) | 1939 | Bar-Lock Typewriter Comp. Ltd | England | typebar |  |
 | [Continental 200](continental-200.md) | 1939 | WANDERER WERKE VORM WINKLHOFER | Germany | typebar portable |  |
 | [Fortuna with front plate](fortuna-with-front-plate.md) | 1939 | WAFFENFABRIK; WALTHER CARL | Germany | typebar |  |
-| [G & O](g-o.md) | 1939 | KARL GRAF | Germany | typebar |  |
+| [G & O](g-o.md) | 1939 | Graf & Oertel | Germany | typebar |  |
 | [Klein-Groma E](klein-groma-e.md) | 1939 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
 | [Klein-Groma T](klein-groma-t.md) | 1939 | Maschinenfabrik G.F. Grosser | Germany | typebar |  |
 | [Olympia Plana](olympia-plana.md) | 1939 | OLYMPIA BUEROMASCHINENWERKE A | Germany | typebar |  |
@@ -949,18 +961,18 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Calanda](calanda.md) | 1942 | SA Sport A.G | Switzerland | typebar |  |
 | [Olympia M 8 / M 10](olympia-m-8-m-10.md) | 1945 | VEB Optima Büromasch.werk | Germany | typebar |  |
 | [Klein-Adler 46](klein-adler-46.md) | 1946 | ADLERWERKE KLEYER AG H | Germany | portable |  |
-| [Plana, Progreß, Elite](plana-progre-elite.md) | 1946 | VEB Optima Büromasch.werk | Germany | typebar portable |  |
+| [Plana, Progreß, Elite](plana-progress-elite.md) | 1946 | VEB Optima Büromasch.werk | Germany | typebar portable |  |
 | [GS](gs.md) | 1947 | RHEINMETALL BORSIG AKT GES | Germany | typebar standard |  |
 | [Adler Standard 48](adler-standard-48.md) | 1948 | ADLERWERKE KLEYER AG H | Germany | typebar |  |
-| [Orbis / Olympia-Orbis (Progreß)](orbis-olympia-orbis-progre.md) | 1948 | OLYMPIA BUEROMASCHINENWERKE A | Germany | typebar portable |  |
+| [Orbis / Olympia-Orbis (Progreß)](orbis-olympia-orbis-progress.md) | 1948 | OLYMPIA BUEROMASCHINENWERKE A | Germany | typebar portable |  |
 | [Standard 14](standard-14.md) | 1948 | TRIUMPH WERKE NUERNBERG AG | Germany | standard |  |
 | [Arabic machine](arabic-machine.md) | 1949 | VEB Optima Büromasch.werk | Germany | typebar |  |
 | [Erika 8, 9, 90](erika-8-9-90.md) | 1949 | VORM SEIDEL & NAUMANN AG | Germany | typebar portable |  |
 | [FME](fme.md) | 1949 | RHEINMETALL BORSIG AKT GES | Germany | invoicing |  |
 | [Gossen-Tippa](gossen-tippa.md) | 1949 | Gossen & Co G M B H P | Germany | typebar, flat portable |  |
-| [Klein-Voss / Voss 50](klein-voss-voss-50.md) | 1949 | SCHREIBMASCHINENFABRIK AUGSBUR | Germany | typebar, portable |  |
+| [Klein-Voss / Voss 50](klein-voss-voss-50.md) | 1949 | Schreibmaschinenfabrik Voss | Germany | typebar, portable |  |
 | [Model II / 2](model-ii-2.md) | 1949 | Siemag Siegener Maschb Akt Ges | Germany | typebar |  |
-| [Princess (model 1)](princess-model-1.md) | 1949 | GEORG KELLER | Germany | typebar portable |  |
+| [Princess (model 1)](princess-model-1.md) | 1949 | Keller & Knappich GmbH | Germany | typebar portable |  |
 | [Solitaire (Model 8)](solitaire-model-8.md) | 1949 | WEILWERKE A G | Germany | typebar |  |
 | [Chart typewriter (US ad)](chart-typewriter-us-ad.md) | 1950 | Siemag Siegener Maschb Akt Ges | Germany | typebar |  |
 | [Matura](matura.md) | 1950 | TRIUMPH WERKE NUERNBERG AG | Germany | typebar |  |
@@ -978,7 +990,7 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [GSE](gse.md) | 1952 | RHEINMETALL BORSIG AKT GES | Germany | electric typebar |  |
 | [IBM Executive](ibm-executive.md) | 1952 | Ibm Deutschland | Germany | typebar, electric, proportional |  |
 | [IBM Standard / Electric](ibm-standard-electric.md) | 1952 | Ibm Deutschland | Germany | typebar, electric |  |
-| [Voss 52](voss-52.md) | 1952 | SCHREIBMASCHINENFABRIK AUGSBUR | Germany | same |  |
+| [Voss 52](voss-52.md) | 1952 | Schreibmaschinenfabrik Voss | Germany | same |  |
 | [Meisterin (Siemag de Luxe abroad)](meisterin-siemag-de-luxe-abroad.md) | 1953 | Siemag Siegener Maschb Akt Ges | Germany | typebar |  |
 | [Quick, Saldoquick, Multiquick](quick-saldoquick-multiquick.md) | 1953 | Siemag Siegener Maschb Akt Ges | Germany | typewriter-accounting |  |
 | [SG 1](sg-1.md) | 1953 | OLYMPIA BUEROMASCHINENWERKE A | Germany | typebar standard |  |
@@ -986,11 +998,11 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Adler Electric](adler-electric.md) | 1954 | ADLERWERKE KLEYER AG H | Germany | electric |  |
 | [Bambino](bambino.md) | 1954 | VEB Optima Büromasch.werk | Germany | child's |  |
 | [Ideal 10](ideal-10.md) | 1954 | VORM SEIDEL & NAUMANN AG | Germany | typebar (standard) |  |
-| [Princess 200](princess-200.md) | 1954 | GEORG KELLER | Germany | typebar portable |  |
+| [Princess 200](princess-200.md) | 1954 | Keller & Knappich GmbH | Germany | typebar portable |  |
 | [Chinese (C) Optima](chinese-c-optima.md) | 1955 | VEB Optima Büromasch.werk | East Germany |  | yes |
 | [Kleine Siemag](kleine-siemag.md) | 1955 | Siemag Siegener Maschb Akt Ges | Germany | small typebar |  |
 | [Optima (Chinese)](optima-chinese.md) | 1955 | VEB Optima Büromasch.werk | East Germany | individual type | yes |
-| [Princess 100](princess-100.md) | 1955 | GEORG KELLER | Germany | typebar portable |  |
+| [Princess 100](princess-100.md) | 1955 | Keller & Knappich GmbH | Germany | typebar portable |  |
 | [Adler-Tippa / Triumph-Tippa](adler-tippa-triumph-tippa.md) | 1956 | Gossen & Co G M B H P | Germany | same |  |
 | [Opticon (ex-Continental)](opticon-ex-continental.md) | 1956 | VEB Optima Büromasch.werk | Germany | typebar standard |  |
 | [SF](sf.md) | 1956 | OLYMPIA BUEROMASCHINENWERKE A | Germany | typebar travel |  |
@@ -998,29 +1010,29 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [Tippa Bonny / Pilot / Lady](tippa-bonny-pilot-lady.md) | 1956 | Gossen & Co G M B H P | Germany | same |  |
 | [Gabriele](gabriele.md) | 1957 | TRIUMPH WERKE NUERNBERG AG | Germany | portable |  |
 | [M 12, P 1, Optimatic, M 14, M 16](m-12-p-1-optimatic-m-14-m-16.md) | 1957 | VEB Optima Büromasch.werk | Germany | typebar |  |
-| [Princess 300](princess-300.md) | 1957 | GEORG KELLER | Germany | typebar portable |  |
-| [S 24, ST 24, S 32, ST 32, SDT 24, SDT 32, SB 32](s-24-st-24-s-32-st-32-sdt-24-sdt-32-sb-32.md) | 1957 | SCHREIBMASCHINENFABRIK AUGSBUR | Germany | same |  |
+| [Princess 300](princess-300.md) | 1957 | Keller & Knappich GmbH | Germany | typebar portable |  |
+| [S 24, ST 24, S 32, ST 32, SDT 24, SDT 32, SB 32](s-24-st-24-s-32-st-32-sdt-24-sdt-32-sb-32.md) | 1957 | Schreibmaschinenfabrik Voss | Germany | same |  |
 | [Torpedo Electric](torpedo-electric.md) | 1957 | WEILWERKE A G | Germany | electric typebar |  |
 | [Favorit, Primus, Record, Junior](favorit-primus-record-junior.md) | 1958 | ADLERWERKE KLEYER AG H | Germany | typebar |  |
-| [Oliver Standard (OEM)](oliver-standard-oem.md) | 1958 | SCHREIBMASCHINENFABRIK AUGSBUR | Germany | same |  |
+| [Oliver Standard (OEM)](oliver-standard-oem.md) | 1958 | Schreibmaschinenfabrik Voss | Germany | same |  |
 | [Electric 5, Universal 20, Tippa 2, Electric 11](electric-5-universal-20-tippa-2-electric-11.md) | 1959 | ADLERWERKE KLEYER AG H | Germany | various |  |
 | [SGE 10/20/30, Monika](sge-10-20-30-monika.md) | 1959 | OLYMPIA BUEROMASCHINENWERKE A | Germany | electric / typebar |  |
 | [Series C (Electric, Executive)](series-c-electric-executive.md) | 1959 | Ibm Deutschland | Germany | typebar, electric |  |
-| [Voss Karin](voss-karin.md) | 1959 | SCHREIBMASCHINENFABRIK AUGSBUR | Germany | same |  |
-| [Princess Present](princess-present.md) | 1960 | GEORG KELLER | Germany | typebar |  |
-| [Voss Privat](voss-privat.md) | 1960 | SCHREIBMASCHINENFABRIK AUGSBUR | Germany | same |  |
+| [Voss Karin](voss-karin.md) | 1959 | Schreibmaschinenfabrik Voss | Germany | same |  |
+| [Princess Present](princess-present.md) | 1960 | Keller & Knappich GmbH | Germany | typebar |  |
+| [Voss Privat](voss-privat.md) | 1960 | Schreibmaschinenfabrik Voss | Germany | same |  |
 | [Electric 15 / 20](electric-15-20.md) | 1961 | TRIUMPH WERKE NUERNBERG AG | Germany | full electric |  |
 | [IBM 72 (Selectric)](ibm-72-selectric.md) | 1961 | Ibm Deutschland | Germany | ball head (Kugelkopf) |  |
 | [Erika 14/15](erika-14-15.md) | 1963 | VORM SEIDEL & NAUMANN AG | Germany | typebar portable |  |
 | [Siemag L1 / L8](siemag-l1-l8.md) | 1963 | Siemag Siegener Maschb Akt Ges | Germany | typebar |  |
 | [Siemag electric M](siemag-electric-m.md) | 1963 | Siemag Siegener Maschb Akt Ges | Germany | electric typebar |  |
-| [norma, futura](norma-futura.md) | 1964 | GEORG KELLER | Germany | typebar |  |
+| [norma, futura](norma-futura.md) | 1964 | Keller & Knappich GmbH | Germany | typebar |  |
 | [Erika 30/40/45 up to 110/115/120](erika-30-40-45-up-to-110-115-120.md) | 1965 | VORM SEIDEL & NAUMANN AG | Germany | typebar portable |  |
 | [IBM 71](ibm-71.md) | 1965 | Ibm Deutschland | Germany | ball head |  |
-| [Princess Standard](princess-standard.md) | 1965 | GEORG KELLER | Germany | typebar |  |
+| [Princess Standard](princess-standard.md) | 1965 | Keller & Knappich GmbH | Germany | typebar |  |
 | [Electric M 100/140](electric-m-100-140.md) | 1966 | VEB Optima Büromasch.werk | Germany | electromechanical |  |
 | [IBM Composer](ibm-composer.md) | 1966 | Ibm Deutschland | Germany | ball head, proportional |  |
-| [Princess 400 / 500](princess-400-500.md) | 1967 | GEORG KELLER | Germany | typebar |  |
+| [Princess 400 / 500](princess-400-500.md) | 1967 | Keller & Knappich GmbH | Germany | typebar |  |
 | [Series D](series-d.md) | 1967 | Ibm Deutschland | Germany | typebar, electric |  |
 | [daro, S 6000-series, S 3004 Erika](daro-s-6000-series-s-3004-erika.md) | 1970 | VEB Optima Büromasch.werk | Germany | electromechanical, electronic |  |
 | [SF Traveller, Traveller de Luxe](sf-traveller-traveller-de-luxe.md) | 1971 | OLYMPIA BUEROMASCHINENWERKE A | Germany | portable |  |
@@ -1035,8 +1047,8 @@ Every machine, oldest first, with the country it was made in ([by country](../co
 | [C.Spiro Manufactoring Co u.a machine, ?](c-spiro-manufactoring-co-u-a-x.md) |  | C.Spiro Manufactoring Co u.a | USA | typebar |  |
 | [Chicago 3](chicago-3.md) |  | Munson Type Writer Comp | USA | type cylinder |  |
 | [Crandall 1](crandall-1.md) |  | nicht fabrikmäßig hergestellt | USA | type cylinder |  |
-| [Dt. Schreibm.fabrik H. Wiedmer & Co machine, ?](dt-schreibm-fabrik-h-wiedmer-co-x.md) |  | Dt.-Am. Masch.- fabrik vorm. G. Krebs | Germany | typebar |  |
-| [Dt. TriumphFahrradwerke AG machine, ?](dt-triumphfahrradwerke-ag-x.md) |  | Dt.-Am. Masch.- fabrik vorm. G. Krebs | Germany | typebar |  |
+| [Dt. Schreibm.fabrik H. Wiedmer & Co machine, ?](dt-schreibm-fabrik-h-wiedmer-co-x.md) |  | Dt. Schreibm.fabrik H. Wiedmer & Co | Germany | typebar |  |
+| [Dt. TriumphFahrradwerke AG machine, ?](dt-triumphfahrradwerke-ag-x.md) |  | Dt. TriumphFahrradwerke AG | Germany | typebar |  |
 | [Mercedes Büromaschinen-Werke machine, ?](mercedes-buromaschinen-werke-x.md) |  | MERCEDES BUEROMASCHINEN WERKE | Germany |  |  |
 | [Mill Henry](mill-henry.md) |  | nicht fabrikmäßig hergestellt | England | type rods | yes |
 | [Oliver 10](oliver-10.md) |  | Oliver Typewriter Comp | USA | type bow |  |

@@ -1,9 +1,5 @@
 # Egle, Franz
 
-## Assigned to
-
-- [FRANZ EGLE](../companies/egle.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

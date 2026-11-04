@@ -1,5 +1,11 @@
 # Strother, Robert H
 
+## Machine
+
+An engineer whose patents went into another maker's machines: [Remington 10](../machines/remington-10.md), [Remington 11](../machines/remington-11.md). Strother's whole-machine patents were assigned to the Union Typewriter Co (the Remington combine), so his work went into Remington typewriters of 1906-1914.
+
+Sources: [Patent assignee data](https://patents.google.com/patent/US835575)
+
 ## Assigned to
 
 - [Union Typewriter Comp](../companies/union.md) (10)

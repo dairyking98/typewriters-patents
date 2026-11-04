@@ -1,8 +1,8 @@
 # Langguth, Robert
 
-## Assigned to
+## Machine
 
-- [ROBERT LANGGUTH](../companies/langguth.md) (4)
+No machine of theirs has been found yet.
 
 ## Patents (4)
 

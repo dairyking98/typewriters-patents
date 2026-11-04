@@ -1,13 +1,13 @@
 # Cahill, Thaddeus
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Cahill](../machines/cahill.md) (1893)
 
 ## Assigned to
 
 - [James B. Lambie + E. Hilton Jackson + George Frederick Cahill +  Arthur T. Cahill](../companies/lambie.md) (5)
-- [Ellis-Southwick Comp](../companies/ellis.md) (2)
+- [Ellis Spear + John T. Schaaf + E. Hilton Jackson + Joseph J. Darlington](../companies/ellis-spear.md) (2)
 
 ## Patents (17)
 

@@ -57,7 +57,7 @@ Earliest patent here that mentions it: [US175051](../patents/US175051.md), 1876,
 
 The Sholes and Glidden layout, which Remington's success made the norm; rivals such as the Ideal (DHIATENSOR) layout lost out.
 
-Earliest patent here that mentions it: [US207559](../patents/US207559.md), 1878, Sholes, C. Latham. 25 patents in the library deal with it. First machine in the Lexikon with it: [Remington 2](../machines/remington-2.md) (1879). Share of new machines (keyboard = QWERTY-type keyboard): 1850s 0/10, 1860s 0/9, 1870s 4/10, 1880s 5/50, 1890s 55/138, 1900s 125/158, 1910s 101/121, 1920s 164/180, 1930s 156/167. **Today:** Still the standard layout of computer and phone keyboards.
+Earliest patent here that mentions it: [US207559](../patents/US207559.md), 1878, Sholes, C. Latham. 25 patents in the library deal with it. First machine in the Lexikon with it: [Remington 2](../machines/remington-2.md) (1879). Share of new machines (keyboard = QWERTY-type keyboard): 1850s 0/10, 1860s 0/10, 1870s 4/10, 1880s 5/52, 1890s 56/143, 1900s 126/159, 1910s 101/121, 1920s 164/180, 1930s 156/167. **Today:** Still the standard layout of computer and phone keyboards.
 
 ### Shift key (case shift)
 

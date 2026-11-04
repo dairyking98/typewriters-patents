@@ -1,6 +1,6 @@
 # Moya, Hidalgo
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Imperial A](../machines/imperial-a.md) (1908)
 - [Imperial B](../machines/imperial-b.md) (1915)

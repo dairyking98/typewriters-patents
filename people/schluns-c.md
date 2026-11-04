@@ -1,6 +1,6 @@
 # Schlüns, Carl
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Stolzenberg-Fortuna / Fortuna](../machines/stolzenberg-fortuna-fortuna.md) (1922)
 - [Fortuna 4](../machines/fortuna-4.md) (1928)
@@ -8,7 +8,7 @@
 - [Mercedes 3 / 4 / 5](../machines/mercedes-3-4-5.md) (1911)
 - [Mercedes 4](../machines/mercedes-4.md) (1924)
 - [Mercedes 5](../machines/mercedes-5.md) (1926)
-- [Mercedes 6 Expreß (S 6)](../machines/mercedes-6-expre-s-6.md) (1930)
+- [Mercedes 6 Expreß (S 6)](../machines/mercedes-6-express-s-6.md) (1930)
 - [Mercedes Favorit (S 5)](../machines/mercedes-favorit-s-5.md) (1932)
 - [Klein-Mercedes, 33, Prima, Selecta, Superba](../machines/klein-mercedes-33-prima-selecta-superba.md) (1931)
 - [Mercedes Prima](../machines/mercedes-prima.md) (1933)

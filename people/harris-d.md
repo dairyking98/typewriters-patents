@@ -1,6 +1,6 @@
 # Harris, De Witt C
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Rex 4](../machines/rex-4.md) (1911)
 - [Rex 10](../machines/rex-10.md) (1918)

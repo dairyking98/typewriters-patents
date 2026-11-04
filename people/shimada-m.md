@@ -1,5 +1,11 @@
 # Shimada, Minokichi
 
+## Machine
+
+Their machine is in the library: [Shimada](../machines/shimada.md), [Shimada 2](../machines/shimada-2.md). Japanese kanji typewriters of the Shimada type, patented from 1918; the library already holds the 1938 Shimada and Shimada 2 index machines from the Shimada Typewriter Works.
+
+Sources: [Wikipedia Japanese typewriter](https://en.wikipedia.org/wiki/Japanese_typewriter)
+
 ## Patents (23)
 
 | Patent | Date | Title | Carrier | Index score |

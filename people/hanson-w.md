@@ -1,6 +1,6 @@
 # Hanson, Walter H
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Hanson-Lee](../machines/hanson-lee.md) (1899)
 

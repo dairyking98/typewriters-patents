@@ -31,9 +31,12 @@ tags: ["machine"]
 | Sales | very few |
 | Price when new | $12, 60 marks |
 
-## Patents (0)
+## Patents (2)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US314996](../patents/US314996.md) | 1885 | Burridge, Lee S; Marshman, Newman R | Type Writing Machine | medium | inventor = designer; patent 1885, machine 1884; both typebar |
+| [US315386](../patents/US315386.md) | 1885 | Burridge, Lee S; Marshman, Newman R | Type Writing Machine | medium | inventor = designer; patent 1885, machine 1884; both typebar |
 
 ## Same maker
 

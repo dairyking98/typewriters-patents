@@ -5,16 +5,18 @@
 - [Union Typewriter Comp](../companies/union.md) (7)
 - [Yost Writing Machine Comp](../companies/yost.md) (5)
 - [Jackson Typewriter Comp](../companies/jackson.md) (5)
-- [Augustus L. Hoffman + Frederic S. Converse + Frederic J. Leach](../companies/augustus.md) (5)
 - [Wyckoff](../companies/wyckoff.md) (2)
-- [Jacob Felbel](../companies/felbel.md) (1)
+- [Writing Machine Manufacturing Comp](../companies/writing.md) (1)
+- [Steiger to Felbel](../companies/steiger.md) (1)
 - [Remington Typewriter Comp](../companies/remington.md) (1)
 
-## Patents (26)
+## Patents (28)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
+| [US400200](../patents/US400200.md) | 1889-03-26 | Type-Writing Machine | typebar | -3.9 |
 | [US411623](../patents/US411623.md) | 1889-09-24 | Type-Writing Machine | typebar | -2.6 |
+| [US441948](../patents/US441948.md) | 1890-12-02 | Type-Writing Machine | typebar | -5.8 |
 | [US442404](../patents/US442404.md) | 1890-12-09 | Mechanical Movement |  | 0.0 |
 | [US452417](../patents/US452417.md) | 1891-05-19 | Type-Writing Machine |  | -7.2 |
 | [US454668](../patents/US454668.md) | 1891-06-23 | Type-Writing Machine |  | -3.9 |

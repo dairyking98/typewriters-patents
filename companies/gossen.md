@@ -20,12 +20,12 @@ Name variants: Gossen & Co G M B H P; Gossen & Co Gmbh P; P. Gossen & Co. GmbH
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
-| [DE801725](../patents/DE801725.md) | 1948-12-07 | P, Gossen & Co G M B H | Protective cover for small typewriters |  |
-| [DE801724](../patents/DE801724.md) | 1948-12-14 | P, Gossen & Co G M B H | Swing key for typewriters, accounting machines and calculating machines |  |
-| [DE810985](../patents/DE810985.md) | 1948-12-14 | P, Gossen & Co G M B H | Line switch for typewriters |  |
-| [DE801726](../patents/DE801726.md) | 1948-12-31 | P, Gossen & Co G M B H | Locking device for protective covers of typewriters or similar devices |  |
-| [DE807626](../patents/DE807626.md) | 1949-03-05 | P, Gossen & Co Gmbh | Automatic ribbon switching on typewriters and similar machines |  |
-| [DE801638](../patents/DE801638.md) | 1949-06-02 | P, Gossen & Co G M B H | Roller freewheel on typewriters, accounting machines and calculating machines |  |
-| [DE802075](../patents/DE802075.md) | 1949-06-02 | P, Gossen & Co G M B H | Stand for small typewriters |  |
-| [DE1622625](../patents/DE1622625.md) | 1949-12-20 | P, Gossen & Co Gmbh | AUTOMATIC RIBBON CHANGE IN WRITING AND SIMILAR MACHINES. |  |
-| [DE835000](../patents/DE835000.md) | 1950-03-05 | P, Gossen & Co G M B H | Type lever drive for typewriters of the lowest type with inclined segment |  |
+| [DE801725](../patents/DE801725.md) | 1948-12-07 |  | Protective cover for small typewriters |  |
+| [DE801724](../patents/DE801724.md) | 1948-12-14 |  | Swing key for typewriters, accounting machines and calculating machines |  |
+| [DE810985](../patents/DE810985.md) | 1948-12-14 |  | Line switch for typewriters |  |
+| [DE801726](../patents/DE801726.md) | 1948-12-31 |  | Locking device for protective covers of typewriters or similar devices |  |
+| [DE807626](../patents/DE807626.md) | 1949-03-05 |  | Automatic ribbon switching on typewriters and similar machines |  |
+| [DE801638](../patents/DE801638.md) | 1949-06-02 |  | Roller freewheel on typewriters, accounting machines and calculating machines |  |
+| [DE802075](../patents/DE802075.md) | 1949-06-02 |  | Stand for small typewriters |  |
+| [DE1622625](../patents/DE1622625.md) | 1949-12-20 |  | AUTOMATIC RIBBON CHANGE IN WRITING AND SIMILAR MACHINES. |  |
+| [DE835000](../patents/DE835000.md) | 1950-03-05 |  | Type lever drive for typewriters of the lowest type with inclined segment |  |

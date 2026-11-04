@@ -12,7 +12,7 @@ strike: "front strike"
 inking: "ribbon"
 shift: "single shift"
 characters: "88"
-patents: 0
+patents: 3
 tags: ["machine"]
 ---
 
@@ -33,9 +33,13 @@ tags: ["machine"]
 | Sales | nicht ganz wenig da..nals: 100 $, 450,- Mk. |
 | Rarity (Lexikon's scale) | 6-7 |
 
-## Patents (0)
+## Patents (3)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US819782](../patents/US819782.md) | 1906 | Moyer, Harvey A; Latta, Emmit G | Type-Writing Machine | confirmed | Moyer, Harvey A's patent for this machine (collector sources, medium confidence) |
+| [US819365](../patents/US819365.md) | 1906 | Moyer, Harvey A; Latta, Emmit G | Type-Writing Machine | confirmed | Moyer, Harvey A's patent for this machine (collector sources, medium confidence) |
+| [US820935](../patents/US820935.md) | 1906 | Moyer, Harvey A. | Type-Writing Machine | confirmed | Moyer, Harvey A's patent for this machine (collector sources, medium confidence) |
 
 ## Same maker
 

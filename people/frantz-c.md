@@ -1,5 +1,9 @@
 # Frantz, Charles T
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Tabulating attachment with spring buffer and lockout (1914), plus reissues.
+
 ## Patents (5)
 
 | Patent | Date | Title | Carrier | Index score |

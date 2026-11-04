@@ -3,14 +3,19 @@
 ## Assigned to
 
 - [Union Typewriter Comp](../companies/union.md) (54)
+- [Gabrielson to Felbel](../companies/gabrielson.md) (4)
 - [Remington Typewriter Comp](../companies/remington.md) (3)
 - [Wyckoff](../companies/wyckoff.md) (2)
+- [Writing Machine Manufacturing Comp](../companies/writing.md) (1)
+- [Steiger to Felbel](../companies/steiger.md) (1)
 - [Yost Writing Machine Comp](../companies/yost.md) (1)
 
-## Patents (76)
+## Patents (82)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
+| [US400200](../patents/US400200.md) | 1889-03-26 | Type-Writing Machine | typebar | -3.9 |
+| [US441948](../patents/US441948.md) | 1890-12-02 | Type-Writing Machine | typebar | -5.8 |
 | [US526774](../patents/US526774.md) | 1894-10-02 | Type-Writng Machine |  | 0.6 |
 | [US574144](../patents/US574144.md) | 1896-12-29 | Type-Writing Machine |  | 0.0 |
 | [US610390](../patents/US610390.md) | 1898-09-06 | Type-Writing Machine |  | 0.0 |
@@ -29,6 +34,10 @@
 | [US685122](../patents/US685122.md) | 1901-10-22 | Type-Writing Machine | typebar | -6.0 |
 | [US685123](../patents/US685123.md) | 1901-10-22 | Type-Writing Machine | typebar | -11.9 |
 | [US686043](../patents/US686043.md) | 1901-11-05 | Type-Writing Machine | typebar | -10.6 |
+| [US687500](../patents/US687500.md) | 1901-11-26 | Type-Writing Machine | typebar | -13.9 |
+| [US696137](../patents/US696137.md) | 1902-03-25 | Type-Writing Machine |  | 0.0 |
+| [US699796](../patents/US699796.md) | 1902-05-13 | Type-Writing Machine |  | -2.9 |
+| [US703339](../patents/US703339.md) | 1902-06-24 | Type-Writing Machine |  | -0.7 |
 | [US709088](../patents/US709088.md) | 1902-09-16 | Type-Writing Machine |  | -3.1 |
 | [US740836](../patents/US740836.md) | 1903-10-06 | Type-Writing Machine |  | -7.8 |
 | [US764935](../patents/US764935.md) | 1904-07-12 | Type-Writing Machine |  | -1.5 |

@@ -1,5 +1,9 @@
 # Blanchard, Virgil W
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own.
+
 ## Assigned to
 
 - [Godfrey Patterson](../companies/godfrey.md) (1)

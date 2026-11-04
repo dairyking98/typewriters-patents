@@ -1,8 +1,14 @@
 # Ellis, Charles S
 
+## Machine
+
+No machine of theirs has been found yet.
+
+Sources: [Patent assignee data](https://patents.google.com/patent/US559125)
+
 ## Assigned to
 
-- [Ellis-Southwick Comp](../companies/ellis.md) (6)
+- [Ellis-Southwick Comp](../companies/ellis-southwick.md) (6)
 
 ## Patents (6)
 

@@ -32,19 +32,23 @@ tags: ["machine"]
 | Price when new | $100, 550 marks |
 | Rarity (Lexikon's scale) | 2-3 |
 
-## Patents (60)
+## Patents (70)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US503735](../patents/US503735.md) | 1893 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1893, machine 1908; both typebar |
 | [US653905](../patents/US653905.md) | 1900 | Brown, Alexander T. | Type-Writing-Machine | medium | inventor = designer; patent 1900, machine 1908; both typebar |
 | [US777071](../patents/US777071.md) | 1904 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1904, machine 1908; both typebar |
+| [US903443](../patents/US903443.md) | 1908 | Brown, Alexander T; Barr, John H | Type-Writing Machine | medium | inventor = designer; patent 1908, machine 1908; both typebar |
 | [US907730](../patents/US907730.md) | 1908 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1908, machine 1908; both typebar |
 | [US922385](../patents/US922385.md) | 1909 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1909, machine 1908; both typebar |
 | [US962418](../patents/US962418.md) | 1910 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1910, machine 1908; both typebar |
 | [US971721](../patents/US971721.md) | 1910 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1910, machine 1908; both typebar |
 | [US984744](../patents/US984744.md) | 1911 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1911, machine 1908; both typebar |
 | [US1000986](../patents/US1000986.md) | 1911 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1911, machine 1908; both typebar |
+| [US1082262](../patents/US1082262.md) | 1913 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1913, machine 1908; granted well after the machine; both typebar |
+| [US1098091](../patents/US1098091.md) | 1914 | Brown, Alexander T. | Type-Writing Machine | medium | inventor = designer; patent 1914, machine 1908; granted well after the machine; both typebar |
+| [US1159645](../patents/US1159645.md) | 1915 | Brown, Alexander T. | Type-Bar Antifriction Bearing | medium | inventor = designer; patent 1915, machine 1908; granted well after the machine; both typebar |
 | [US503736](../patents/US503736.md) | 1893 | Brown, Alexander T. | Ribbon Mechanism for Type-Writing Machines | low | inventor = designer; patent 1893, machine 1908 |
 | [US528142](../patents/US528142.md) | 1894 | Brown, Alexander T. | Type-Writer Inking-Ribbon | low | inventor = designer; patent 1894, machine 1908 |
 | [US615343](../patents/US615343.md) | 1898 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1898, machine 1908 |
@@ -72,6 +76,8 @@ tags: ["machine"]
 | [US885716](../patents/US885716.md) | 1908 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1908 |
 | [US886759](../patents/US886759.md) | 1908 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1908 |
 | [US887584](../patents/US887584.md) | 1908 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1908 |
+| [US889102](../patents/US889102.md) | 1908 | Brown, Alexander T; Briggs, Arthur J | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1908 |
+| [US903442](../patents/US903442.md) | 1908 | Brown, Alexander T; Tomlinson, Charles E | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1908 |
 | [US903444](../patents/US903444.md) | 1908 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1908 |
 | [US910900](../patents/US910900.md) | 1909 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1909, machine 1908 |
 | [US910987](../patents/US910987.md) | 1909 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1909, machine 1908 |
@@ -92,10 +98,14 @@ tags: ["machine"]
 | [US965501](../patents/US965501.md) | 1910 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1908 |
 | [US969836](../patents/US969836.md) | 1910 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1908 |
 | [US974353](../patents/US974353.md) | 1910 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1908 |
+| [US981974](../patents/US981974.md) | 1911 | Brown, Alexander T; Briggs, Arthur J | Type-Writing Machine | low | inventor = designer; patent 1911, machine 1908 |
 | [US985506](../patents/US985506.md) | 1911 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1911, machine 1908 |
 | [US1023808](../patents/US1023808.md) | 1912 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1912, machine 1908 |
 | [US1029101](../patents/US1029101.md) | 1912 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1912, machine 1908 |
 | [US1030500](../patents/US1030500.md) | 1912 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1912, machine 1908 |
+| [US1066075](../patents/US1066075.md) | 1913 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1913, machine 1908; granted well after the machine |
+| [US1098092](../patents/US1098092.md) | 1914 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1908; granted well after the machine |
+| [US1098707](../patents/US1098707.md) | 1914 | Brown, Alexander T. | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1908; granted well after the machine |
 
 ## Same maker
 

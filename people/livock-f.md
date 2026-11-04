@@ -1,6 +1,6 @@
 # Livock, Frederick
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Livock](../machines/livock.md) (1896)
 

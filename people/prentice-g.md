@@ -1,5 +1,9 @@
 # Prentice, George Gordon
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Key-stem and typebar fulcrum-ring details (1890-91) assigned to Yost and Davidson.
+
 ## Assigned to
 
 - [Yost Writing Machine Comp](../companies/yost.md) (1)

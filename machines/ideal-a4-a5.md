@@ -38,7 +38,7 @@ tags: ["machine"]
 
 - 1909 / 1912: typebar. Better ribbon and type guidance and carriage release; A5 sold beside B; A series over 100,000 total.
 
-## Patents (34)
+## Patents (46)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -49,7 +49,10 @@ tags: ["machine"]
 | [US833112](../patents/US833112.md) | 1906 | Barney, Edwin E. | Type-Writing Machine | medium | inventor = designer; patent 1906, machine 1909; both typebar |
 | [US904669](../patents/US904669.md) | 1908 | Barney, Edwin E. | Type-Writing Machine | medium | inventor = designer; patent 1908, machine 1909; both typebar |
 | [US927091](../patents/US927091.md) | 1909 | Barney, Edwin E. | Type-Writing Machine | medium | inventor = designer; patent 1909, machine 1909; both typebar |
+| [US979355](../patents/US979355.md) | 1910 | Tanner, Frank J. | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1910, machine 1909; both typebar |
+| [US1048974](../patents/US1048974.md) | 1912 | Jones, Iwan E; Tanner, Frank J | Type-Writer | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1912, machine 1909; both typebar |
 | [US1064421](../patents/US1064421.md) | 1913 | Barney, Edwin E. | Type-Writing Machine | medium | inventor = designer; patent 1913, machine 1909; both typebar |
+| [US1164056](../patents/US1164056.md) | 1915 | Barr, John H; Barney, Edwin E | Type-Writing Machine | medium | inventor = designer; patent 1915, machine 1909; granted well after the machine; both typebar |
 | [US546292](../patents/US546292.md) | 1895 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1895, machine 1909; carrier differs (wheel vs typebar) |
 | [US648062](../patents/US648062.md) | 1900 | Barney, Edwin Earl | Type-Writing Machine | low | inventor = designer; patent 1900, machine 1909 |
 | [US657978](../patents/US657978.md) | 1900 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1900, machine 1909 |
@@ -60,22 +63,31 @@ tags: ["machine"]
 | [US891453](../patents/US891453.md) | 1908 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1909 |
 | [US893422](../patents/US893422.md) | 1908 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1909 |
 | [US896680](../patents/US896680.md) | 1908 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1909 |
+| [US896791](../patents/US896791.md) | 1908 | Barney, Edwin E; Steele, Herbert H | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1909 |
 | [US902519](../patents/US902519.md) | 1908 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1908, machine 1909 |
+| [US912508](../patents/US912508.md) | 1909 | Tanner, Frank J. | Tabulating Device for Type-Writing Machines | low | inventor surname = designer; the only inventor of that surname in those years; patent 1909, machine 1909 |
 | [US920521](../patents/US920521.md) | 1909 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1909, machine 1909 |
 | [US921662](../patents/US921662.md) | 1909 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1909, machine 1909 |
 | [US923106](../patents/US923106.md) | 1909 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1909, machine 1909 |
+| [US929896](../patents/US929896.md) | 1909 | Tanner, Frank J; Griffin, Ellsworth | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1909, machine 1909 |
 | [US935575](../patents/US935575.md) | 1909 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1909, machine 1909 |
+| [US938350](../patents/US938350.md) | 1909 | Tanner, Frank J; Jones, Iwan E | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1909, machine 1909 |
 | [US939583](../patents/US939583.md) | 1909 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1909, machine 1909 |
 | [US942535](../patents/US942535.md) | 1909 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1909, machine 1909 |
 | [US949257](../patents/US949257.md) | 1910 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1909 |
 | [US954912](../patents/US954912.md) | 1910 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1909 |
 | [US957178](../patents/US957178.md) | 1910 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1909 |
+| [US964135](../patents/US964135.md) | 1910 | Tanner, Frank J; Jones, Iwan E | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1910, machine 1909 |
 | [US967706](../patents/US967706.md) | 1910 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1909 |
 | [US973844](../patents/US973844.md) | 1910 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1909 |
-| [US979355](../patents/US979355.md) | 1910 | Tanner, Frank J. | Type-Writing Machine | low | inventor surname = designer; patent 1910, machine 1909; both typebar |
+| [US996538](../patents/US996538.md) | 1911 | Tanner, Frank J; Griffin, Ellsworth | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1911, machine 1909 |
 | [US1003084](../patents/US1003084.md) | 1911 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1911, machine 1909 |
 | [US1007840](../patents/US1007840.md) | 1911 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1911, machine 1909 |
+| [US1012113](../patents/US1012113.md) | 1911 | Tanner, Frank J; Jones, Iwan E | Paper-Feeding Mechanism for Type-Writing Machines | low | inventor surname = designer; the only inventor of that surname in those years; patent 1911, machine 1909 |
 | [US1025669](../patents/US1025669.md) | 1912 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1912, machine 1909 |
+| [US1115483](../patents/US1115483.md) | 1914 | Barney, Edwin Earl | Type-Writing Machine | low | inventor = designer; patent 1914, machine 1909; granted well after the machine |
+| [US1125922](../patents/US1125922.md) | 1915 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1915, machine 1909; granted well after the machine |
+| [US1133697](../patents/US1133697.md) | 1915 | Barney, Edwin E. | Type-Writing Machine | low | inventor = designer; patent 1915, machine 1909; granted well after the machine |
 
 ## Same maker
 

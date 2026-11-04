@@ -1,5 +1,5 @@
 ---
-description: "6,269 US patents (1829–1951) and 423 typewriters made in USA: by decade, by kind, the inventors, the mechanisms they worked on, and the machines."
+description: "6,269 US patents (1829–1951) and 434 typewriters made in USA: by decade, by kind, the inventors, the mechanisms they worked on, and the machines."
 ---
 
 # USA
@@ -9,7 +9,7 @@ description: "6,269 US patents (1829–1951) and 423 typewriters made in USA: by
 | Patents in the library | 6,269 (1829–1951), 6,266 read and summarised |
 | Issued by | the US Patent Office |
 | Text on the patent pages | Google Patents OCR |
-| Machines made here | 423 (1829–1939) |
+| Machines made here | 434 (1829–1939) |
 
 The core of the library: a list of typewriter patents compiled by class and title, with the text, drawings and patent classes from Google Patents. The text is Google's OCR of the printed patent, so expect misread words; every page links the PDF.
 
@@ -234,7 +234,7 @@ All 6,269 are listed, with the rest of the library, in [Patents A–Z](../patent
 
 ## Machines made here
 
-Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind not known: 14. From Dingwerth's Lexikon; the patents column counts the patents linked to each machine with high confidence, from any country.
+Typebar machines: 297 · Index machines: 65 · Type-element machines: 56 · Kind not known: 16. From Dingwerth's Lexikon; the patents column counts the patents linked to each machine with high confidence, from any country.
 
 | Machine | Year | Maker | Kind | Patents |
 |---|---|---|---|---|
@@ -247,6 +247,7 @@ Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind
 | [Beach](../machines/beach.md) | 1856 |  | typebar |  |
 | [Cooper](../machines/cooper.md) | 1856 |  | index |  |
 | [Pratt](../machines/pratt.md) | 1863 |  | type element |  |
+| [Halstead](../machines/halstead.md) | 1865 |  | typebar | [US124437](../patents/US124437.md), [US202024](../patents/US202024.md) |
 | [House](../machines/house.md) | 1865 |  |  |  |
 | [Sholes-Glidden](../machines/sholes-glidden.md) | 1868 |  |  |  |
 | [Sholes-Glidden](../machines/sholes-glidden-2.md) | 1872 |  | typebar |  |
@@ -258,11 +259,11 @@ Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind
 | [Remington 3](../machines/remington-3.md) | 1879 | Remington Typewriter Comp | typebar |  |
 | [Remington 4](../machines/remington-4.md) | 1879 | Remington Typewriter Comp | typebar |  |
 | [Slocum](../machines/slocum.md) | 1879 |  | typebar |  |
-| [Caligraph 1](../machines/caligraph-1.md) | 1880 | American Writing Machine Comp | typebar |  |
+| [Caligraph 1](../machines/caligraph-1.md) | 1880 | American Writing Machine Comp | typebar | [US285096](../patents/US285096.md), [US295469](../patents/US295469.md), [US304770](../patents/US304770.md) |
 | [Hall 1](../machines/hall-1.md) | 1880 | Hall Type Writer Co | index |  |
 | [Mc Kinley](../machines/mc-kinley.md) | 1880 |  | index |  |
 | [Crandall No. 4](../machines/crandall-no-4.md) | 1881 | Crandall Type-Writer Comp | type element |  |
-| [Caligraph 2](../machines/caligraph-2.md) | 1882 | American Writing Machine Comp | typebar |  |
+| [Caligraph 2](../machines/caligraph-2.md) | 1882 | American Writing Machine Comp | typebar | [US285096](../patents/US285096.md), [US295469](../patents/US295469.md), [US304770](../patents/US304770.md), [US313973](../patents/US313973.md) +3 |
 | [Horton Index](../machines/horton-index.md) | 1883 |  | index |  |
 | [Columbia Index 1](../machines/columbia-index-1.md) | 1884 | Columbia Typewriter Mfg. Co | index |  |
 | [Hammond 1](../machines/hammond-1.md) | 1884 | Hammond Typewriter Comp | type element |  |
@@ -277,37 +278,40 @@ Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind
 | [Fitch 1](../machines/fitch-1.md) | 1886 |  | typebar |  |
 | [Remington 5](../machines/remington-5.md) | 1886 | Wyckoff | typebar |  |
 | [World 1](../machines/world-1.md) | 1886 | Typewriter Improvement Comp | index |  |
+| [Axial](../machines/axial.md) | 1887 | Axial Type Writer Company | index | [US357878](../patents/US357878.md), [US371997](../patents/US371997.md) |
 | [Bar-Lock 1](../machines/bar-lock-1.md) | 1887 | Columbia Typewriter Mfg. Co | typebar |  |
-| [Brooks](../machines/brooks.md) | 1887 | United States Wireless Printing Telegraph Comp | typebar |  |
-| [Cash](../machines/cash.md) | 1887 | Typograph Comp | typebar |  |
+| [Brooks](../machines/brooks.md) | 1887 | United Typewriter & Supplies Co | typebar |  |
+| [Cash](../machines/cash.md) | 1887 | Typograph Comp | typebar | [US372516](../patents/US372516.md), [US372602](../patents/US372602.md), [US425931](../patents/US425931.md), [US427500](../patents/US427500.md) +1 |
 | [Crown (Rund)](../machines/crown-rund.md) | 1887 | Crown Typewriter Mfg. Co | typebar |  |
 | [Hall 2](../machines/hall-2.md) | 1887 | Hall Type Writer Co | index |  |
 | [Odell 1 (Gerade)](../machines/odell-1-gerade.md) | 1887 | Odell Typewriter Co | index | [US457840](../patents/US457840.md) |
 | [Pocket](../machines/pocket.md) | 1887 | Pocket Typewriter Co | index |  |
 | [Sun Index 2](../machines/sun-index-2.md) | 1887 | Sun Typewriter Co | index |  |
-| [Boston](../machines/boston.md) | 1888 | Boston Type Writer Company | index |  |
+| [Boston](../machines/boston.md) | 1888 | Boston Type Writer Company | index | [US410266](../patents/US410266.md) |
 | [Crown Index 1](../machines/crown-index-1.md) | 1888 | National Meter Co | index |  |
 | [Fitch 2 A](../machines/fitch-2-a.md) | 1888 | Brady Manufactoring Co | typebar |  |
+| [Hamilton Automatic](../machines/hamilton-automatic.md) | 1888 | Hamilton Type-Writer Comp | typebar | [US357665](../patents/US357665.md), [US357666](../patents/US357666.md), [US357667](../patents/US357667.md), [US357668](../patents/US357668.md) +6 |
 | [Odell 1 A (Rund)](../machines/odell-1-a-rund.md) | 1888 | Odell Typewriter Co | index | [US457840](../patents/US457840.md) |
 | [Odell 1 B](../machines/odell-1-b.md) | 1888 | Odell Typewriter Co | index | [US457840](../patents/US457840.md) |
 | [Rapid 1 (Vierreihig)](../machines/rapid-1-vierreihig.md) | 1888 | Mead | typebar |  |
 | [Smith Premier 1](../machines/smith-premier-1.md) | 1888 | Smith Premier Typewriter Comp | typebar |  |
 | [Bar-Lock 2, 3](../machines/bar-lock-2-3.md) | 1889 | Columbia Typewriter Mfg. Co | typebar |  |
 | [Century Index](../machines/century-index.md) | 1889 | Hall Type Writer Co | index | [US453593](../patents/US453593.md) |
-| [Merritt](../machines/merritt.md) | 1889 | Lyon Manufactoring Co | index |  |
-| [National](../machines/national.md) | 1889 | National Typewriter Comp | typebar | [US449640](../patents/US449640.md), [US472836](../patents/US472836.md), [US490235](../patents/US490235.md), [US507189](../patents/US507189.md) |
-| [Yost 1](../machines/yost-1.md) | 1889 | Yost Writing Machine Comp | typebar | [US429710](../patents/US429710.md) |
-| [Yost 2](../machines/yost-2.md) | 1889 | Yost Writing Machine Comp | typebar | [US429710](../patents/US429710.md) |
+| [Merritt](../machines/merritt.md) | 1889 | Lyon Manufactoring Co | index | [US434991](../patents/US434991.md), [US440360](../patents/US440360.md), [US440574](../patents/US440574.md), [US442129](../patents/US442129.md) +1 |
+| [National](../machines/national.md) | 1889 | National Typewriter Comp | typebar | [US449640](../patents/US449640.md), [US472836](../patents/US472836.md), [US490235](../patents/US490235.md), [US507189](../patents/US507189.md) +1 |
+| [Yost 1](../machines/yost-1.md) | 1889 | Yost Writing Machine Comp | typebar | [US420566](../patents/US420566.md), [US420567](../patents/US420567.md), [US427652](../patents/US427652.md), [US428438](../patents/US428438.md) +11 |
+| [Yost 2](../machines/yost-2.md) | 1889 | Yost Writing Machine Comp | typebar | [US420566](../patents/US420566.md), [US420567](../patents/US420567.md), [US427652](../patents/US427652.md), [US428438](../patents/US428438.md) +11 |
+| [Alexis](../machines/alexis.md) | 1890 | Alexis Manufacturing Co | index | [US423644](../patents/US423644.md) |
 | [American Standard](../machines/american-standard.md) | 1890 |  | typebar |  |
 | [Burns](../machines/burns.md) | 1890 | Bums Typewriter Co | typebar |  |
-| [Caligraph 3](../machines/caligraph-3.md) | 1890 | American Writing Machine Comp | typebar | [US408061](../patents/US408061.md) |
+| [Caligraph 3](../machines/caligraph-3.md) | 1890 | American Writing Machine Comp | typebar | [US285096](../patents/US285096.md), [US295469](../patents/US295469.md), [US304770](../patents/US304770.md), [US313973](../patents/US313973.md) +7 |
 | [Dollar Typewriter](../machines/dollar-typewriter.md) | 1890 | R.Ingersoll & Bros | index |  |
-| [Essex 1, 2](../machines/essex-1-2.md) | 1890 | Essex Typewriter Comp | type element |  |
+| [Essex 1, 2](../machines/essex-1-2.md) | 1890 | Essex Typewriter Comp | type element | [US441197](../patents/US441197.md), [US441198](../patents/US441198.md), [US441257](../patents/US441257.md) |
 | [Gilman](../machines/gilman.md) | 1890 | Gilman Typewniter Co | index |  |
 | [Hammond 1B Univers.](../machines/hammond-1b-univers.md) | 1890 |  | type element |  |
 | [Lasar](../machines/lasar.md) | 1890 | Lasar Typewris= Co | typebar |  |
-| [Munson 1](../machines/munson-1.md) | 1890 | Munson Type Writer Comp | type element | [US446394](../patents/US446394.md) |
-| [Pierce](../machines/pierce.md) | 1890 |  | typebar |  |
+| [Munson 1](../machines/munson-1.md) | 1890 | Munson Type Writer Comp | type element | [US446394](../patents/US446394.md), [US474350](../patents/US474350.md) |
+| [Pierce](../machines/pierce.md) | 1890 |  | typebar | [US419217](../patents/US419217.md), [US446638](../patents/US446638.md) |
 | [World 2](../machines/world-2.md) | 1890 | Typewriter Improvement Comp | index |  |
 | [Blickensderfer 2](../machines/blickensderfer-2.md) | 1891 | Blickensderfer Manufacturing Comp | type element | [US410662](../patents/US410662.md), [US432295](../patents/US432295.md), [US432296](../patents/US432296.md), [US432297](../patents/US432297.md) +11 |
 | [Blickensderfer 3](../machines/blickensderfer-3.md) | 1891 | Blickensderfer Manufacturing Comp | type element | [US410662](../patents/US410662.md), [US432295](../patents/US432295.md), [US432296](../patents/US432296.md), [US432297](../patents/US432297.md) +11 |
@@ -316,11 +320,11 @@ Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind
 | [Franklin 1, 2](../machines/franklin-1-2.md) | 1891 | Franklin Typewriter Co | typebar |  |
 | [Hammond 1B Ideal](../machines/hammond-1b-ideal.md) | 1891 | Hammond Typewriter Comp | type element |  |
 | [Odell 2](../machines/odell-2.md) | 1891 | Odell Typewriter Co | index | [US457840](../patents/US457840.md) |
-| [Peoples](../machines/peoples.md) | 1891 | Garvin Machine Comp | index |  |
+| [Peoples](../machines/peoples.md) | 1891 | Garvin Machine Co | index |  |
 | [Rapid 2 (Dreireihig)](../machines/rapid-2-dreireihig.md) | 1891 | Mead | typebar |  |
 | [Williams 1 C](../machines/williams-1-c.md) | 1891 | Williams Typewriter Comp | typebar |  |
 | [Blickensderfer 4](../machines/blickensderfer-4.md) | 1892 | Blickensderfer Manufacturing Comp | type element | [US410662](../patents/US410662.md), [US432295](../patents/US432295.md), [US432296](../patents/US432296.md), [US432297](../patents/US432297.md) +11 |
-| [Daugherty](../machines/daugherty.md) | 1892 | Daugherty Typewriting Comp | typebar | [US553153](../patents/US553153.md), [US556460](../patents/US556460.md) |
+| [Daugherty](../machines/daugherty.md) | 1892 | Daugherty Typewriting Comp | typebar | [US553153](../patents/US553153.md), [US556460](../patents/US556460.md), [US610801](../patents/US610801.md) |
 | [Duplex 1](../machines/duplex-1.md) | 1892 | Duplex Typewriter Comp | typebar |  |
 | [Eckels](../machines/eckels.md) | 1892 |  | type element |  |
 | [Franklin 3, 4](../machines/franklin-3-4.md) | 1892 | Franklin Typewriter Co | typebar |  |
@@ -328,27 +332,31 @@ Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind
 | [International 2](../machines/international-2.md) | 1892 | Parish Manufactoring Co | typebar |  |
 | [Kent](../machines/kent.md) | 1892 | Kent Writing Machine Co | type element |  |
 | [Simplex Type Writer](../machines/simplex-type-writer.md) | 1892 | Simplex Typewr. Co | index |  |
+| [Wilson Type-Writer](../machines/wilson-type-writer.md) | 1892 |  | index | [US487897](../patents/US487897.md), [US510222](../patents/US510222.md) |
 | [American Index](../machines/american-index.md) | 1893 | American Typewriter Co | index | [US510214](../patents/US510214.md) |
 | [Bar-Lock 4, 5](../machines/bar-lock-4-5.md) | 1893 | Columbia Typewniter Mfg. Co | typebar |  |
 | [Blickensderfer 5 (A)](../machines/blickensderfer-5-a.md) | 1893 | Blickensderfer Manufacturing Comp | type element | [US410662](../patents/US410662.md), [US432295](../patents/US432295.md), [US432296](../patents/US432296.md), [US432297](../patents/US432297.md) +11 |
 | [Cahill](../machines/cahill.md) | 1893 | Cahill Writing Machine Co | typebar |  |
 | [Crandall No. 3](../machines/crandall-no-3.md) | 1893 | Crandali Machine Co | type element |  |
 | [Oliver 1](../machines/oliver-1.md) | 1893 | Oliver Typewriter Comp | typebar |  |
-| [Crary](../machines/crary.md) | 1894 | Garvin Machine Comp | typebar |  |
+| [Crary](../machines/crary.md) | 1894 | Garvin Machine Co | typebar |  |
 | [Crown Index 2](../machines/crown-index-2.md) | 1894 | National Meter Co | index |  |
+| [Edison Mimeograph](../machines/edison-mimeograph.md) | 1894 | A. B. Dick Comp | index | [US533530](../patents/US533530.md), [US545403](../patents/US545403.md), [US549632](../patents/US549632.md), [US558582](../patents/US558582.md) |
 | [Edland 2](../machines/edland-2.md) | 1894 | Liberty Mfg. Co | index |  |
-| [Fisher 1](../machines/fisher-1.md) | 1894 | Fisher Book Typewriter Comp | typebar |  |
-| [Hartford 1](../machines/hartford-1.md) | 1894 | Hartford Typewriter Comp | typebar |  |
+| [Fisher 1](../machines/fisher-1.md) | 1894 | Fisher Book Typewriter Comp | typebar | [US632680](../patents/US632680.md), [US632681](../patents/US632681.md), [US632682](../patents/US632682.md), [US637749](../patents/US637749.md) +12 |
+| [Hartford 1](../machines/hartford-1.md) | 1894 | Hartford Typewriter Comp | typebar | [US635957](../patents/US635957.md) |
+| [Kleidograph](../machines/kleidograph.md) | 1894 | Garvin Machine Co |  | [US521397](../patents/US521397.md), [US529571](../patents/US529571.md), [US529572](../patents/US529572.md) |
 | [Larson](../machines/larson.md) | 1894 |  | index |  |
 | [Odell 3](../machines/odell-3.md) | 1894 | Odell Typewriter Co | index | [US457840](../patents/US457840.md) |
-| [Remington 6](../machines/remington-6.md) | 1894 | Wyckoff | typebar |  |
+| [Remington 6](../machines/remington-6.md) | 1894 | Wyckoff | typebar | [US572289](../patents/US572289.md), [US586351](../patents/US586351.md), [US598653](../patents/US598653.md) |
 | [Victor Index](../machines/victor-index.md) | 1894 | Tilton Manufacturing Comp | index |  |
-| [Yost 4 - 9](../machines/yost-4-9.md) | 1894 | Yost Writing Machine Comp | typebar | [US429710](../patents/US429710.md) |
+| [Yost 4 - 9](../machines/yost-4-9.md) | 1894 | Yost Writing Machine Comp | typebar | [US420566](../patents/US420566.md), [US420567](../patents/US420567.md), [US427652](../patents/US427652.md), [US428438](../patents/US428438.md) +14 |
 | [Blickensderfer 5 (B)](../machines/blickensderfer-5-b.md) | 1895 | Blickensderfer Manufacturing Comp | type element | [US410662](../patents/US410662.md), [US432295](../patents/US432295.md), [US432296](../patents/US432296.md), [US432297](../patents/US432297.md) +11 |
-| [Caligraph 4](../machines/caligraph-4.md) | 1895 | American Writing Machine Comp | typebar | [US408061](../patents/US408061.md) |
+| [Caligraph 4](../machines/caligraph-4.md) | 1895 | American Writing Machine Comp | typebar | [US285096](../patents/US285096.md), [US295469](../patents/US295469.md), [US304770](../patents/US304770.md), [US313973](../patents/US313973.md) +7 |
 | [Duplex 2](../machines/duplex-2.md) | 1895 | Duplex Typewriter Comp | typebar |  |
 | [Excelsior Script](../machines/excelsior-script.md) | 1895 | Excelsior Script and Typewniting Co | typebar |  |
-| [Fox 1](../machines/fox-1.md) | 1895 | Fox Machine Comp | typebar |  |
+| [Ford](../machines/ford.md) | 1895 | Ford Typewriter Co | typebar | [US456808](../patents/US456808.md), [US472870](../patents/US472870.md), [USRE11339](../patents/USRE11339.md), [US546138](../patents/US546138.md) |
+| [Fox 1](../machines/fox-1.md) | 1895 | Fox Machine Comp | typebar | [US614943](../patents/US614943.md), [US633826](../patents/US633826.md), [US633827](../patents/US633827.md), [US656785](../patents/US656785.md) +3 |
 | [Hammond 2 Ideal](../machines/hammond-2-ideal.md) | 1895 | Hammond Typewriter Comp | type element |  |
 | [Hammond 2 Universal](../machines/hammond-2-universal.md) | 1895 | Hammond Typewriter Comp | type element |  |
 | [Jewett 2](../machines/jewett-2.md) | 1895 | Jewett Typewriter Comp | typebar |  |
@@ -360,67 +368,67 @@ Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind
 | [Bar-Lock 7](../machines/bar-lock-7.md) | 1896 | Columbia Typewriter Mfg. Co | typebar |  |
 | [Eureka](../machines/eureka.md) | 1896 | World Type Writer Comp | index |  |
 | [Eureka](../machines/eureka-2.md) | 1896 | Simplex Typewr. Co | index |  |
-| [Fisher 2](../machines/fisher-2.md) | 1896 | Fisher Book Typewriter Comp | typebar | [US632680](../patents/US632680.md), [US632682](../patents/US632682.md), [US637749](../patents/US637749.md), [USRE11707](../patents/USRE11707.md) +3 |
+| [Fisher 2](../machines/fisher-2.md) | 1896 | Fisher Book Typewriter Comp | typebar | [US632680](../patents/US632680.md), [US632681](../patents/US632681.md), [US632682](../patents/US632682.md), [US637749](../patents/US637749.md) +13 |
 | [Franklin 5, 6](../machines/franklin-5-6.md) | 1896 | Franklin Typewriter Co | typebar |  |
 | [Granville Automatic](../machines/granville-automatic.md) | 1896 | Granville Manufactoring Co | typebar |  |
-| [Hartford 2](../machines/hartford-2.md) | 1896 | Hartford Typewriter Comp | typebar |  |
+| [Hartford 2](../machines/hartford-2.md) | 1896 | Hartford Typewriter Comp | typebar | [US635957](../patents/US635957.md) |
 | [Lambert](../machines/lambert.md) | 1896 | Lambert Typewriter Co. u.a | type element |  |
 | [Rem-Sho 1](../machines/rem-sho-1.md) | 1896 | Remington Typewriter Comp | typebar | [US524185](../patents/US524185.md), [US527542](../patents/US527542.md), [US527543](../patents/US527543.md), [US527544](../patents/US527544.md) +4 |
-| [Remington 7](../machines/remington-7.md) | 1896 | Wyckoff | typebar |  |
+| [Remington 7](../machines/remington-7.md) | 1896 | Wyckoff | typebar | [US572289](../patents/US572289.md), [US586351](../patents/US586351.md), [US598653](../patents/US598653.md) |
 | [Smith Premier 3](../machines/smith-premier-3.md) | 1896 | Smith Premier Typewriter Comp | typebar |  |
 | [Smith Premier 4](../machines/smith-premier-4.md) | 1896 | Smith Premier Typewriter Comp | typebar |  |
-| [Underwood 2](../machines/underwood-2.md) | 1896 | Wagner Typewriter Comp | typebar | [US624135](../patents/US624135.md), [US660231](../patents/US660231.md) |
+| [Underwood 2](../machines/underwood-2.md) | 1896 | Wagner Typewriter Comp | typebar | [US624135](../patents/US624135.md), [US648578](../patents/US648578.md), [US650438](../patents/US650438.md), [US660231](../patents/US660231.md) +6 |
 | [Williams 2](../machines/williams-2.md) | 1896 | Williams Typewriter Comp | typebar |  |
 | [Williams 3](../machines/williams-3.md) | 1896 | Williams Typewriter Comp | typebar |  |
 | [Yetman](../machines/yetman.md) | 1896 | Yetman Typewriter-Transmitter Comp | typebar |  |
 | [Blickensderfer 7](../machines/blickensderfer-7.md) | 1897 | Blickensderfer Manufacturing Comp | type element | [US410662](../patents/US410662.md), [US432295](../patents/US432295.md), [US432296](../patents/US432296.md), [US432297](../patents/US432297.md) +11 |
 | [Burridge](../machines/burridge.md) | 1897 |  |  |  |
-| [Caligraph 5](../machines/caligraph-5.md) | 1897 | American Writing Machine Comp | typebar | [US408061](../patents/US408061.md) |
-| [Caligraph 6, 7](../machines/caligraph-6-7.md) | 1897 | American Writing Machine Comp | typebar | [US408061](../patents/US408061.md) |
-| [Chicago 2](../machines/chicago-2.md) | 1897 | Munson Type Writer Comp | type element | [US446394](../patents/US446394.md), [US548726](../patents/US548726.md) |
+| [Caligraph 5](../machines/caligraph-5.md) | 1897 | American Writing Machine Comp | typebar | [US285096](../patents/US285096.md), [US295469](../patents/US295469.md), [US304770](../patents/US304770.md), [US313973](../patents/US313973.md) +7 |
+| [Caligraph 6, 7](../machines/caligraph-6-7.md) | 1897 | American Writing Machine Comp | typebar | [US285096](../patents/US285096.md), [US295469](../patents/US295469.md), [US304770](../patents/US304770.md), [US313973](../patents/US313973.md) +7 |
+| [Chicago 2](../machines/chicago-2.md) | 1897 | Munson Type Writer Comp | type element | [US446394](../patents/US446394.md), [US474350](../patents/US474350.md), [US548726](../patents/US548726.md) |
 | [Densmore 2](../machines/densmore-2.md) | 1897 | Densmore Typewriter Comp | typebar |  |
 | [Densmore 3](../machines/densmore-3.md) | 1897 | Densmore Typewriter Comp | typebar |  |
-| [Elliott & Hatch 1](../machines/elliott-hatch-1.md) | 1897 | Elliott-Fisher Comp | typebar | [US665774](../patents/US665774.md) |
+| [Elliott & Hatch 1](../machines/elliott-hatch-1.md) | 1897 | Elliott-Fisher Comp | typebar | [US620125](../patents/US620125.md), [US665774](../patents/US665774.md) |
 | [Jewett 5](../machines/jewett-5.md) | 1897 | Jewett Typewriter Comp | typebar |  |
 | [Pittsburg 9](../machines/pittsburg-9.md) | 1897 | Pittsburg Writing Machine Co | typebar |  |
 | [Rem-Sho 2](../machines/rem-sho-2.md) | 1897 | Remington Typewriter Comp | typebar | [US524185](../patents/US524185.md), [US527542](../patents/US527542.md), [US527543](../patents/US527543.md), [US527544](../patents/US527544.md) +4 |
 | [Rem-Sho 3](../machines/rem-sho-3.md) | 1897 | Remington Typewriter Comp | typebar | [US524185](../patents/US524185.md), [US527542](../patents/US527542.md), [US527543](../patents/US527543.md), [US527544](../patents/US527544.md) +4 |
-| [American Double Wheel](../machines/american-double-wheel.md) | 1898 | American Typewriter Co | type element |  |
+| [American Double Wheel](../machines/american-double-wheel.md) | 1898 | American Typewriter Co | type element | [US599397](../patents/US599397.md) |
 | [Commercial Visible 1](../machines/commercial-visible-1.md) | 1898 | Commercial Visible Typewriter Co | type element |  |
-| [Elliott & Hatch 2](../machines/elliott-hatch-2.md) | 1898 | Elliott-Fisher Comp | typebar | [US665774](../patents/US665774.md) |
-| [Fox 2, 3](../machines/fox-2-3.md) | 1898 | Fox Machine Comp | typebar | [US697430](../patents/US697430.md) |
+| [Elliott & Hatch 2](../machines/elliott-hatch-2.md) | 1898 | Elliott-Fisher Comp | typebar | [US620125](../patents/US620125.md), [US665774](../patents/US665774.md) |
+| [Fox 2, 3](../machines/fox-2-3.md) | 1898 | Fox Machine Comp | typebar | [US614943](../patents/US614943.md), [US633826](../patents/US633826.md), [US633827](../patents/US633827.md), [US656785](../patents/US656785.md) +10 |
 | [Hazen](../machines/hazen.md) | 1898 |  | index |  |
 | [Jackson](../machines/jackson.md) | 1898 | Jackson Typewriter Comp | typebar |  |
-| [Manhattan A](../machines/manhattan-a.md) | 1898 | Manhattan Typewriter Comp | typebar |  |
-| [Manhattan B](../machines/manhattan-b.md) | 1898 | Manhattan Typewriter Comp | typebar |  |
+| [Manhattan A](../machines/manhattan-a.md) | 1898 | Manhattan Typewriter Comp | typebar | [US580953](../patents/US580953.md), [US585783](../patents/US585783.md), [US593432](../patents/US593432.md), [US627141](../patents/US627141.md) +3 |
+| [Manhattan B](../machines/manhattan-b.md) | 1898 | Manhattan Typewriter Comp | typebar | [US580953](../patents/US580953.md), [US585783](../patents/US585783.md), [US593432](../patents/US593432.md), [US627141](../patents/US627141.md) +3 |
 | [Rem-Sho 5](../machines/rem-sho-5.md) | 1898 | Rem.-Sholes Co | typebar |  |
-| [Remington 8](../machines/remington-8.md) | 1898 | Wyckoff | typebar |  |
+| [Remington 8](../machines/remington-8.md) | 1898 | Wyckoff | typebar | [US572289](../patents/US572289.md), [US586351](../patents/US586351.md), [US598653](../patents/US598653.md) |
 | [Shimer](../machines/shimer.md) | 1898 | Shimer ) Typewriter Co. * | typebar |  |
 | [American Armstrong 2](../machines/american-armstrong-2.md) | 1899 | American (Williams) Typewriter Co | typebar |  |
 | [Bar-Lock 8, 9](../machines/bar-lock-8-9.md) | 1899 | Columbia Typewriter Mfg. Co | typebar |  |
-| [Dart](../machines/dart.md) | 1899 | Dart Marking Machine Co | index |  |
+| [Dart](../machines/dart.md) | 1899 | Dart Marking Machine Co | index | [US441068](../patents/US441068.md) |
 | [Hanson-Lee](../machines/hanson-lee.md) | 1899 |  | typebar |  |
 | [Index Visible](../machines/index-visible.md) | 1899 | Index Typewriter Co | type element |  |
 | [Keystone](../machines/keystone.md) | 1899 | Keystone Typewriter Comp | type element |  |
 | [New Simplex 2](../machines/new-simplex-2.md) | 1899 | Simplex Typewr. Co | index |  |
 | [Bar-Lock 10, 11](../machines/bar-lock-10-11.md) | 1900 | Columbia Typewriter Mfg. Co | typebar |  |
 | [Century Typenhebel](../machines/century-typenhebel.md) | 1900 | Century Machine Comp | typebar |  |
-| [Dactyle](../machines/dactyle.md) | 1900 | Blickensderfer Manufacturing Comp | type element | [US410662](../patents/US410662.md), [US432296](../patents/US432296.md), [US457298](../patents/US457298.md), [US457333](../patents/US457333.md) +3 |
-| [Elliott & Hatch 3](../machines/elliott-hatch-3.md) | 1900 | Elliott-Fisher Comp | typebar | [US665774](../patents/US665774.md) |
+| [Dactyle](../machines/dactyle.md) | 1900 | Blickensderfer Manufacturing Comp | type element | [US410662](../patents/US410662.md), [US432295](../patents/US432295.md), [US432296](../patents/US432296.md), [US432297](../patents/US432297.md) +11 |
+| [Elliott & Hatch 3](../machines/elliott-hatch-3.md) | 1900 | Elliott-Fisher Comp | typebar | [US620125](../patents/US620125.md), [US665774](../patents/US665774.md) |
 | [Simplex Little Giant](../machines/simplex-little-giant.md) | 1900 | Simplex Typewr. Co | index |  |
 | [Smith Premier 5](../machines/smith-premier-5.md) | 1900 | Smith Premier Typewriter Comp | typebar |  |
 | [Smith Premier 6](../machines/smith-premier-6.md) | 1900 | Smith Premier Typewriter Comp | typebar |  |
 | [Stearns 2, 4](../machines/stearns-2-4.md) | 1900 | E.C .Steams & Co | typebar |  |
 | [Underwood 3](../machines/underwood-3.md) | 1900 |  | typebar |  |
-| [Underwood 4](../machines/underwood-4.md) | 1900 | Wagner Typewriter Comp | typebar | [US624135](../patents/US624135.md), [US660231](../patents/US660231.md), [US672969](../patents/US672969.md), [US699354](../patents/US699354.md) +2 |
-| [Underwood 5](../machines/underwood-5.md) | 1900 | Wagner Typewriter Comp | typebar | [US624135](../patents/US624135.md), [US660231](../patents/US660231.md), [US672969](../patents/US672969.md), [US699354](../patents/US699354.md) +2 |
+| [Underwood 4](../machines/underwood-4.md) | 1900 | Wagner Typewriter Comp | typebar | [US624135](../patents/US624135.md), [US648578](../patents/US648578.md), [US650438](../patents/US650438.md), [US660231](../patents/US660231.md) +6 |
+| [Underwood 5](../machines/underwood-5.md) | 1900 | Wagner Typewriter Comp | typebar | [US624135](../patents/US624135.md), [US648578](../patents/US648578.md), [US650438](../patents/US650438.md), [US660231](../patents/US660231.md) +6 |
 | [Williams 4](../machines/williams-4.md) | 1900 | Williams Typewriter Comp | typebar |  |
 | [American Armstrong 5](../machines/american-armstrong-5.md) | 1901 | American Typewriter Co | typebar |  |
 | [Blickensd. Electric 1](../machines/blickensd-electric-1.md) | 1901 | Blickensderfer Manufacturing Comp | type element | [US410662](../patents/US410662.md), [US432295](../patents/US432295.md), [US432296](../patents/US432296.md), [US432297](../patents/US432297.md) +11 |
 | [Ennis](../machines/ennis.md) | 1901 | Electric Typewriter Comp. Inc | type element |  |
-| [Niagara](../machines/niagara.md) | 1901 | Blickensderfer Manufacturing Comp | index |  |
+| [Niagara](../machines/niagara.md) | 1901 | Blickensderfer Manufacturing Comp | index | [US410662](../patents/US410662.md), [US432295](../patents/US432295.md), [US432296](../patents/US432296.md), [US432297](../patents/US432297.md) +11 |
 | [Official](../machines/official.md) | 1901 | Fabrik in Ligov bei Leningrad | type element |  |
-| [Rem-Sho 7](../machines/rem-sho-7.md) | 1901 | Fay-Sholes Comp | typebar |  |
+| [Rem-Sho 7](../machines/rem-sho-7.md) | 1901 | Fay-Sholes Comp | typebar | [US578692](../patents/US578692.md), [US578693](../patents/US578693.md), [US629437](../patents/US629437.md), [US685753](../patents/US685753.md) |
 | [Sholes Visible 1](../machines/sholes-visible-1.md) | 1901 | A. D. Meiselbach Typewriter Co | typebar |  |
 | [Simplex Special A](../machines/simplex-special-a.md) | 1901 | Simplex Typewr. Co | index |  |
 | [Sun 2, 4](../machines/sun-2-4.md) | 1901 | Sun Typewriter Co | typebar |  |
@@ -429,62 +437,63 @@ Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind
 | [Densmore 4](../machines/densmore-4.md) | 1902 | Densmore Typewriter Comp | typebar |  |
 | [Densmore 5, 6](../machines/densmore-5-6.md) | 1902 | Densmore Typewriter Comp | typebar |  |
 | [Eagle](../machines/eagle.md) | 1902 | Eagle Typewriter Co | type element |  |
-| [Fox 4 - 8](../machines/fox-4-8.md) | 1902 | Fox Machine Comp | typebar | [US697430](../patents/US697430.md) |
+| [Fox 4 - 8](../machines/fox-4-8.md) | 1902 | Fox Machine Comp | typebar | [US614943](../patents/US614943.md), [US633826](../patents/US633826.md), [US633827](../patents/US633827.md), [US656785](../patents/US656785.md) +10 |
 | [Moon Hopkins](../machines/moon-hopkins.md) | 1902 | Moon-Hopkins Billing Machine Comp | typebar |  |
-| [Oliver 3](../machines/oliver-3.md) | 1902 | Oliver Typewriter Comp | typebar | [US693057](../patents/US693057.md), [US799490](../patents/US799490.md) |
+| [Oliver 3](../machines/oliver-3.md) | 1902 | Oliver Typewriter Comp | typebar | [US693057](../patents/US693057.md), [US799490](../patents/US799490.md), [US895671](../patents/US895671.md), [US922027](../patents/US922027.md) |
 | [Pittsburg 10](../machines/pittsburg-10.md) | 1902 | Pittsburg Writing Machine Co | typebar |  |
-| [Postal 1](../machines/postal-1.md) | 1902 | Postal Typewriter Co | type element |  |
+| [Postal 1](../machines/postal-1.md) | 1902 | Postal Typewriter Co | type element | [US755545](../patents/US755545.md) |
 | [Sun 3](../machines/sun-3.md) | 1902 | Sun Typewriter Co | typebar |  |
-| [Yost 10 - 14](../machines/yost-10-14.md) | 1902 | Yost Writing Machine Comp | typebar | [US429710](../patents/US429710.md) |
+| [Yost 10 - 14](../machines/yost-10-14.md) | 1902 | Yost Writing Machine Comp | typebar | [US420566](../patents/US420566.md), [US420567](../patents/US420567.md), [US427652](../patents/US427652.md), [US428438](../patents/US428438.md) +14 |
 | [Bar-Lock Columbia](../machines/bar-lock-columbia.md) | 1903 | Columbia Typewriter Mfg. Co | typebar |  |
 | [Bennington](../machines/bennington.md) | 1903 | Bennington Typewriter Co | typebar |  |
 | [Elliott-Fisher 1](../machines/elliott-fisher-1.md) | 1903 | Elliott-Fisher Comp | typebar |  |
-| [Mc Cool](../machines/mc-cool.md) | 1903 | Acme-Keystone Manufacturing Comp | type element |  |
-| [Postal 3](../machines/postal-3.md) | 1903 | Postal Typewriter Co | type element |  |
-| [Rem-Sho 9](../machines/rem-sho-9.md) | 1903 | Fay-Sholes Comp | typebar |  |
+| [Mc Cool](../machines/mc-cool.md) | 1903 | Acme-Keystone Manufacturing Comp | type element | [US964045](../patents/US964045.md), [US964046](../patents/US964046.md), [US1012884](../patents/US1012884.md) |
+| [Postal 3](../machines/postal-3.md) | 1903 | Postal Typewriter Co | type element | [US755545](../patents/US755545.md) |
+| [Rem-Sho 9](../machines/rem-sho-9.md) | 1903 | Fay-Sholes Comp | typebar | [US578692](../patents/US578692.md), [US578693](../patents/US578693.md), [US629437](../patents/US629437.md), [US685753](../patents/US685753.md) |
 | [Remington 9](../machines/remington-9.md) | 1903 | Wyckoff | typebar |  |
 | [Franklin 9, 10](../machines/franklin-9-10.md) | 1904 | Franklin Typewriter Co | typebar |  |
-| [L. C. Smith 2](../machines/l-c-smith-2.md) | 1904 | L. C. Smith and Bros. Typewriter Comp | typebar | [US747545](../patents/US747545.md), [US750274](../patents/US750274.md), [US753972](../patents/US753972.md), [US822938](../patents/US822938.md) +4 |
+| [L. C. Smith 2](../machines/l-c-smith-2.md) | 1904 | L. C. Smith and Bros. Typewriter Comp | typebar | [US747545](../patents/US747545.md), [US750274](../patents/US750274.md), [US753972](../patents/US753972.md), [US798079](../patents/US798079.md) +16 |
 | [Monarch 1](../machines/monarch-1.md) | 1904 | Monarch Typewriter Comp | typebar |  |
 | [Monarch 2](../machines/monarch-2.md) | 1904 | Monarch Typewriter Comp | typebar |  |
 | [Odell 4](../machines/odell-4.md) | 1904 | Odell Typewriter Co | index | [US457840](../patents/US457840.md) |
-| [Oliver 4](../machines/oliver-4.md) | 1904 | Oliver Typewriter Comp | typebar | [US693057](../patents/US693057.md), [US799490](../patents/US799490.md), [US895671](../patents/US895671.md) |
+| [Oliver 4](../machines/oliver-4.md) | 1904 | Oliver Typewriter Comp | typebar | [US693057](../patents/US693057.md), [US799490](../patents/US799490.md), [US895671](../patents/US895671.md), [US922027](../patents/US922027.md) |
 | [Williams 6](../machines/williams-6.md) | 1904 | Williams Typewriter Comp | typebar |  |
 | [American Armstrong 7](../machines/american-armstrong-7.md) | 1905 | American Typewriter Co | typebar |  |
-| [Fox 15, 16](../machines/fox-15-16.md) | 1905 | Fox Machine Comp | typebar | [US697430](../patents/US697430.md) |
-| [Hammond 12 Ideal](../machines/hammond-12-ideal.md) | 1905 | Hammond Typewriter Comp | type element |  |
-| [Hammond 12 Universal](../machines/hammond-12-universal.md) | 1905 | Hammond Typewriter Comp | type element |  |
-| [Hartford 3](../machines/hartford-3.md) | 1905 | Hartford Typewriter Comp | typebar |  |
-| [L. C. Smith 1](../machines/l-c-smith-1.md) | 1905 | L. C. Smith and Bros. Typewriter Comp | typebar | [US747545](../patents/US747545.md), [US750274](../patents/US750274.md), [US753972](../patents/US753972.md), [US822938](../patents/US822938.md) +5 |
-| [Postal 5](../machines/postal-5.md) | 1905 | Postal Typewriter Co | type element | [US713685](../patents/US713685.md), [US717506](../patents/US717506.md) |
+| [Fox 15, 16](../machines/fox-15-16.md) | 1905 | Fox Machine Comp | typebar | [US614943](../patents/US614943.md), [US633826](../patents/US633826.md), [US633827](../patents/US633827.md), [US656785](../patents/US656785.md) +10 |
+| [Hammond 12 Ideal](../machines/hammond-12-ideal.md) | 1905 | Hammond Typewriter Comp | type element | [US1041071](../patents/US1041071.md) |
+| [Hammond 12 Universal](../machines/hammond-12-universal.md) | 1905 | Hammond Typewriter Comp | type element | [US1041071](../patents/US1041071.md) |
+| [Hartford 3](../machines/hartford-3.md) | 1905 | Hartford Typewriter Comp | typebar | [US635957](../patents/US635957.md) |
+| [L. C. Smith 1](../machines/l-c-smith-1.md) | 1905 | L. C. Smith and Bros. Typewriter Comp | typebar | [US747545](../patents/US747545.md), [US750274](../patents/US750274.md), [US753972](../patents/US753972.md), [US798079](../patents/US798079.md) +17 |
+| [Postal 5](../machines/postal-5.md) | 1905 | Postal Typewriter Co | type element | [US713685](../patents/US713685.md), [US717506](../patents/US717506.md), [US755545](../patents/US755545.md) |
 | [Rem-Sho 10, 11](../machines/rem-sho-10-11.md) | 1905 | RemingtonSholes Co | typebar |  |
-| [Royal Grand](../machines/royal-grand.md) | 1905 | Royal Typewriter Comp | typebar |  |
-| [Sterling 1](../machines/sterling-1.md) | 1905 | Sterling Typewriter Comp | type element |  |
+| [Royal Grand](../machines/royal-grand.md) | 1905 | Royal Typewriter Comp | typebar | [US822208](../patents/US822208.md), [US822858](../patents/US822858.md), [US823121](../patents/US823121.md), [US827976](../patents/US827976.md) +58 |
+| [Sterling 1](../machines/sterling-1.md) | 1905 | Sterling Typewriter Comp | type element | [US1025204](../patents/US1025204.md), [US1050997](../patents/US1050997.md) |
 | [Travis](../machines/travis.md) | 1905 | Philadelphia Typewriter Comp | type element | [US461865](../patents/US461865.md) |
 | [Cram](../machines/cram.md) | 1906 | Cram Writing Machien Comp | index |  |
-| [Fox 23](../machines/fox-23.md) | 1906 | Fox Machine Comp | typebar | [US697430](../patents/US697430.md) |
-| [Fox 24](../machines/fox-24.md) | 1906 | Fox Machine Comp | typebar | [US697430](../patents/US697430.md) |
-| [Fox 25 - 28](../machines/fox-25-28.md) | 1906 | Fox Machine Comp | typebar | [US697430](../patents/US697430.md) |
+| [Fox 23](../machines/fox-23.md) | 1906 | Fox Machine Comp | typebar | [US614943](../patents/US614943.md), [US633826](../patents/US633826.md), [US633827](../patents/US633827.md), [US656785](../patents/US656785.md) +10 |
+| [Fox 24](../machines/fox-24.md) | 1906 | Fox Machine Comp | typebar | [US614943](../patents/US614943.md), [US633826](../patents/US633826.md), [US633827](../patents/US633827.md), [US656785](../patents/US656785.md) +10 |
+| [Fox 25 - 28](../machines/fox-25-28.md) | 1906 | Fox Machine Comp | typebar | [US614943](../patents/US614943.md), [US633826](../patents/US633826.md), [US633827](../patents/US633827.md), [US656785](../patents/US656785.md) +10 |
 | [Monarch 3, 4](../machines/monarch-3-4.md) | 1906 | Monarch Typewriter Comp | typebar |  |
 | [Postal 6](../machines/postal-6.md) | 1906 | Postal Typewriter Co | type element |  |
-| [Royal 1 - 4](../machines/royal-1-4.md) | 1906 | Royal Typewriter Comp | typebar |  |
+| [Royal 1 - 4](../machines/royal-1-4.md) | 1906 | Royal Typewriter Comp | typebar | [US822208](../patents/US822208.md), [US822858](../patents/US822858.md), [US823121](../patents/US823121.md), [US827976](../patents/US827976.md) +65 |
 | [Simplex Spezial 1](../machines/simplex-spezial-1.md) | 1906 | Simplex Typewr. Co | index |  |
 | [Sun 2 Aluminium](../machines/sun-2-aluminium.md) | 1906 | Sun Typewriter Co | typebar |  |
 | [Bar-Lock 12](../machines/bar-lock-12.md) | 1907 | Columbia Typewriter Mfg. Co | typebar |  |
 | [Blickensderfer 8](../machines/blickensderfer-8.md) | 1907 | Blickensderfer Manufacturing Comp | type element | [US472692](../patents/US472692.md), [US472693](../patents/US472693.md), [US472694](../patents/US472694.md), [US472695](../patents/US472695.md) +2 |
 | [Emerson 1](../machines/emerson-1.md) | 1907 | Emerson Typewriter Comp | typebar | [US936833](../patents/US936833.md), [US936834](../patents/US936834.md), [US950196](../patents/US950196.md) |
-| [L. C. Smith 3, 4](../machines/l-c-smith-3-4.md) | 1907 | L. C. Smith and Bros. Typewriter Comp | typebar | [US747545](../patents/US747545.md), [US750274](../patents/US750274.md), [US753972](../patents/US753972.md), [US822938](../patents/US822938.md) +12 |
+| [Fisher (Chicago)](../machines/fisher-chicago.md) | 1907 | Fisher Book Typewriter Comp | typebar | [US874056](../patents/US874056.md), [US874057](../patents/US874057.md), [US874058](../patents/US874058.md), [US874059](../patents/US874059.md) +2 |
+| [L. C. Smith 3, 4](../machines/l-c-smith-3-4.md) | 1907 | L. C. Smith and Bros. Typewriter Comp | typebar | [US747545](../patents/US747545.md), [US750274](../patents/US750274.md), [US753972](../patents/US753972.md), [US798079](../patents/US798079.md) +20 |
 | [Oliver 5](../machines/oliver-5.md) | 1907 | Oliver Typewriter Comp | typebar | [US693057](../patents/US693057.md), [US799490](../patents/US799490.md), [US895671](../patents/US895671.md), [US922027](../patents/US922027.md) |
 | [Oliver 6](../machines/oliver-6.md) | 1907 | Oliver Typewriter Comp | typebar | [US693057](../patents/US693057.md), [US799490](../patents/US799490.md), [US895671](../patents/US895671.md), [US922027](../patents/US922027.md) |
 | [Standard Folding 1](../machines/standard-folding-1.md) | 1907 | Rose Typewriter Co | typebar |  |
 | [Sun 6](../machines/sun-6.md) | 1907 | Sun Typewriter Co | typebar |  |
-| [Triumph Visible Co machine, 1907](../machines/triumph-visible-co-1907.md) | 1907 | TRIUMPH WERKE NUERNBERG AG | typebar |  |
+| [Triumph Visible Co machine, 1907](../machines/triumph-visible-co-1907.md) | 1907 | TRIUMPH WERKE NUERNBERG AG | typebar | [US644515](../patents/US644515.md), [US644516](../patents/US644516.md), [US726222](../patents/US726222.md) |
 | [Victor 1](../machines/victor-1.md) | 1907 | Victor Typewr.Co | typebar |  |
-| [American Armstrong 8](../machines/american-armstrong-8.md) | 1908 | American Typewriter Co |  |  |
-| [Burnett](../machines/burnett.md) | 1908 | Bumett Typewriter Co | typebar |  |
+| [American Armstrong 8](../machines/american-armstrong-8.md) | 1908 | American Typewriter Co |  | [US599397](../patents/US599397.md) |
+| [Burnett](../machines/burnett.md) | 1908 | Bumett Typewriter Co | typebar | [US644515](../patents/US644515.md), [US644516](../patents/US644516.md), [US726222](../patents/US726222.md) |
 | [Pittsburg 11](../machines/pittsburg-11.md) | 1908 | Pittsburg Writing Machine Co | typebar |  |
 | [Remington 10](../machines/remington-10.md) | 1908 | Remington Typewriter Comp | typebar |  |
-| [Secor 2](../machines/secor-2.md) | 1908 | Secor Typewriter Comp | typebar | [US982885](../patents/US982885.md), [US1033124](../patents/US1033124.md) |
+| [Secor 2](../machines/secor-2.md) | 1908 | Secor Typewriter Comp | typebar | [US982885](../patents/US982885.md), [US1033124](../patents/US1033124.md), [US1140190](../patents/US1140190.md) |
 | [Smith Premier 10](../machines/smith-premier-10.md) | 1908 | Smith Premier Typewriter Comp | typebar |  |
 | [Star](../machines/star.md) | 1908 | Sun Typewriter Co | typebar |  |
 | [Yost 15 - 19](../machines/yost-15-19.md) | 1908 | Yost Writing Machine Comp | typebar | [US568645](../patents/US568645.md), [US572737](../patents/US572737.md), [US572845](../patents/US572845.md), [US720762](../patents/US720762.md) +6 |
@@ -493,25 +502,26 @@ Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind
 | [Duke](../machines/duke.md) | 1909 | Duke Typewriter Co | typebar |  |
 | [Emerson 3](../machines/emerson-3.md) | 1909 | Emerson Typewriter Comp | typebar | [US936833](../patents/US936833.md), [US936834](../patents/US936834.md), [US950196](../patents/US950196.md) |
 | [Empire 2 (Canada)](../machines/empire-2-canada.md) | 1909 | Williams Typewriter Comp | typebar |  |
-| [L. C. Smith 6](../machines/l-c-smith-6.md) | 1909 | L. C. Smith and Bros. Typewriter Comp | typebar | [US747545](../patents/US747545.md), [US750274](../patents/US750274.md), [US753972](../patents/US753972.md), [US822938](../patents/US822938.md) +14 |
+| [L. C. Smith 6](../machines/l-c-smith-6.md) | 1909 | L. C. Smith and Bros. Typewriter Comp | typebar | [US747545](../patents/US747545.md), [US750274](../patents/US750274.md), [US753972](../patents/US753972.md), [US798079](../patents/US798079.md) +20 |
+| [Nickerson Automatic](../machines/nickerson-automatic.md) | 1909 | Nickerson Typewriter Comp | typebar | [US576146](../patents/US576146.md), [US913038](../patents/US913038.md), [US913039](../patents/US913039.md), [US914667](../patents/US914667.md) +1 |
 | [Sholes Visible 2](../machines/sholes-visible-2.md) | 1909 | A. D. Meiselbach Typewriter Co | typebar |  |
 | [Sun Standard](../machines/sun-standard.md) | 1909 | Sun Typewriter Co | typebar |  |
 | [Wirt](../machines/wirt.md) | 1909 |  | type element |  |
 | [Bennett](../machines/bennett.md) | 1910 | Elliott-Fisher Comp | type element |  |
 | [Blickensderfer 6](../machines/blickensderfer-6.md) | 1910 | Blickensderfer Manufacturing Comp | type element |  |
 | [Darling (B)](../machines/darling-b.md) | 1910 | R.Ingersoll & Bros | index |  |
-| [Ellis](../machines/ellis.md) | 1910 | Ellis-Southwick Comp | typebar |  |
+| [Ellis](../machines/ellis.md) | 1910 | Ellis Adding-Typewriter Co. (Newark, New Jersey) | typebar |  |
 | [Linowriter](../machines/linowriter.md) | 1910 | Empire Type Foundry | typebar |  |
 | [Remington 11](../machines/remington-11.md) | 1910 | Remington Typewriter Comp | typebar |  |
 | [Sun 2 A](../machines/sun-2-a.md) | 1910 |  | typebar |  |
 | [Sun 2 B](../machines/sun-2-b.md) | 1910 | Sun Typewriter Co | typebar |  |
 | [Victor 2](../machines/victor-2.md) | 1910 | Victor Typewr.Co | typebar |  |
 | [Visigraph](../machines/visigraph.md) | 1910 | Visigraph Typewriter Mfg. Co | typebar |  |
-| [L. C. Smith 7](../machines/l-c-smith-7.md) | 1911 | L. C. Smith and Bros. Typewriter Comp | typebar | [US747545](../patents/US747545.md), [US750274](../patents/US750274.md), [US753972](../patents/US753972.md), [US822938](../patents/US822938.md) +17 |
+| [L. C. Smith 7](../machines/l-c-smith-7.md) | 1911 | L. C. Smith and Bros. Typewriter Comp | typebar | [US747545](../patents/US747545.md), [US750274](../patents/US750274.md), [US753972](../patents/US753972.md), [US798079](../patents/US798079.md) +20 |
 | [Pittsburg 12](../machines/pittsburg-12.md) | 1911 | Pittsburg Writing Machine Co | typebar |  |
 | [Rex 4](../machines/rex-4.md) | 1911 | Harris Typewriter Manufacturing Comp | typebar | [US1114757](../patents/US1114757.md), [US1115068](../patents/US1115068.md), [US1115069](../patents/US1115069.md), [US1115070](../patents/US1115070.md) +1 |
-| [Royal 5 - 8](../machines/royal-5-8.md) | 1911 | Royal Typewriter Comp | typebar |  |
-| [Corona 3](../machines/corona-3.md) | 1912 | Corona Typewriter Comp. Inc | typebar | [US1113576](../patents/US1113576.md), [US1116476](../patents/US1116476.md), [US1121031](../patents/US1121031.md), [US1121032](../patents/US1121032.md) +18 |
+| [Royal 5 - 8](../machines/royal-5-8.md) | 1911 | Royal Typewriter Comp | typebar | [US822208](../patents/US822208.md), [US822858](../patents/US822858.md), [US823121](../patents/US823121.md), [US827976](../patents/US827976.md) +73 |
+| [Corona 3](../machines/corona-3.md) | 1912 | Corona Typewriter Comp. Inc | typebar | [US1113576](../patents/US1113576.md), [US1116476](../patents/US1116476.md), [US1121031](../patents/US1121031.md), [US1121032](../patents/US1121032.md) +20 |
 | [Nocoblick](../machines/nocoblick.md) | 1912 | Blickensderfer Manufacturing Comp | type element |  |
 | [Peirce](../machines/peirce.md) | 1912 | Peirce Accounting Machine Co | typebar |  |
 | [Star Neues Modell](../machines/star-neues-modell.md) | 1912 | Sun Typewriter Co | typebar |  |
@@ -522,21 +532,21 @@ Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind
 | [Hammond Multiplex](../machines/hammond-multiplex.md) | 1913 | Hammond Typewriter Comp | type element |  |
 | [Hammond Multiplex](../machines/hammond-multiplex-2.md) | 1913 | Hammond Typewriter Comp | type element |  |
 | [Smith Premier Ratiotyp](../machines/smith-premier-ratiotyp.md) | 1913 | Smith Premier Typewriter Comp | typebar |  |
-| [Zalsho](../machines/zalsho.md) | 1913 | Lawrence Manufacturing Comp. Ltd | typebar | [US1112851](../patents/US1112851.md) |
+| [Zalsho](../machines/zalsho.md) | 1913 | Lawrence Manufacturing Comp. Ltd | typebar | [US1111868](../patents/US1111868.md), [US1112851](../patents/US1112851.md) |
 | [Alexander (1)](../machines/alexander-1.md) | 1914 | Alexander Typewriter Co | typebar |  |
 | [Alexander (2)](../machines/alexander-2.md) | 1914 | Alexander Typewriter Co | typebar |  |
-| [Blick-Bar](../machines/blick-bar.md) | 1914 | Blickensderfer Manufacturing Comp | typebar |  |
+| [Blick-Bar](../machines/blick-bar.md) | 1914 | Blickensderfer Manufacturing Comp | typebar | [US819365](../patents/US819365.md), [US819782](../patents/US819782.md), [US820935](../patents/US820935.md) |
 | [Blickensderfer 9](../machines/blickensderfer-9.md) | 1914 | Blickensderfer Manufacturing Comp | type element |  |
 | [Elliott-Fisher 2](../machines/elliott-fisher-2.md) | 1914 | Elliott-Fisher Comp | typebar |  |
 | [Monarch 3 Wahl](../machines/monarch-3-wahl.md) | 1914 | Monarch Typewriter Comp | typebar |  |
 | [Oliver 7, 8](../machines/oliver-7-8.md) | 1914 | Oliver Typewriter Comp | typebar | [US693057](../patents/US693057.md), [US799490](../patents/US799490.md), [US895671](../patents/US895671.md), [US922027](../patents/US922027.md) |
 | [Remington Junior](../machines/remington-junior.md) | 1914 | Smith Premier Typewriter Comp | typebar | [US835233](../patents/US835233.md), [US933048](../patents/US933048.md), [US942853](../patents/US942853.md), [US943643](../patents/US943643.md) +6 |
-| [Royal 10](../machines/royal-10.md) | 1914 | Royal Typewriter Comp | typebar |  |
+| [Royal 10](../machines/royal-10.md) | 1914 | Royal Typewriter Comp | typebar | [US822208](../patents/US822208.md), [US822858](../patents/US822858.md), [US823121](../patents/US823121.md), [US827976](../patents/US827976.md) +73 |
 | [Smith Premier Simplex](../machines/smith-premier-simplex.md) | 1914 | Smith Premier Typewriter Comp | typebar |  |
 | [Woodstock 3](../machines/woodstock-3.md) | 1914 | WOODSTOCK TYPEWRITER COMPANY | typebar |  |
 | [Atlas](../machines/atlas.md) | 1915 | Atlas Typewriter Co | typebar |  |
 | [Burroughs (A)](../machines/burroughs-a.md) | 1915 | BURROUGHS ADDING MACHINE CO |  |  |
-| [Noiseless 1](../machines/noiseless-1.md) | 1915 | Noiseless Typewriter Comp |  | [US1104359](../patents/US1104359.md), [US1121018](../patents/US1121018.md), [US1122764](../patents/US1122764.md), [US1146578](../patents/US1146578.md) +1 |
+| [Noiseless 1](../machines/noiseless-1.md) | 1915 | Noiseless Typewriter Comp |  | [US981657](../patents/US981657.md), [US1084347](../patents/US1084347.md), [US1104359](../patents/US1104359.md), [US1121018](../patents/US1121018.md) +3 |
 | [Oliver 9](../machines/oliver-9.md) | 1915 | Oliver Typewriter Comp | typebar | [US693057](../patents/US693057.md), [US799490](../patents/US799490.md), [US895671](../patents/US895671.md), [US922027](../patents/US922027.md) |
 | [Woodstock 4](../machines/woodstock-4.md) | 1915 | WOODSTOCK TYPEWRITER COMPANY | typebar |  |
 | [Woodstock 5](../machines/woodstock-5.md) | 1916 | WOODSTOCK TYPEWRITER COMPANY | typebar |  |
@@ -555,14 +565,14 @@ Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind
 | [Victor 10](../machines/victor-10.md) | 1919 | Victor Typewr.Co | typebar |  |
 | [Allen 9](../machines/allen-9.md) | 1920 | Allen Typewriter Mfg. Co | typebar |  |
 | [Gourland](../machines/gourland.md) | 1920 | GOURLAND TYPEWRITER CORP | typebar |  |
-| [Monarch Pioneer](../machines/monarch-pioneer.md) | 1920 | Remington Typewriter Comp | typebar | [US1016927](../patents/US1016927.md), [US1071383](../patents/US1071383.md), [US1072899](../patents/US1072899.md), [US1096010](../patents/US1096010.md) +3 |
+| [Monarch Pioneer](../machines/monarch-pioneer.md) | 1920 | Remington Typewriter Comp | typebar | [US1016927](../patents/US1016927.md), [US1071383](../patents/US1071383.md), [US1072899](../patents/US1072899.md), [US1096010](../patents/US1096010.md) +4 |
 | [National Portable 5](../machines/national-portable-5.md) | 1920 | Rex Typewriter Co | typebar |  |
 | [Pocket](../machines/pocket-3.md) | 1920 |  | index |  |
 | [Smith, Harry A.](../machines/smith-harry-a.md) | 1920 | L. C. Smith and Bros. Typewriter Comp | typebar |  |
 | [Demountable 1](../machines/demountable-1.md) | 1921 | Demountable Typewriter Co | typebar |  |
 | [Hammond Folding](../machines/hammond-folding.md) | 1921 | Hammond Typewriter Comp |  |  |
 | [Noiseless Portable](../machines/noiseless-portable.md) | 1921 | Noiseless Typewriter Comp | typebar |  |
-| [Remington Port. 1, 2](../machines/remington-port-1-2.md) | 1921 | Remington Typewriter Comp | typebar | [US1016927](../patents/US1016927.md), [US1060292](../patents/US1060292.md), [US1061639](../patents/US1061639.md), [US1071383](../patents/US1071383.md) +19 |
+| [Remington Port. 1, 2](../machines/remington-port-1-2.md) | 1921 | Remington Typewriter Comp | typebar | [US1016927](../patents/US1016927.md), [US1060292](../patents/US1060292.md), [US1061639](../patents/US1061639.md), [US1071383](../patents/US1071383.md) +25 |
 | [Royal 10 Quiet](../machines/royal-10-quiet.md) | 1921 | Royal Typewriter Comp | typebar |  |
 | [Royal Master 10](../machines/royal-master-10.md) | 1921 | Royal Typewriter Comp | typebar |  |
 | [Smith Premier 30](../machines/smith-premier-30.md) | 1921 | Smith Premier Typewriter Comp | typebar |  |
@@ -584,6 +594,7 @@ Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind
 | [Rochester](../machines/rochester.md) | 1923 | Rochester Industries Inc | typebar |  |
 | [Smith Premier 60](../machines/smith-premier-60.md) | 1923 | Smith Premier Typewriter Comp | typebar |  |
 | [Smith Premier 60](../machines/smith-premier-60-2.md) | 1923 | Smith Premier Typewriter Comp | typebar |  |
+| [Stallman](../machines/stallman.md) | 1923 |  |  |  |
 | [Corona 4](../machines/corona-4.md) | 1924 | L C SMITH & CORONA TYPEWRITERS | typebar |  |
 | [Typen](../machines/typen.md) | 1924 | Wetherill | index |  |
 | [Venus Portable](../machines/venus-portable.md) | 1924 | Venus-Werke Müller & Zentsch | typebar |  |
@@ -598,14 +609,14 @@ Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind
 | [Remington 10 S](../machines/remington-10-s.md) | 1926 | Remington Typewriter Comp | typebar |  |
 | [Remington 21](../machines/remington-21.md) | 1926 | Remington Typewriter Comp | typebar |  |
 | [Remington 30](../machines/remington-30.md) | 1926 | Remington Typewriter Comp | typebar |  |
-| [Remington Portable 3](../machines/remington-portable-3.md) | 1926 | Remington Typewriter Comp | typebar | [US1016927](../patents/US1016927.md), [US1060292](../patents/US1060292.md), [US1061639](../patents/US1061639.md), [US1071383](../patents/US1071383.md) +19 |
+| [Remington Portable 3](../machines/remington-portable-3.md) | 1926 | Remington Typewriter Comp | typebar | [US1016927](../patents/US1016927.md), [US1060292](../patents/US1060292.md), [US1061639](../patents/US1061639.md), [US1071383](../patents/US1071383.md) +25 |
 | [Underwood Port. Universal](../machines/underwood-port-universal.md) | 1926 | Underwood Typewriter Comp | typebar |  |
 | [Hammond Varityper](../machines/hammond-varityper.md) | 1927 | Hammond Typewriter Comp | type element |  |
 | [Smith Premier Portable](../machines/smith-premier-portable-2.md) | 1927 | Smith Premier Typewriter Comp | typebar |  |
 | [Victor Portable](../machines/victor-portable.md) | 1927 | VICTOR ADDING MACHINE COMPANY | typebar |  |
 | [L. C. Smith 8/10](../machines/l-c-smith-8-10.md) | 1928 | L C SMITH & CORONA TYPEWRITERS | typebar |  |
 | [Remington Port. 5](../machines/remington-port-5.md) | 1929 | Remington Typewriter Comp | typebar |  |
-| [Remington Port. Tab](../machines/remington-port-tab.md) | 1929 | Remington Typewriter Comp | typebar | [US1096010](../patents/US1096010.md), [US1106898](../patents/US1106898.md), [US1110407](../patents/US1110407.md), [US1110464](../patents/US1110464.md) +14 |
+| [Remington Port. Tab](../machines/remington-port-tab.md) | 1929 | Remington Typewriter Comp | typebar | [US1087990](../patents/US1087990.md), [US1096010](../patents/US1096010.md), [US1096027](../patents/US1096027.md), [US1106898](../patents/US1106898.md) +18 |
 | [Sampson Permagraph](../machines/sampson-permagraph.md) | 1929 | SAMPSON PERMAGRAPH CO | type element |  |
 | [Smith Premier Port. 35](../machines/smith-premier-port-35.md) | 1929 | Smith Premier Typewriter Comp | typebar |  |
 | [Electromatic](../machines/electromatic.md) | 1930 | ELECTROMATIC TYPEWRITERS INC | typebar |  |
@@ -637,7 +648,7 @@ Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind
 | [Junior Typewriter](../machines/junior-typewriter.md) | 1935 | Louis Marx Co | index |  |
 | [Remington 11 (B)](../machines/remington-11-b.md) | 1935 | Remington Typewriter Comp | typebar |  |
 | [Underwood Master](../machines/underwood-master.md) | 1935 | UnderwoodElliott-Fisher Co | typebar |  |
-| [Royal De Luxe A](../machines/royal-de-luxe-a.md) | 1936 | Royal Typewriter Comp | typebar |  |
+| [Royal De Luxe A](../machines/royal-de-luxe-a.md) | 1936 | Royal Typewriter Comp | typebar | [USD68967](../patents/USD68967.md) |
 | [Royal De Luxe O](../machines/royal-de-luxe-o.md) | 1936 | Royal Typewriter Comp | typebar |  |
 | [Royal Junior](../machines/royal-junior.md) | 1936 | Royal Typewriter Comp | typebar |  |
 | [L. C. Smith Super-Speed](../machines/l-c-smith-super-speed.md) | 1937 | L C SMITH & CORONA TYPEWRITERS | typebar |  |
@@ -654,11 +665,11 @@ Typebar machines: 292 · Index machines: 61 · Type-element machines: 56 · Kind
 | [C.Spiro Manufactoring Co u.a machine, ?](../machines/c-spiro-manufactoring-co-u-a-x.md) |  | C.Spiro Manufactoring Co u.a | typebar |  |
 | [Chicago 3](../machines/chicago-3.md) |  | Munson Type Writer Comp | type element |  |
 | [Crandall 1](../machines/crandall-1.md) |  |  | type element |  |
-| [Oliver 10](../machines/oliver-10.md) |  | Oliver Typewriter Comp | typebar |  |
+| [Oliver 10](../machines/oliver-10.md) |  | Oliver Typewriter Comp | typebar | [US693057](../patents/US693057.md), [US799490](../patents/US799490.md), [US895671](../patents/US895671.md), [US922027](../patents/US922027.md) |
 | [Parish Manufactoring Co machine, ?](../machines/parish-manufactoring-co-x.md) |  | Parish Manufactoring Co | typebar |  |
 | [Remington Rand Inc machine, ?](../machines/remington-rand-inc-x.md) |  | Remington Typewriter Comp | typebar |  |
 | [Remington Typewriter Co machine, ?](../machines/remington-typewriter-co-x.md) |  | Remington Typewriter Comp | typebar |  |
 | [Smith Premier Typewriter Co machine, ?](../machines/smith-premier-typewriter-co-x.md) |  | Smith Premier Typewriter Comp | typebar |  |
 | [UnderwoodElliott-Fisher Co machine, ?](../machines/underwoodelliott-fisher-co-x.md) |  | UnderwoodElliott-Fisher Co | typebar |  |
-| [Zalmon G. Sholes Typewriter Co machine, ?](../machines/zalmon-g-sholes-typewriter-co-x.md) |  | Zalmon G. Sholes Typewriter Comp | typebar |  |
+| [Zalmon G. Sholes Typewriter Co machine, ?](../machines/zalmon-g-sholes-typewriter-co-x.md) |  | Zalmon G. Sholes Typewriter Comp | typebar | [US1029324](../patents/US1029324.md) |
 

@@ -1,9 +1,5 @@
 # Trautmann, Richard
 
-## Assigned to
-
-- [RICHARD TRAUTMANN](../companies/trautmann.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

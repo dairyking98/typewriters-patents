@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1911 |
 | Maker | [Sächs. Strickmasch.- Fabrik Meteor](../companies/sachs.md) |
-| Designer | [Maurer, Ing](../people/maurer-i.md) |
+| Designer | [Maurer](../people/maurer.md) |
 | Country | [Germany](../countries/germany.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |

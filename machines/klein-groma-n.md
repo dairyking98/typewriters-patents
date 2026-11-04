@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | 210,60 marks |
 | Rarity (Lexikon's scale) | 2-3 |
 
-## Patents (5)
+## Patents (7)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -43,6 +43,8 @@ tags: ["machine"]
 | [DE722341](../patents/DE722341.md) | 1942 | Pascher, Leopold Ferdinand | Ribbon switching for typewriters u. like | low | inventor = designer; patent 1942, machine 1938 |
 | [DE722555](../patents/DE722555.md) | 1942 | Pascher, Leopold Ferdinand | Reverse gear clutch for typewriters | low | inventor = designer; patent 1942, machine 1938 |
 | [DE729012](../patents/DE729012.md) | 1942 | Pascher, Leopold | Plunger roller coupling for writing machines | low | inventor = designer; patent 1942, machine 1938 |
+| [DE709186](../patents/DE709186.md) | 1943 | Pascher, Leopold | typewriter | low | inventor = designer; patent 1943, machine 1938; granted well after the machine |
+| [DE732689](../patents/DE732689.md) | 1943 | Pascher, Leopold Ferdinand | typewriter | low | inventor = designer; patent 1943, machine 1938; granted well after the machine |
 
 ## Sources
 

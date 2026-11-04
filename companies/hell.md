@@ -3,7 +3,7 @@
 
 ## Inventors
 
-[Hell, - Rudolf](../people/hell.md) (1)
+[Hell, Rudolf](../people/hell-r.md) (1)
 
 ## Patents assigned (1)
 

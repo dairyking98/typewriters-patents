@@ -1,5 +1,11 @@
 # Worrall, Thomas D
 
+## Machine
+
+No machine built to these patents is known.
+
+Sources: [Google Patents](https://patents.google.com/patent/US336278)
+
 ## Assigned to
 
 - [Worrall Manufacturing Comp](../companies/worrall.md) (1)

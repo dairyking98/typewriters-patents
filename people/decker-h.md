@@ -1,9 +1,5 @@
 # Decker, Heinrich
 
-## Assigned to
-
-- [HEINRICH DECKER](../companies/decker.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

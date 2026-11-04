@@ -1,5 +1,11 @@
 # Doederlein, Ludwig
 
+## Machine
+
+No machine of theirs has been found yet.
+
+Sources: [Patent assignee data](https://patents.google.com/patent/US778229)
+
 ## Assigned to
 
 - [Typewriter Improvement Comp](../companies/improvement.md) (3)

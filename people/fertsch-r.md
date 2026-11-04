@@ -1,9 +1,5 @@
 # Fertsch, Richard
 
-## Assigned to
-
-- [RICHARD FERTSCH](../companies/fertsch.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

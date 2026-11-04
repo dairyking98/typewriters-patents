@@ -5,4 +5,4 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Remington 1](../machines/remington-1.md) | 1877 | early keyboard | typebar | 3 |
+| [Remington 1](../machines/remington-1.md) | 1877 | early keyboard | typebar | 6 |

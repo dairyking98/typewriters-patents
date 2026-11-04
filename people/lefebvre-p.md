@@ -1,9 +1,5 @@
 # Lefebvre, Paul Joseph Louis
 
-## Assigned to
-
-- [PAUL JOSEPH LOUIS LEFEBVRE; VICTOR JEAN JOSEPH DEFAYS](../companies/lefebvre.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

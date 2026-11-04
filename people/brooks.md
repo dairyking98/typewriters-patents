@@ -1,6 +1,6 @@
 # Brooks
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Remington 2](../machines/remington-2.md) (1879)
 - [Remington 3](../machines/remington-3.md) (1879)

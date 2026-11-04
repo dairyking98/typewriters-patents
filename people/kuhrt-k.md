@@ -1,6 +1,6 @@
 # Kührt, Karl F
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Commercial 5](../machines/commercial-5.md) (1914)
 - [Commercial 6](../machines/commercial-6.md) (1918)

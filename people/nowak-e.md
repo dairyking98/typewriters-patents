@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [JEAN BERGMANN](../companies/jean.md) (1)
+- [Jean Julius Jungfermann + August Hoffmann + Horst Tichsen](../companies/jean-julius.md) (1)
 
 ## Patents (1)
 

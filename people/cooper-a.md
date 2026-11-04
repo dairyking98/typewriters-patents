@@ -1,9 +1,5 @@
 # Cooper, Arthur V
 
-## Assigned to
-
-- [ARTHUR V COOPER; WALTER A BUTLER](../companies/cooper.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

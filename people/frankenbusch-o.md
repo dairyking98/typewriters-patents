@@ -1,9 +1,5 @@
 # Frankenbusch, Otto
 
-## Assigned to
-
-- [OTTO FRANKENBUSCH](../companies/frankenbusch.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

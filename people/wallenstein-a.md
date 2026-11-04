@@ -1,12 +1,8 @@
 # Wallenstein, Alfred
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Cardinal](../machines/cardinal.md) (1923)
-
-## Assigned to
-
-- [ALFRED WALLENSTEIN](../companies/alfred.md) (6)
 
 ## Patents (6)
 

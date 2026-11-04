@@ -1,9 +1,5 @@
 # Teissedre, Gustav
 
-## Assigned to
-
-- [GUSTAV TEISSEDRE](../companies/teissedre.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

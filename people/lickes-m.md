@@ -1,9 +1,5 @@
 # Lickes, Michael
 
-## Assigned to
-
-- [MICHAEL BURGER](../companies/michael.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

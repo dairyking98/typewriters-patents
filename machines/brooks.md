@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "typebar"
-description: "Brooks (1887): a typebar typewriter by United States Wireless Printing Telegraph Comp, USA. Typebar, 81/84 characters, top strike, ribbon, double shift. Sales: very modest. Price when new: 425 marks."
+description: "Brooks (1887): a typebar typewriter by United Typewriter & Supplies Co, USA. Typebar, 81/84 characters, top strike, ribbon, double shift. Sales: very modest. Price when new: 425 marks."
 year: 1887
-maker: "United States Wireless Printing Telegraph Comp"
+maker: "United Typewriter & Supplies Co"
 country: "USA"
 index_machine: false
 selection: "QWERTY-type keyboard"
@@ -21,7 +21,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1887 |
-| Maker | [United States Wireless Printing Telegraph Comp](../companies/united.md) |
+| Maker | [United Typewriter & Supplies Co](../companies/united-supplies.md) |
 | Designer | [Brooks, Byron A](../people/brooks-b.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | QWERTY-type keyboard |
@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | 425 marks |
 | Rarity (Lexikon's scale) | 9 |
 
-## Patents (12)
+## Patents (15)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -50,6 +50,9 @@ tags: ["machine"]
 | [US454845](../patents/US454845.md) | 1891 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1887 |
 | [US461865](../patents/US461865.md) | 1891 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1887; carrier differs (wheel vs typebar) |
 | [US463723](../patents/US463723.md) | 1891 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1887; carrier differs (wheel vs typebar) |
+| [US476941](../patents/US476941.md) | 1892 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1887; granted well after the machine; carrier differs (wheel vs typebar) |
+| [US476942](../patents/US476942.md) | 1892 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1887; granted well after the machine; carrier differs (wheel vs typebar) |
+| [US482781](../patents/US482781.md) | 1892 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1887; granted well after the machine |
 
 ## Elsewhere on the web
 

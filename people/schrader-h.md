@@ -1,9 +1,5 @@
 # Schrader, Heinrich
 
-## Assigned to
-
-- [HEINRICH SCHRADER](../companies/schrader.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -34,7 +34,7 @@ tags: ["machine"]
 | Price when new | about 40-$50 |
 | Rarity (Lexikon's scale) | 7-8 |
 
-## Patents (22)
+## Patents (23)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -46,6 +46,7 @@ tags: ["machine"]
 | [US726235](../patents/US726235.md) | 1903 | Uhlig, Richard W. | Inking Mechanism for Type-Writing Machines | low | inventor = designer; patent 1903, machine 1913 |
 | [US735179](../patents/US735179.md) | 1903 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1903, machine 1913; carrier differs (wheel vs typebar) |
 | [US757982](../patents/US757982.md) | 1904 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1904, machine 1913 |
+| [US887192](../patents/US887192.md) | 1908 | Hazen, Marshman W; Uhlig, Richard W | Type-Writer | low | inventor = designer; patent 1908, machine 1913; carrier differs (wheel vs typebar) |
 | [US936834](../patents/US936834.md) | 1909 | Uhlig, Richard W. | Ribbon Feeding Mechanism for Type-Writers | low | inventor = designer; patent 1909, machine 1913 |
 | [US950196](../patents/US950196.md) | 1910 | Uhlig, Richard W. | Type-Writer Carriage Mechanism | low | inventor = designer; patent 1910, machine 1913 |
 | [US962727](../patents/US962727.md) | 1910 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1913 |

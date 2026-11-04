@@ -1,6 +1,6 @@
 # Marshman
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [American Armstrong 7](../machines/american-armstrong-7.md) (1905)
 - [American Armstrong 8](../machines/american-armstrong-8.md) (1908)

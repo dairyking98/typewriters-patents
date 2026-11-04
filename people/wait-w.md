@@ -1,5 +1,9 @@
 # Wait, William B
 
+## Machines designed
+
+- [Kleidograph](../machines/kleidograph.md) (1894)
+
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

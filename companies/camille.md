@@ -3,7 +3,7 @@
 
 ## Inventors
 
-[Vleeschouwer, Camille De](../people/vleeschouwer-c.md) (1)
+[De Vleeschouwer, Camille](../people/de-vleeschouwer-c.md) (1)
 
 ## Patents assigned (1)
 

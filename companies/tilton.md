@@ -7,11 +7,11 @@ Name variants: The Tilton Manufacturing Comp; Tilton Manufact. Comp
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Victor Index](../machines/victor-index.md) | 1894 | index | type wheel | 0 |
+| [Victor Index](../machines/victor-index.md) | 1894 | index | type wheel | 4 |
 
 ## Inventors
 
-[Tilton, Charles E](../people/tilton-c.md) (1), [Jacobs, Arthur I](../people/jacobs-a.md) (1), [Kidder, W. P](../people/kidder-w.md) (1)
+[Tilton, Charles E](../people/tilton-c.md) (1), [Jacobs, Arthur I](../people/jacobs-a.md) (1), [Kidder, Wellington Parker](../people/kidder-w.md) (1)
 
 ## Patents assigned (3)
 

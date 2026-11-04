@@ -1,6 +1,6 @@
 # Erfinder, Berliner
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Trebla](../machines/trebla.md) (1910)
 

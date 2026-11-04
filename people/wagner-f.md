@@ -1,6 +1,6 @@
 # Wagner, Franz X
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Underwood 2](../machines/underwood-2.md) (1896)
 - [Underwood 4](../machines/underwood-4.md) (1900)
@@ -10,11 +10,10 @@
 ## Assigned to
 
 - [Underwood Typewriter Comp](../companies/underwood.md) (33)
-- [Wagner Typewriter Comp](../companies/wagner.md) (6)
-- [William F. Miller + Louis C. Fuller + Edward P. Hamilton](../companies/miller.md) (1)
-- [Stephen T. Smith + Henry H. Unz](../companies/stephen.md) (1)
+- [Wagner Typewriter Comp](../companies/wagner.md) (10)
+- [Barron and Wagner to Densmore](../companies/barron.md) (1)
 
-## Patents (48)
+## Patents (55)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -26,9 +25,16 @@
 | [US411361](../patents/US411361.md) | 1889-09-17 | Type-Writing Machine | typebar | 0.0 |
 | [US414095](../patents/US414095.md) | 1889-10-29 | Type-Writing Machine | plate / case | -3.9 |
 | [US454692](../patents/US454692.md) | 1891-06-23 | Type-Writing Machine | typebar | -1.6 |
+| [US484132](../patents/US484132.md) | 1892-10-11 | Type-Writing Machine | typebar | -5.7 |
+| [US559345](../patents/US559345.md) | 1896-04-28 | Type-Writing Machine | typebar | 0.4 |
 | [US624135](../patents/US624135.md) | 1899-05-02 | Paper-Carriage and Index Mechanism for Type-Writers |  | 11.9 |
+| [US633672](../patents/US633672.md) | 1899-09-26 | Type-Writing Machine | sliding bars | 0.3 |
+| [US648578](../patents/US648578.md) | 1900-05-01 | Type-Writing Machine |  | -0.7 |
+| [US650438](../patents/US650438.md) | 1900-05-29 | Ribbon Mechanism for Type-Writers |  | -1.5 |
 | [US660231](../patents/US660231.md) | 1900-10-23 | Type-Writing Machine |  | -3.7 |
+| [US670600](../patents/US670600.md) | 1901-03-26 | Ribbon Mechanism for Type-Writing Machines |  | -0.3 |
 | [US672969](../patents/US672969.md) | 1901-04-30 | Paper-Guide for Type-Writing Machines |  | 0.0 |
+| [US684887](../patents/US684887.md) | 1901-10-22 | Feed-Mechanism for Type-Writing Machines |  | -3.0 |
 | [US699354](../patents/US699354.md) | 1902-05-06 | Type-Writing Machine |  | 0.0 |
 | [US704152](../patents/US704152.md) | 1902-07-08 | Type-Carrier Action and Means for Mounting Same | typebar | -1.9 |
 | [US708600](../patents/US708600.md) | 1902-09-09 | Line-Spacing Mechanism for Type-Writers |  | 0.0 |

@@ -1,5 +1,11 @@
 # Mayr, Eustach
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own.
+
+Sources: [Google Patents DE326772C](https://patents.google.com/patent/DE326772C/de)
+
 ## Assigned to
 
 - [EUSTACH MAYR DIPL ING DR](../companies/eustach.md) (5)

@@ -1,18 +1,18 @@
 # Hammond Typewriter Comp
 
-Name variants: The Hammond Typewriter Comp; The Hammond Type Writer Comp; Hammond Typewriter Co; The Hammond Typewriter Co; HAMMOND TYPEWRITER C
+Name variants: The Hammond Typewriter Comp; The Hammond Type Writer Comp; Hammond Typewriter Co; The Hammond Typewriter Co; HAMMOND TYPEWRITER C; The Hammond Typewriter Company
 
 
 ## Machines (10)
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Hammond 1](../machines/hammond-1.md) | 1884 | Ideal (DHIATENSOR) keyboard | type shuttle | 7 |
-| [Hammond 1B Ideal](../machines/hammond-1b-ideal.md) | 1891 | Ideal (DHIATENSOR) keyboard | type shuttle | 10 |
-| [Hammond 2 Ideal](../machines/hammond-2-ideal.md) | 1895 | Ideal (DHIATENSOR) keyboard | type shuttle | 10 |
-| [Hammond 2 Universal](../machines/hammond-2-universal.md) | 1895 | QWERTY-type keyboard | type shuttle | 10 |
-| [Hammond 12 Ideal](../machines/hammond-12-ideal.md) | 1905 | Ideal (DHIATENSOR) keyboard | type shuttle | 15 |
-| [Hammond 12 Universal](../machines/hammond-12-universal.md) | 1905 | QWERTY-type keyboard | type shuttle | 15 |
+| [Hammond 1](../machines/hammond-1.md) | 1884 | Ideal (DHIATENSOR) keyboard | type shuttle | 8 |
+| [Hammond 1B Ideal](../machines/hammond-1b-ideal.md) | 1891 | Ideal (DHIATENSOR) keyboard | type shuttle | 11 |
+| [Hammond 2 Ideal](../machines/hammond-2-ideal.md) | 1895 | Ideal (DHIATENSOR) keyboard | type shuttle | 12 |
+| [Hammond 2 Universal](../machines/hammond-2-universal.md) | 1895 | QWERTY-type keyboard | type shuttle | 12 |
+| [Hammond 12 Ideal](../machines/hammond-12-ideal.md) | 1905 | Ideal (DHIATENSOR) keyboard | type shuttle | 18 |
+| [Hammond 12 Universal](../machines/hammond-12-universal.md) | 1905 | QWERTY-type keyboard | type shuttle | 18 |
 | [Hammond Multiplex](../machines/hammond-multiplex.md) | 1913 | QWERTY-type keyboard | type shuttle | 0 |
 | [Hammond Multiplex](../machines/hammond-multiplex-2.md) | 1913 | Ideal (DHIATENSOR) keyboard | type shuttle | 0 |
 | [Hammond Folding](../machines/hammond-folding.md) | 1921 | QWERTY-type keyboard |  | 0 |
@@ -20,9 +20,9 @@ Name variants: The Hammond Typewriter Comp; The Hammond Type Writer Comp; Hammon
 
 ## Inventors
 
-[Pratt, John](../people/pratt-j.md) (9), [Lopez, Arthur](../people/lopez-a.md) (7), [Ruffin, John Anderson](../people/ruffin-j.md) (5), [Dorman, John H](../people/dorman-j.md) (2), [Spurgin, Richard A](../people/spurgin-r.md) (2), [Banta, William](../people/banta-w.md) (1), [Hammond, James B](../people/hammond-j.md) (1), [Hammond, Typewriter C](../people/hammond-t.md) (1)
+[Pratt, John](../people/pratt-j.md) (9), [Lopez, Arthur](../people/lopez-a.md) (7), [Ruffin, John A](../people/ruffin-j.md) (5), [Dorman, John H](../people/dorman-j.md) (2), [Spurgin, Richard A](../people/spurgin-r.md) (2), [Banta, William](../people/banta-w.md) (1), [Hammond, James B](../people/hammond-j.md) (1)
 
-## Patents assigned (28)
+## Patents assigned (29)
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
@@ -53,4 +53,5 @@ Name variants: The Hammond Typewriter Comp; The Hammond Type Writer Comp; Hammon
 | [US1126644](../patents/US1126644.md) | 1915-01-26 | Lopez, Arthur | Carriage for Type-Writing Machines |  |
 | [US1131640](../patents/US1131640.md) | 1915-03-09 | Lopez, Arthur | Type-Shifting Attachment for Type-Writing Machines |  |
 | [US1155828](../patents/US1155828.md) | 1915-10-05 | Lopez, Arthur | Type-Writing Machine |  |
-| [DE289046](../patents/DE289046.md) | 1915-12-10 | Hammond, Typewriter C | ~Typewriter with a cylindrical type carrier and two slidable Type segments arranged on it | wheel / cylinder (face on periphery) |
+| [DE289046](../patents/DE289046.md) | 1915-12-10 |  | ~Typewriter with a cylindrical type carrier and two slidable Type segments arranged on it | wheel / cylinder (face on periphery) |
+| [JP39929](../patents/JP39929.md) | 1919-08-15 |  | Improvements in folding typewriters |  |

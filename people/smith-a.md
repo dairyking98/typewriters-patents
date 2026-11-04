@@ -1,6 +1,6 @@
 # Smith, Arthur W
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Remington Junior](../machines/remington-junior.md) (1914)
 - [Remington Port. 1, 2](../machines/remington-port-1-2.md) (1921)
@@ -10,12 +10,12 @@
 ## Assigned to
 
 - [Yost Writing Machine Comp](../companies/yost.md) (22)
-- [Remington Typewriter Comp](../companies/remington.md) (16)
+- [Remington Typewriter Comp](../companies/remington.md) (20)
 - [Union Typewriter Comp](../companies/union.md) (5)
 - [Wyckoff](../companies/wyckoff.md) (2)
 - [Underwood Typewriter Comp](../companies/underwood.md) (1)
 
-## Patents (47)
+## Patents (51)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -52,6 +52,9 @@
 | [US1054874](../patents/US1054874.md) | 1913-03-04 | Type-Writing Machine |  | -0.5 |
 | [US1060292](../patents/US1060292.md) | 1913-04-29 | Type-Writing Machine |  | 0.0 |
 | [US1061639](../patents/US1061639.md) | 1913-05-13 | Type-Writing Machine |  | -0.2 |
+| [US1071612](../patents/US1071612.md) | 1913-08-26 | Type-Writing Machine |  | 0.0 |
+| [US1073577](../patents/US1073577.md) | 1913-09-16 | Type-Writing Machine |  | 0.0 |
+| [US1096027](../patents/US1096027.md) | 1914-05-12 | Type-Writing Machine |  | 0.0 |
 | [US1106898](../patents/US1106898.md) | 1914-08-11 | Type-Writing Machine |  | 0.0 |
 | [US1110407](../patents/US1110407.md) | 1914-09-15 | Type-Writing Machine |  | 0.0 |
 | [US1110464](../patents/US1110464.md) | 1914-09-15 | Type-Writing Machine |  | -0.1 |
@@ -60,6 +63,7 @@
 | [US1126895](../patents/US1126895.md) | 1915-02-02 | Type-Writing Machine |  | 0.0 |
 | [US1127931](../patents/US1127931.md) | 1915-02-09 | Type-Writing Machine |  | 0.0 |
 | [US1127932](../patents/US1127932.md) | 1915-02-09 | Type-Writing Machine |  | 0.0 |
+| [US1131828](../patents/US1131828.md) | 1915-03-16 | Type-Writing Machine |  | 0.0 |
 | [US1132743](../patents/US1132743.md) | 1915-03-23 | Type-Writing Machine |  | 0.0 |
 | [US1147821](../patents/US1147821.md) | 1915-07-27 | Type-Writing Machine |  | 0.5 |
 | [US1147902](../patents/US1147902.md) | 1915-07-27 | Type-Writing Machine |  | 0.2 |

@@ -1,9 +1,5 @@
 # Hess, August Damm
 
-## Assigned to
-
-- [AUGUST DAMM HESS](../companies/damm.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

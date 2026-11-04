@@ -1,5 +1,9 @@
 # Nielsen, Stefanus
 
+## Machine
+
+An engineer whose patents went into another maker's machines: [Monarch 1](../machines/monarch-1.md), [Monarch 2](../machines/monarch-2.md), [Monarch 3, 4](../machines/monarch-3-4.md). Monarch/Union Typewriter Co patent engineer: paper support and multi-field ribbon vibrator (1905-10) for the Monarch; also a Linotype keyboard accessory.
+
 ## Assigned to
 
 - [Union Typewriter Comp](../companies/union.md) (4)

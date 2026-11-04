@@ -1,9 +1,5 @@
 # Riehle, Karl
 
-## Assigned to
-
-- [KARL RIEHLE](../companies/riehle.md) (4)
-
 ## Patents (4)
 
 | Patent | Date | Title | Carrier | Index score |

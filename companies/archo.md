@@ -8,7 +8,7 @@ Name variants: ARCHO SCHREIBMASCHINEN COMPANY; ARCHO SCHREIBMASCHINEN COMPANY; W
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
 | [Archo D](../machines/archo-d.md) | 1921 | QWERTY-type keyboard | push-rod typebars | 1 |
-| [Archo 10](../machines/archo-10.md) | 1935 | QWERTY-type keyboard | push-rod typebars | 3 |
+| [Archo 10](../machines/archo-10.md) | 1935 | QWERTY-type keyboard | push-rod typebars | 4 |
 | [Archo Noma](../machines/archo-noma.md) | 1937 | QWERTY-type keyboard | push-rod typebars | 4 |
 
 ## Inventors

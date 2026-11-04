@@ -7,12 +7,12 @@ Name variants: The Emerson Typewriter Comp; Emerson Typewriter Co
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Emerson 1](../machines/emerson-1.md) | 1907 | QWERTY-type keyboard | typebar | 17 |
-| [Emerson 3](../machines/emerson-3.md) | 1909 | QWERTY-type keyboard | typebar | 19 |
+| [Emerson 1](../machines/emerson-1.md) | 1907 | QWERTY-type keyboard | typebar | 24 |
+| [Emerson 3](../machines/emerson-3.md) | 1909 | QWERTY-type keyboard | typebar | 24 |
 
 ## Inventors
 
-[Pfau, Max](../people/pfau-m.md) (5), [Sargent, Marshall B](../people/sargent-m.md) (4), [Uhlig, Richard W](../people/uhlig-r.md) (3), [Raber, Joseph](../people/raber-j.md) (2), [Stieg, August](../people/stieg-a.md) (2), [Eggebrecht, Otto](../people/eggebrecht-o.md) (1)
+[Pfau, Max](../people/pfau-m.md) (5), [Sargent, Marshall Bidwell](../people/sargent-m.md) (4), [Uhlig, Richard W](../people/uhlig-r.md) (3), [Raber, Joseph](../people/raber-j.md) (2), [Stieg, August](../people/stieg-a.md) (2), [Eggebrecht, Otto](../people/eggebrecht-o.md) (1)
 
 ## Patents assigned (17)
 

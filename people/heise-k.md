@@ -1,9 +1,5 @@
 # Heise, Karl W O
 
-## Assigned to
-
-- [KARL W O HEISE](../companies/heise.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

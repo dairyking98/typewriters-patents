@@ -1,9 +1,5 @@
 # Jackson, William E., Jr
 
-## Assigned to
-
-- [Austin McLanahan](../companies/austin.md) (1)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

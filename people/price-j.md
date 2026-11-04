@@ -1,5 +1,11 @@
 # Price, John B
 
+## Machine
+
+Their machine is in the library: [Manhattan A](../machines/manhattan-a.md), [Manhattan B](../machines/manhattan-b.md). John B. Price founded the Manhattan Typewriter Company and patented its machine in 1897-1900. The Manhattan was a lightly changed copy of the Remington No. 2 sold from about 1898.
+
+Sources: [Oz Typewriter](https://oztypewriter.blogspot.ch/2012/10/on-this-day-in-typewriter-history_18.html)
+
 ## Assigned to
 
 - [Manhattan Typewriter Comp](../companies/manhattan.md) (8)

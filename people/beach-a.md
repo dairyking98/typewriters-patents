@@ -1,6 +1,6 @@
 # Beach, A. Ely
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Beach](../machines/beach.md) (1856)
 

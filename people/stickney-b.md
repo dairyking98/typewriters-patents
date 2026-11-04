@@ -4,9 +4,8 @@
 
 - [Underwood Typewriter Comp](../companies/underwood.md) (35)
 - [Union Typewriter Comp](../companies/union.md) (30)
-- [Jacob Felbel](../companies/felbel.md) (6)
 
-## Patents (86)
+## Patents (87)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -24,6 +23,7 @@
 | [US668465](../patents/US668465.md) | 1901-02-19 | Type-Writing Machine | sliding bars | -1.7 |
 | [US668743](../patents/US668743.md) | 1901-02-26 | Type-Writing Machine |  | -6.6 |
 | [US676208](../patents/US676208.md) | 1901-06-11 | Type-Writing Machine | typebar | -10.0 |
+| [US681750](../patents/US681750.md) | 1901-09-03 | Type-Writing Machine |  | 0.0 |
 | [US686486](../patents/US686486.md) | 1901-11-12 | Type-Writing Machine |  | -19.8 |
 | [US686487](../patents/US686487.md) | 1901-11-12 | Type-Writing Machine | typebar | -21.5 |
 | [US694117](../patents/US694117.md) | 1902-02-25 | Type-Writing Machine |  | -6.5 |

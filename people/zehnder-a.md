@@ -1,9 +1,5 @@
 # Zehnder, August
 
-## Assigned to
-
-- [August Zehnder](../companies/zehnder.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

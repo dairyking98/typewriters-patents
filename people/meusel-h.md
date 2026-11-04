@@ -1,9 +1,5 @@
 # Meusel, Hans
 
-## Assigned to
-
-- [HANS MEUSEL; OTTO KOHN](../companies/meusel.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

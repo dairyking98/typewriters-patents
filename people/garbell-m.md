@@ -1,6 +1,6 @@
 # Garbell, Max
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Garbell](../machines/garbell.md) (1919)
 - [Venus Portable](../machines/venus-portable.md) (1924)

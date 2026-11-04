@@ -1,9 +1,5 @@
 # Bergschicker, Heinrich
 
-## Assigned to
-
-- [HEINRICH BERGSCHICKER](../companies/bergschicker.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,6 +1,6 @@
 # Hopkins, Hubert
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Moon Hopkins](../machines/moon-hopkins.md) (1902)
 

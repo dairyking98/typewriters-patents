@@ -7,8 +7,8 @@ Name variants: The Sterling Typewriter Comp; Sterling Typewriter Co
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Sterling 1](../machines/sterling-1.md) | 1905 | QWERTY-type keyboard | type shuttle | 6 |
-| [Sterling 2](../machines/sterling-2.md) | 1912 | QWERTY-type keyboard | type shuttle | 8 |
+| [Sterling 1](../machines/sterling-1.md) | 1905 | QWERTY-type keyboard | type shuttle | 8 |
+| [Sterling 2](../machines/sterling-2.md) | 1912 | QWERTY-type keyboard | type shuttle | 9 |
 
 ## Inventors
 

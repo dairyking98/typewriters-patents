@@ -33,11 +33,12 @@ tags: ["machine"]
 | Sales | extremely few |
 | Rarity (Lexikon's scale) | 8-9 |
 
-## Patents (15)
+## Patents (16)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US936833](../patents/US936833.md) | 1909 | Uhlig, Richard W. | Printing-Mechanism for Type-Writers | medium | inventor = designer; patent 1909, machine 1922; both typebar |
+| [US887192](../patents/US887192.md) | 1908 | Hazen, Marshman W; Uhlig, Richard W | Type-Writer | low | inventor = designer; patent 1908, machine 1922; carrier differs (wheel vs typebar) |
 | [US936834](../patents/US936834.md) | 1909 | Uhlig, Richard W. | Ribbon Feeding Mechanism for Type-Writers | low | inventor = designer; patent 1909, machine 1922 |
 | [US950196](../patents/US950196.md) | 1910 | Uhlig, Richard W. | Type-Writer Carriage Mechanism | low | inventor = designer; patent 1910, machine 1922 |
 | [US962727](../patents/US962727.md) | 1910 | Uhlig, Richard W. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1922 |

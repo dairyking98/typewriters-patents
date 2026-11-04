@@ -1,5 +1,11 @@
 # Copeland, James S
 
+## Machine
+
+No machine of theirs has been found yet.
+
+Sources: [Patent assignee data](https://patents.google.com/patent/US492141)
+
 ## Assigned to
 
 - [Pope Manufacturing Comp](../companies/pope.md) (2)

@@ -9,4 +9,4 @@
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
-| [DE801221](../patents/DE801221.md) | 1950-12-28 | -, Albertz Hans | Schreibmaschinenversenktisch |  |
+| [DE801221](../patents/DE801221.md) | 1950-12-28 |  | Schreibmaschinenversenktisch |  |

@@ -1,6 +1,6 @@
 # Caligraj, (Nachbau
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Frister & Rossmann](../machines/frister-rossmann.md) (1904)
 

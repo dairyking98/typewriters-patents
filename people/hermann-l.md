@@ -1,6 +1,6 @@
 # Hermann, L. A
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Livock](../machines/livock.md) (1896)
 

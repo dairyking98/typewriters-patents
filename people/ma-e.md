@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [Ellis-Southwick Comp](../companies/ellis.md) (1)
+- [ELLIS STERLING BOOK KEEPING MA; FREDERICK JAMES LEEDER; JOHN HERBERT BROCK](../companies/ellis-sterling.md) (1)
 
 ## Patents (1)
 

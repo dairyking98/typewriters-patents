@@ -36,7 +36,7 @@ tags: ["machine"]
 | Price when new | $100, 450 marks |
 | Rarity (Lexikon's scale) | 6 |
 
-## Patents (10)
+## Patents (11)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -50,6 +50,7 @@ tags: ["machine"]
 | [US458260](../patents/US458260.md) | 1891 | Hammond, James B. | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1891; carrier differs (wheel vs plate) |
 | [US494742](../patents/US494742.md) | 1893 | Hammond, James B. | Type-Writing Machine | low | inventor = designer; patent 1893, machine 1891; carrier differs (wheel vs plate) |
 | [US501504](../patents/US501504.md) | 1893 | Hammond, James B. | Type-Writing Machine | low | inventor = designer; patent 1893, machine 1891; carrier differs (wheel vs plate) |
+| [US547397](../patents/US547397.md) | 1895 | Hammond, James B; Axelson, Carl O | Type-Writing Machine | low | inventor = designer; patent 1895, machine 1891 |
 
 ## Same maker
 

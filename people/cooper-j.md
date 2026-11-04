@@ -1,6 +1,6 @@
 # Cooper, John Joseph
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Cooper](../machines/cooper.md) (1856)
 

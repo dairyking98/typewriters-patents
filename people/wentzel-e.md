@@ -1,9 +1,5 @@
 # Wentzel, Ernst
 
-## Assigned to
-
-- [ERNST WENTZEL](../companies/wentzel.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

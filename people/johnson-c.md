@@ -1,5 +1,9 @@
 # Johnson, Charles E
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Four 1894-95 ribbon-reversing patents plus an 1869 'Mechanical Typographer' patent; no machine of his own found.
+
 ## Assigned to
 
 - [Johnson Novelty Comp](../companies/johnson.md) (1)

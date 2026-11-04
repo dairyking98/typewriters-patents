@@ -1,13 +1,9 @@
 # Muchajer, Paul
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Gundka 3](../machines/gundka-3.md) (1924)
 - [Gundka 5](../machines/gundka-5.md) (1926)
-
-## Assigned to
-
-- [PAUL MUCHAJER](../companies/muchajer.md) (6)
 
 ## Patents (6)
 

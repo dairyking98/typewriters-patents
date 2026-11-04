@@ -1,6 +1,6 @@
 # Williams, John N
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Williams 1 C](../machines/williams-1-c.md) (1891)
 - [Williams 1 S](../machines/williams-1-s.md) (1895)

@@ -36,11 +36,12 @@ tags: ["machine"]
 | Price when new | $75, 300 marks |
 | Rarity (Lexikon's scale) | 7-8 |
 
-## Patents (1)
+## Patents (2)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
-| [US251338](../patents/US251338.md) | 1881 | Crandall, Lucien S. | Type Writing Machine | low | inventor surname = designer; patent 1881, machine 1881; both wheel |
+| [US251338](../patents/US251338.md) | 1881 | Crandall, Lucien S. | Type Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1881, machine 1881; both wheel |
+| [US170239](../patents/US170239.md) | 1875 | Crandall, Lucien S. | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1875, machine 1881; carrier differs (typebar vs wheel) |
 
 ## Sources
 

@@ -1,6 +1,6 @@
 # Odkolek, J
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Odkolek](../machines/odkolek.md) (1860)
 

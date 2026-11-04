@@ -1,9 +1,5 @@
 # Gaitzsch, Alois Widmer
 
-## Assigned to
-
-- [ALOIS KNOTZ](../companies/alois.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

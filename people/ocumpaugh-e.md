@@ -1,5 +1,9 @@
 # Ocumpaugh, Edmund, 2nd
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Assigned to
 
 - [Defiance Machine Comp](../companies/defiance.md) (4)

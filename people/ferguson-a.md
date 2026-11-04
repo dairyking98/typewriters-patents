@@ -1,5 +1,9 @@
 # Ferguson, Arthur C
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Patents (7)
 
 | Patent | Date | Title | Carrier | Index score |

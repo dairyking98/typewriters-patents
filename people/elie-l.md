@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [RICHARD C FR SCHMIDT](../companies/fr.md) (1)
+- [FR FISCHER & CO FA](../companies/fr.md) (1)
 
 ## Patents (1)
 

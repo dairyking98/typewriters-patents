@@ -1,5 +1,11 @@
 # Deming, Philander
 
+## Machine
+
+No machine built to these patents is known. Court-reporter keyboard schemes (two-sided keyboards, no space bar, silencing) patented 1875-77 as improvements on the Sholes-Glidden machine; no sign a machine was built.
+
+Sources: [Google Patents US170621](https://patents.google.com/patent/US170621) · [oz typewriter](https://oztypewriter.blogspot.ch/2011/05/why-didnt-i-think-of-that-weird-ideas.html)
+
 ## Patents (11)
 
 | Patent | Date | Title | Carrier | Index score |

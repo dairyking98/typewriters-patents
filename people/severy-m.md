@@ -1,9 +1,5 @@
 # Severy, Melvin L
 
-## Assigned to
-
-- [Charles F. Howe + George Kempton](../companies/howe.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

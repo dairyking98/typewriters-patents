@@ -1,5 +1,11 @@
 # Carpenter, Wilbur Marvin
 
+## Machine
+
+No machine built to these patents is known.
+
+Sources: [Google Patents](https://patents.google.com/patent/US392258)
+
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |

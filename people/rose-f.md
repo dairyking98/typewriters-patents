@@ -1,9 +1,5 @@
 # Rose, Frank S
 
-## Machines designed (Lexikon)
-
-- [Standard Folding 1](../machines/standard-folding-1.md) (1907)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

@@ -1,9 +1,5 @@
 # Schmidt, Richard C Fr
 
-## Assigned to
-
-- [RICHARD C FR SCHMIDT](../companies/fr.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

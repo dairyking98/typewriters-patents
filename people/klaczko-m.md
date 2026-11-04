@@ -1,13 +1,9 @@
 # Klaczko, Max
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Ideal Polyglott 1](../machines/ideal-polyglott-1.md) (1904)
 - [Ideal Polyglott 2](../machines/ideal-polyglott-2.md) (1908)
-
-## Assigned to
-
-- [MAX KLACZKO](../companies/klaczko.md) (1)
 
 ## Patents (4)
 

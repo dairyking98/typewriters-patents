@@ -1,5 +1,11 @@
 # Tilton, Charles E
 
+## Machine
+
+No machine of theirs has been found yet. A possible lead: Victor (1888), not confirmed.
+
+Sources: [antiquetypewriters](https://www.antiquetypewriters.com/typewriter/victor-typewriter/)
+
 ## Assigned to
 
 - [Tilton Manufacturing Comp](../companies/tilton.md) (1)

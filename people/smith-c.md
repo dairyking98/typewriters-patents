@@ -1,13 +1,17 @@
 # Smith, Charles E
 
+## Machine
+
+An engineer whose patents went into another maker's machines.
+
 ## Assigned to
 
 - [Union Typewriter Comp](../companies/union.md) (19)
-- [Underwood Typewriter Comp](../companies/underwood.md) (2)
+- [Underwood Typewriter Comp](../companies/underwood.md) (3)
 - [Remington Typewriter Comp](../companies/remington.md) (2)
 - [Elliott-Fisher Comp](../companies/elliott.md) (1)
 
-## Patents (24)
+## Patents (25)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -32,6 +36,7 @@
 | [US1054875](../patents/US1054875.md) | 1913-03-04 | Type-Writing Machine |  | 0.4 |
 | [US1057013](../patents/US1057013.md) | 1913-03-25 | Type-Writing Machine |  | -0.6 |
 | [US1113255](../patents/US1113255.md) | 1914-10-13 | Type-Writing Machine |  | 0.2 |
+| [US1146393](../patents/US1146393.md) | 1915-07-13 | Automatic Centering-Scale for Type-Writing Machines |  | 14.2 |
 | [US1152923](../patents/US1152923.md) | 1915-09-07 | Type-Writer Centering-Scale |  | 1.8 |
 | [US1154213](../patents/US1154213.md) | 1915-09-21 | Type-Writing Machine |  | 0.3 |
 | [US1154344](../patents/US1154344.md) | 1915-09-21 | Type-Writing Machine |  | 0.3 |

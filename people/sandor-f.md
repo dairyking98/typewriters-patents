@@ -1,8 +1,8 @@
 # Sandor, Franz
 
-## Assigned to
+## Machine
 
-- [FRANZ SANDOR](../companies/sandor.md) (16)
+No machine of theirs has been found yet.
 
 ## Patents (17)
 

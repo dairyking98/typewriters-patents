@@ -1,6 +1,6 @@
-# Blickensderfer*, C
+# Blickensderfer, C
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Niagara](../machines/niagara.md) (1901)
 

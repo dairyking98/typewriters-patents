@@ -1,5 +1,9 @@
 # Luce, Hans
 
+## Machine
+
+An engineer whose patents went into another maker's machines.
+
 ## Assigned to
 
 - [RHEINISCHE METALLW & MASCHF](../companies/rheinische.md) (5)

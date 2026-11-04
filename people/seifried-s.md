@@ -2,7 +2,7 @@
 
 ## Assigned to
 
-- [Chicago Matrix Machine Comp](../companies/chicago.md) (4)
+- [Chicago Writing Machine Comp](../companies/chicago-writing.md) (4)
 - [Munson Type Writer Comp](../companies/munson.md) (3)
 
 ## Patents (8)

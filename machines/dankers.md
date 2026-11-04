@@ -21,7 +21,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1935 |
-| Maker | [Heinrich Dankers jun](../companies/dankers.md) |
+| Maker | Heinrich Dankers jun |
 | Designer | Firmeningenieure |
 | Country | [Germany](../countries/germany.md) |
 | Selection | QWERTY-type keyboard |

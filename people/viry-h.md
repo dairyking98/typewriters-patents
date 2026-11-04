@@ -1,6 +1,6 @@
 # Viry, Henry
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Virotyp (B)](../machines/virotyp-b.md) (1914)
 

@@ -1,9 +1,5 @@
 # Schuettoff, Arthur
 
-## Assigned to
-
-- [ARTHUR SCHUETTOFF](../companies/schuettoff.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

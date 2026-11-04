@@ -3,7 +3,7 @@
 
 ## Inventors
 
-[Loy, Alois Van](../people/loy-a.md) (1)
+[van Loy, Alois](../people/van-loy-a.md) (1)
 
 ## Patents assigned (1)
 

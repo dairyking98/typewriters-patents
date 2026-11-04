@@ -5,4 +5,4 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Herrington](../machines/herrington.md) | 1885 | index | type wheel | 1 |
+| [Herrington](../machines/herrington.md) | 1885 | index | type wheel | 2 |

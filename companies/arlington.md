@@ -5,4 +5,4 @@
 
 | Machine | Year | Selection | Carrier | Patents linked |
 |---|---|---|---|---|
-| [Arlington](../machines/arlington.md) | 1913 | QWERTY-type keyboard | typebar | 22 |
+| [Arlington](../machines/arlington.md) | 1913 | QWERTY-type keyboard | typebar | 23 |

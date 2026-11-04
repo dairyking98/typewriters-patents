@@ -1,9 +1,9 @@
 ---
 type: "machine"
 machine_kind: "index"
-description: "Peoples (1891): an index typewriter by Garvin Machine Comp, USA. Type wheel, 72 characters, front strike, ink roller, single shift. Sales: a fair few. Price when new: 70 marks."
+description: "Peoples (1891): an index typewriter by Garvin Machine Co, USA. Type wheel, 72 characters, front strike, ink roller, single shift. Sales: a fair few. Price when new: 70 marks."
 year: 1891
-maker: "Garvin Machine Comp"
+maker: "Garvin Machine Co"
 country: "USA"
 index_machine: false
 selection: "single key"
@@ -23,7 +23,7 @@ tags: ["machine"]
 | | |
 |---|---|
 | Year | 1891 |
-| Maker | [Garvin Machine Comp](../companies/garvin.md) |
+| Maker | [Garvin Machine Co](../companies/garvin.md) |
 | Designer | [Brooks, Byron A](../people/brooks-b.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | single key |
@@ -36,7 +36,7 @@ tags: ["machine"]
 | Price when new | 70 marks |
 | Rarity (Lexikon's scale) | 3-4 |
 
-## Patents (15)
+## Patents (19)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
@@ -55,10 +55,14 @@ tags: ["machine"]
 | [US454845](../patents/US454845.md) | 1891 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1891 |
 | [US463724](../patents/US463724.md) | 1891 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1891; carrier differs (typebar vs wheel) |
 | [US482781](../patents/US482781.md) | 1892 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1892, machine 1891 |
+| [US572289](../patents/US572289.md) | 1896 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1896, machine 1891; granted well after the machine |
+| [US586351](../patents/US586351.md) | 1897 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1897, machine 1891; granted well after the machine |
+| [US598653](../patents/US598653.md) | 1898 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1898, machine 1891; granted well after the machine |
+| [US608831](../patents/US608831.md) | 1898 | Brooks, Byron A. | Type-Writing Machine | low | inventor = designer; patent 1898, machine 1891; granted well after the machine |
 
 ## Same maker
 
-[Crary (1894)](../machines/crary.md)
+[Crary (1894)](../machines/crary.md), [Kleidograph (1894)](../machines/kleidograph.md)
 
 ## Elsewhere on the web
 

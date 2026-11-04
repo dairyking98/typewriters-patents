@@ -1,11 +1,15 @@
 # Neidig, William Jonathan
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. His 22 patents (1913-14, Chicago Title and Trust / Neidig Typewriter Co) all cover a page-end indicator that shows how much paper is left; an attachment, not a machine.
+
 ## Assigned to
 
-- [Chicago Matrix Machine Comp](../companies/chicago.md) (12)
-- [Neidig Typewriter Comp](../companies/neidig.md) (9)
+- [Chicago Title and Trust Comp](../companies/chicago-title.md) (12)
+- [Neidig Typewriter Comp](../companies/neidig.md) (10)
 
-## Patents (21)
+## Patents (22)
 
 | Patent | Date | Title | Carrier | Index score |
 |---|---|---|---|---|
@@ -21,6 +25,7 @@
 | [US1053928](../patents/US1053928.md) | 1913-02-18 | Type-Writing Machine |  | 2.3 |
 | [US1053929](../patents/US1053929.md) | 1913-02-18 | Type-Writing Machine |  | 2.2 |
 | [US1053930](../patents/US1053930.md) | 1913-02-18 | Type-Writing Machine |  | 1.7 |
+| [US1071780](../patents/US1071780.md) | 1913-09-02 | Type-Writing Machine |  | 1.9 |
 | [US1087045](../patents/US1087045.md) | 1914-02-10 | Type-Writing Machine |  | 1.1 |
 | [US1093798](../patents/US1093798.md) | 1914-04-21 | Type-Writing Machine |  | 1.6 |
 | [US1110641](../patents/US1110641.md) | 1914-09-15 | Type-Writing Machine |  | 1.1 |

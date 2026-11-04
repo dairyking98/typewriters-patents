@@ -1,9 +1,5 @@
 # Thoma, Hans
 
-## Assigned to
-
-- [HANS THOMA DR ING](../companies/thoma.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

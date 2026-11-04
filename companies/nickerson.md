@@ -1,5 +1,13 @@
 # Nickerson Typewriter Comp
 
+Name variants: The Nickerson Typewriter Comp; Nickerson Automatic Typewriter Co
+
+
+## Machines (1)
+
+| Machine | Year | Selection | Carrier | Patents linked |
+|---|---|---|---|---|
+| [Nickerson Automatic](../machines/nickerson-automatic.md) | 1909 |  | typebar | 6 |
 
 ## Inventors
 

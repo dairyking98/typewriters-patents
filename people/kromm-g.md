@@ -1,9 +1,5 @@
 # Kromm, Georg
 
-## Assigned to
-
-- [GEORG KROMM](../companies/kromm.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

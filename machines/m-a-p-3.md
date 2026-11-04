@@ -34,11 +34,12 @@ tags: ["machine"]
 | Price when new | 1.750 Fr. |
 | Rarity (Lexikon's scale) | 4-5 |
 
-## Patents (1)
+## Patents (2)
 
 | Patent | Year | Inventor | Title | Confidence | Evidence |
 |---|---|---|---|---|---|
 | [US1018176](../patents/US1018176.md) | 1912 | Ellis, Halcolm | Ribbon Winding and Reversing Mechanism | low | inventor = designer; patent 1912, machine 1921 |
+| [US1091820](../patents/US1091820.md) | 1914 | Ellis, Albert H. | Combined Type-Writing and Adding Machine | low | inventor = designer (by a middle name); patent 1914, machine 1921 |
 
 ## Same maker
 

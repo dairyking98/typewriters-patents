@@ -1,9 +1,5 @@
 # Browning, Walter Henry
 
-## Assigned to
-
-- [WALTER HENRY BROWNING](../companies/browning.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

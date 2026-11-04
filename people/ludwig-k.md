@@ -1,9 +1,8 @@
 # Ludwig, Karl
 
-## Assigned to
+## Machine
 
-- [Karl Ludwig Dipl Ing](../companies/ludwig.md) (5)
-- [DIPL JNG FRITZ BAUER; HEINRICH TOLLE](../companies/dipl.md) (1)
+The patents are for parts and attachments, not a machine of their own.
 
 ## Patents (6)
 

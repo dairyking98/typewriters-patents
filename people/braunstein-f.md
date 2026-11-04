@@ -1,9 +1,5 @@
 # Braunstein, Friedrich
 
-## Assigned to
-
-- [Friedrich Braunstein](../companies/braunstein.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

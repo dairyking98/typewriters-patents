@@ -1,9 +1,5 @@
 # Ziegler, Hans
 
-## Assigned to
-
-- [HANS ZIEGLER DR](../companies/ziegler.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

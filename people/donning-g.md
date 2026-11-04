@@ -1,5 +1,11 @@
 # Donning, George W
 
+## Machine
+
+No machine built to these patents is known.
+
+Sources: [Google Patents US742609](https://patents.google.com/patent/US742609) · [Google Patents US826486](https://patents.google.com/patent/US826486A/en)
+
 ## Patents (49)
 
 | Patent | Date | Title | Carrier | Index score |

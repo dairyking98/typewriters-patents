@@ -1,9 +1,5 @@
 # Brunner, Hans
 
-## Assigned to
-
-- [HANS BRUNNER](../companies/brunner.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

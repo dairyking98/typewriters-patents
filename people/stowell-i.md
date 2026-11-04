@@ -1,9 +1,5 @@
 # Stowell, Isaac Millard
 
-## Assigned to
-
-- [ISAAC MILLARD STOWELL](../companies/isaac.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

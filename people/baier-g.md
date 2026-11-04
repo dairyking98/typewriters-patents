@@ -1,9 +1,5 @@
 # Baier, Georg
 
-## Assigned to
-
-- [GEORG BAIER](../companies/baier.md) (2)
-
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

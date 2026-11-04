@@ -22,7 +22,7 @@ tags: ["machine"]
 |---|---|
 | Year | 1920 |
 | Maker | [Rex Typewriter Co](../companies/rex.md) |
-| Designer | [Henry, Mc](../people/henry-m.md) |
+| Designer | [McHenry](../people/mchenry.md) |
 | Country | [USA](../countries/usa.md) |
 | Selection | QWERTY-type keyboard |
 | Type carrier | typebar |

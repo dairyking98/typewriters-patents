@@ -3,7 +3,7 @@
 
 ## Inventors
 
-[Rolf, Schroedter -](../people/rolf-s.md) (1)
+[Rolf, Schroedter](../people/rolf-s.md) (1)
 
 ## Patents assigned (1)
 

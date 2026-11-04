@@ -1,6 +1,6 @@
 # Mitterhofer, Peter
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Mitterhofer](../machines/mitterhofer.md) (1864)
 

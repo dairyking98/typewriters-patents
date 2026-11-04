@@ -1,9 +1,5 @@
 # Bromund, Arthur
 
-## Assigned to
-
-- [Arthur Bromund](../companies/bromund.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

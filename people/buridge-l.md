@@ -1,6 +1,6 @@
 # Buridge, L
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [American Armstrong 2](../machines/american-armstrong-2.md) (1899)
 

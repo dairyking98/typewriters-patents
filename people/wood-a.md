@@ -1,6 +1,6 @@
 # Wood, A. Brown
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Brown Wood](../machines/brown-wood.md) (?)
 

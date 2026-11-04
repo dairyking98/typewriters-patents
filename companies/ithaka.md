@@ -3,7 +3,7 @@
 
 ## Inventors
 
-[Smith, Leroy H](../people/smith-l.md) (1), [Crass, Frederick L](../people/crass-f.md) (1)
+[Smith, Lewis P](../people/smith-l.md) (1), [Crass, Frederick L](../people/crass-f.md) (1)
 
 ## Patents assigned (2)
 

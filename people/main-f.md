@@ -1,5 +1,9 @@
 # Main, Fred F
 
+## Machine
+
+No machine of theirs has been found yet.
+
 ## Assigned to
 
 - [Main Return Comp](../companies/main.md) (1)

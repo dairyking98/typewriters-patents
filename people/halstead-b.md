@@ -1,5 +1,9 @@
 # Halstead, Benton
 
+## Machines designed
+
+- [Halstead](../machines/halstead.md) (1865)
+
 ## Patents (2)
 
 | Patent | Date | Title | Carrier | Index score |

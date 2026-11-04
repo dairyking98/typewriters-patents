@@ -1,5 +1,11 @@
 # Kataoka, Kōtarō
 
+## Machine
+
+No machine of theirs has been found yet. A possible lead: Kataoka cylinder-bed Japanese typewriter (1949), not confirmed.
+
+Sources: [Old Photo Gallery caption](https://oldphotogallery.com/places-people/77-a-new-japanese-typewriter-invented-by-kotaro-kataoka-an-employee-of-the-tokyo-electric-company-was-demonstrated-by-a-school-student-in-tokyo-1949/)
+
 ## Assigned to
 
 - [Shin-Nihon Kei Taipuraitā Seisakusho](../companies/shin.md) (3)

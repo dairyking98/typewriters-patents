@@ -1,9 +1,5 @@
 # Grob, Heinrich
 
-## Assigned to
-
-- [HEINRICH GROB](../companies/grob.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

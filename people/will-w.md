@@ -1,9 +1,5 @@
 # Will, Walter
 
-## Assigned to
-
-- [WALTER WILL DR](../companies/will.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

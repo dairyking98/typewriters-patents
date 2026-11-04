@@ -1,6 +1,6 @@
 # Reischl, Ludwig
 
-## Machines designed (Lexikon)
+## Machines designed
 
 - [Orga Privat 1-5](../machines/orga-privat-1-5.md) (1923)
 - [Orga Privat 5](../machines/orga-privat-5.md) (1927)

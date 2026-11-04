@@ -1,5 +1,9 @@
 # Beebe, Gaylord W
 
+## Machine
+
+The patents are for parts and attachments, not a machine of their own. Check-protector patents for Todd; not typewriters.
+
 ## Assigned to
 
 - [G. W. Todd & Comp](../companies/todd.md) (2)

@@ -1,9 +1,5 @@
 # Biskamp, Ernst
 
-## Assigned to
-
-- [ERNST BISKAMP](../companies/biskamp.md) (1)
-
 ## Patents (1)
 
 | Patent | Date | Title | Carrier | Index score |

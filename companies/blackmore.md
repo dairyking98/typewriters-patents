@@ -3,10 +3,10 @@
 
 ## Inventors
 
-[Plummer -Blackmore, Charles H. F. - John Ervine Lloyd](../people/plummer-blackmore-c.md) (1)
+[Plummer, Charles H. F](../people/plummer-c.md) (1), [Blackmore, John Ervine Lloyd](../people/blackmore-j.md) (1)
 
 ## Patents assigned (1)
 
 | Patent | Date | Inventor | Title | Carrier |
 |---|---|---|---|---|
-| [US837639](../patents/US837639.md) | 1906-12-04 | Plummer -Blackmore, Charles H. F. - John Ervine Lloyd | Type-Writing Machine |  |
+| [US837639](../patents/US837639.md) | 1906-12-04 | Plummer, Charles H. F; Blackmore, John Ervine Lloyd | Type-Writing Machine |  |

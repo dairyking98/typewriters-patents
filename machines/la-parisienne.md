@@ -22,8 +22,8 @@ tags: ["machine/index"]
 | | |
 |---|---|
 | Year | 1886 |
-| Maker | [Emest Enjalbert](../companies/enjalbert.md) |
-| Designer | [Enjalbert, Emest](../people/enjalbert-e.md) |
+| Maker | Emest Enjalbert |
+| Designer | [Enjalbert, Theophile Ernest](../people/enjalbert-t.md) |
 | Country | [France](../countries/france.md) |
 | Selection | index |
 | Type carrier | type band |
@@ -34,9 +34,11 @@ tags: ["machine/index"]
 | Price when new | 180 Fr. |
 | Rarity (Lexikon's scale) | 8 |
 
-## Patents (0)
+## Patents (1)
 
-None linked yet.
+| Patent | Year | Inventor | Title | Confidence | Evidence |
+|---|---|---|---|---|---|
+| [US369401](../patents/US369401.md) | 1887 | Enjalbert, Theophile Ernest | Type-Writing Machine | low | inventor = designer; patent 1887, machine 1886; carrier differs (wheel vs band) |
 
 ## Sources
 

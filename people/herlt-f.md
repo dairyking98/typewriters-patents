@@ -1,9 +1,5 @@
 # Herlt, Franz
 
-## Assigned to
-
-- [FRANZ HERLT](../companies/herlt.md) (6)
-
 ## Patents (7)
 
 | Patent | Date | Title | Carrier | Index score |

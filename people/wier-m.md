@@ -1,5 +1,10 @@
 # Wier, Marshall Arthur
 
+## Machines designed
+
+- [Pneumatic (A)](../machines/pneumatic-a.md) (1892)
+- [Pneumatic (B)](../machines/pneumatic-b.md) (1892)
+
 ## Assigned to
 
 - [Pneumatic Typewriter Co](../companies/pneumatic.md) (1)

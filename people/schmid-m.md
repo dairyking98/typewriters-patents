@@ -1,9 +1,5 @@
 # Schmid, Max
 
-## Assigned to
-
-- [MAX SCHMID](../companies/schmid.md) (3)
-
 ## Patents (3)
 
 | Patent | Date | Title | Carrier | Index score |
