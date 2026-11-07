@@ -61,6 +61,12 @@ tags: ["machine"]
 | [DE409998](../patents/DE409998.md) | 1925 | Reisser, Adolf | Downshift device for the car of typewriters | low | inventor = designer; patent 1925, machine 1923 |
 | [DE409999](../patents/DE409999.md) | 1925 | Reisser, Adolf | Typewriter frame | low | inventor = designer; patent 1925, machine 1923 |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/1e/7f/3d/bdafb28b904daf/US1110346-drawings-page-1.png" data-patent="US1110346" data-caption="US1110346 · 1914 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/1e/7f/3d/bdafb28b904daf/US1110346-drawings-page-1.png" loading="lazy" alt="US1110346 · 1914 · Type-Writing Machine"><span class="tp-cap">US1110346 · 1914</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 66](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n66)

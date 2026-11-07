@@ -42,6 +42,14 @@ tags: ["machine"]
 | [US472999](../patents/US472999.md) | 1892 | Higgins, Edward Smith; Jenkins, Henry Charles | Inking Device for Type-Writing Machines | low | inventor = designer; patent 1892, machine 1889 |
 | [US502190](../patents/US502190.md) | 1893 | Higgins, Edward Smith; Jenkins, Henry Charles | Joint for Type-Writing Machines | low | inventor = designer; patent 1893, machine 1889 |
 
+## Drawings from its patents (3)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/22/8a/83/4b3bddf290d52f/US448037-drawings-page-1.png" data-patent="US448037" data-caption="US448037 · 1891 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/22/8a/83/4b3bddf290d52f/US448037-drawings-page-1.png" loading="lazy" alt="US448037 · 1891 · Type-Writing Machine"><span class="tp-cap">US448037 · 1891</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/4c/d5/1d/aede4b55551b67/US472999-drawings-page-1.png" data-patent="US472999" data-caption="US472999 · 1892 · Inking Device for Type-Writing Machines"><img src="https://patentimages.storage.googleapis.com/4c/d5/1d/aede4b55551b67/US472999-drawings-page-1.png" loading="lazy" alt="US472999 · 1892 · Inking Device for Type-Writing Machines"><span class="tp-cap">US472999 · 1892</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/30/2b/e3/f5c5d0c9334358/US502190-drawings-page-1.png" data-patent="US502190" data-caption="US502190 · 1893 · Joint for Type-Writing Machines"><img src="https://patentimages.storage.googleapis.com/30/2b/e3/f5c5d0c9334358/US502190-drawings-page-1.png" loading="lazy" alt="US502190 · 1893 · Joint for Type-Writing Machines"><span class="tp-cap">US502190 · 1893</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Waverley Typewriter](https://www.antiquetypewriters.com/typewriter/waverley-typewriter/), Martin Howard Collection, antiquetypewriters.com

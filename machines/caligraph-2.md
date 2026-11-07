@@ -46,6 +46,18 @@ tags: ["machine"]
 | [US341089](../patents/US341089.md) | 1886 | Yost, George W. N. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1886, machine 1882; assignee = maker |
 | [US343655](../patents/US343655.md) | 1886 | Yost, George W. N. | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1886, machine 1882; assignee = maker |
 
+## Drawings from its patents (7)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/8e/32/af/b6b1d6c6f29f80/US285096-drawings-page-1.png" data-patent="US285096" data-caption="US285096 · 1883 · Type-Writer"><img src="https://patentimages.storage.googleapis.com/8e/32/af/b6b1d6c6f29f80/US285096-drawings-page-1.png" loading="lazy" alt="US285096 · 1883 · Type-Writer"><span class="tp-cap">US285096 · 1883</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/e8/7f/5e/3cac23e731b4dc/US295469-drawings-page-2.png" data-patent="US295469" data-caption="US295469 · 1884 · Type-Writer"><img src="https://patentimages.storage.googleapis.com/e8/7f/5e/3cac23e731b4dc/US295469-drawings-page-2.png" loading="lazy" alt="US295469 · 1884 · Type-Writer"><span class="tp-cap">US295469 · 1884</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/81/94/fe/3d692b46b01d4d/US304770-drawings-page-1.png" data-patent="US304770" data-caption="US304770 · 1884 · Type Writing Machine"><img src="https://patentimages.storage.googleapis.com/81/94/fe/3d692b46b01d4d/US304770-drawings-page-1.png" loading="lazy" alt="US304770 · 1884 · Type Writing Machine"><span class="tp-cap">US304770 · 1884</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/fd/09/f5/f8e9383e5f25b5/US313973-drawings-page-1.png" data-patent="US313973" data-caption="US313973 · 1885 · Type Writing Machine"><img src="https://patentimages.storage.googleapis.com/fd/09/f5/f8e9383e5f25b5/US313973-drawings-page-1.png" loading="lazy" alt="US313973 · 1885 · Type Writing Machine"><span class="tp-cap">US313973 · 1885</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/c1/50/14/40edaaf502031f/US336614-drawings-page-1.png" data-patent="US336614" data-caption="US336614 · 1886 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/c1/50/14/40edaaf502031f/US336614-drawings-page-1.png" loading="lazy" alt="US336614 · 1886 · Type-Writing Machine"><span class="tp-cap">US336614 · 1886</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/2c/73/73/add87afa176d57/US341089-drawings-page-1.png" data-patent="US341089" data-caption="US341089 · 1886 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/2c/73/73/add87afa176d57/US341089-drawings-page-1.png" loading="lazy" alt="US341089 · 1886 · Type-Writing Machine"><span class="tp-cap">US341089 · 1886</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/10/51/db/8280e3a18f5b08/US343655-drawings-page-1.png" data-patent="US343655" data-caption="US343655 · 1886 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/10/51/db/8280e3a18f5b08/US343655-drawings-page-1.png" loading="lazy" alt="US343655 · 1886 · Type-Writing Machine"><span class="tp-cap">US343655 · 1886</span></a>
+</div>
+
 ## Same maker
 
 [Caligraph 1 (1880)](../machines/caligraph-1.md), [Caligraph 3 (1890)](../machines/caligraph-3.md), [Caligraph 4 (1895)](../machines/caligraph-4.md), [Caligraph 5 (1897)](../machines/caligraph-5.md), [Caligraph 6, 7 (1897)](../machines/caligraph-6-7.md), [Century 10 (1919)](../machines/century-10.md)

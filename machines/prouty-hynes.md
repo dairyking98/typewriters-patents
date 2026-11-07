@@ -38,6 +38,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US389854](../patents/US389854.md) | 1888 | Prouty, Enoch; Hynes, Olive S | Type-Writing Machine | medium | inventor = designer; patent 1888, machine 1885; both typebar |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/c7/ff/7e/7c4b58d95c7a2f/US389854-drawings-page-1.png" data-patent="US389854" data-caption="US389854 · 1888 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/c7/ff/7e/7c4b58d95c7a2f/US389854-drawings-page-1.png" loading="lazy" alt="US389854 · 1888 · Type-Writing Machine"><span class="tp-cap">US389854 · 1888</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 669](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n669)

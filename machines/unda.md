@@ -39,6 +39,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US1040658](../patents/US1040658.md) | 1912 | Endemann, Hubert | Type-Bar Pivot | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1912, machine 1913; both typebar |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/d4/09/54/351d6d0ca70b90/US1040658-drawings-page-1.png" data-patent="US1040658" data-caption="US1040658 · 1912 · Type-Bar Pivot"><img src="https://patentimages.storage.googleapis.com/d4/09/54/351d6d0ca70b90/US1040658-drawings-page-1.png" loading="lazy" alt="US1040658 · 1912 · Type-Bar Pivot"><span class="tp-cap">US1040658 · 1912</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 891](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n891)

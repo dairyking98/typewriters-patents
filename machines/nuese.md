@@ -42,6 +42,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US1030005](../patents/US1030005.md) | 1912 | Meyer, Peter; Nuese, Karl | Type-Writing Machine | low | inventor = designer; patent 1912, machine 1904; granted well after the machine; carrier differs (wheel vs plate) |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/87/03/f7/d7f7b8ca3d3c29/US1030005-drawings-page-1.png" data-patent="US1030005" data-caption="US1030005 · 1912 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/87/03/f7/d7f7b8ca3d3c29/US1030005-drawings-page-1.png" loading="lazy" alt="US1030005 · 1912 · Type-Writing Machine"><span class="tp-cap">US1030005 · 1912</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 575 (N082)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n575)

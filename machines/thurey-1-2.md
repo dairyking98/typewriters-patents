@@ -40,6 +40,13 @@ tags: ["machine"]
 | [US925530](../patents/US925530.md) | 1909 | Thürey, Eduard | Type-Writing Machine | high | inventor = designer; patent 1909, machine 1907; assignee = maker |
 | [US741739](../patents/US741739.md) | 1903 | Thürey, Eduard | Type-Writing Machine | low | inventor = designer; patent 1903, machine 1907; carrier differs (sphere vs wheel) |
 
+## Drawings from its patents (2)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/77/ae/49/798d9db7eaeeb9/US925530-drawings-page-1.png" data-patent="US925530" data-caption="US925530 · 1909 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/77/ae/49/798d9db7eaeeb9/US925530-drawings-page-1.png" loading="lazy" alt="US925530 · 1909 · Type-Writing Machine"><span class="tp-cap">US925530 · 1909</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/c9/fb/70/5d15bf3fd823bb/US741739-drawings-page-1.png" data-patent="US741739" data-caption="US741739 · 1903 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/c9/fb/70/5d15bf3fd823bb/US741739-drawings-page-1.png" loading="lazy" alt="US741739 · 1903 · Type-Writing Machine"><span class="tp-cap">US741739 · 1903</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Thurey Typewriter](https://www.antiquetypewriters.com/typewriter/thurey-typewriter/), Martin Howard Collection, antiquetypewriters.com

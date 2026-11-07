@@ -44,6 +44,14 @@ tags: ["machine/index"]
 | [US453166](../patents/US453166.md) | 1891 | Becker, John | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1886; granted well after the machine; carrier differs (wheel vs plate) |
 | [US457336](../patents/US457336.md) | 1891 | Becker, John; Becker, George | Type-Writing Machine | low | inventor = designer; patent 1891, machine 1886; granted well after the machine |
 
+## Drawings from its patents (3)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/20/bc/79/4ad63a227d9771/US350717-drawings-page-1.png" data-patent="US350717" data-caption="US350717 · 1886 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/20/bc/79/4ad63a227d9771/US350717-drawings-page-1.png" loading="lazy" alt="US350717 · 1886 · Type-Writing Machine"><span class="tp-cap">US350717 · 1886</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/1a/12/11/4b4861bca122da/US453166-drawings-page-1.png" data-patent="US453166" data-caption="US453166 · 1891 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/1a/12/11/4b4861bca122da/US453166-drawings-page-1.png" loading="lazy" alt="US453166 · 1891 · Type-Writing Machine"><span class="tp-cap">US453166 · 1891</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/c5/73/d7/b635a567b13ca4/US457336-drawings-page-1.png" data-patent="US457336" data-caption="US457336 · 1891 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/c5/73/d7/b635a567b13ca4/US457336-drawings-page-1.png" loading="lazy" alt="US457336 · 1891 · Type-Writing Machine"><span class="tp-cap">US457336 · 1891</span></a>
+</div>
+
 ## Same maker
 
 [World 2 (1890)](../machines/world-2.md)

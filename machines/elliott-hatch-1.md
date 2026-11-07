@@ -46,6 +46,18 @@ tags: ["machine"]
 | [US583675](../patents/US583675.md) | 1897 | Elliott, Crawford | Key-Action for Type-Writing Machines | low | inventor = designer; patent 1897, machine 1897 |
 | [US615017](../patents/US615017.md) | 1898 | Elliott, Crawford | Type-Writing Machine | low | inventor = designer; patent 1898, machine 1897 |
 
+## Drawings from its patents (7)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/35/3f/f4/a6a4727709cfcb/US620125-drawings-page-1.png" data-patent="US620125" data-caption="US620125 · 1899 · Type-Writer"><img src="https://patentimages.storage.googleapis.com/35/3f/f4/a6a4727709cfcb/US620125-drawings-page-1.png" loading="lazy" alt="US620125 · 1899 · Type-Writer"><span class="tp-cap">US620125 · 1899</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/da/f0/34/247317fd377fca/US665774-drawings-page-1.png" data-patent="US665774" data-caption="US665774 · 1901 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/da/f0/34/247317fd377fca/US665774-drawings-page-1.png" loading="lazy" alt="US665774 · 1901 · Type-Writing Machine"><span class="tp-cap">US665774 · 1901</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/02/2a/4b/985dbcc573fdd9/US588135-drawings-page-1.png" data-patent="US588135" data-caption="US588135 · 1897 · Key-Action for Type-Writing Machines"><img src="https://patentimages.storage.googleapis.com/02/2a/4b/985dbcc573fdd9/US588135-drawings-page-1.png" loading="lazy" alt="US588135 · 1897 · Key-Action for Type-Writing Machines"><span class="tp-cap">US588135 · 1897</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/28/fc/94/936e490f19a5b6/US440307-drawings-page-1.png" data-patent="US440307" data-caption="US440307 · 1890 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/28/fc/94/936e490f19a5b6/US440307-drawings-page-1.png" loading="lazy" alt="US440307 · 1890 · Type-Writing Machine"><span class="tp-cap">US440307 · 1890</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/52/e1/f3/e03f51f998eeda/US573081-drawings-page-1.png" data-patent="US573081" data-caption="US573081 · 1896 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/52/e1/f3/e03f51f998eeda/US573081-drawings-page-1.png" loading="lazy" alt="US573081 · 1896 · Type-Writing Machine"><span class="tp-cap">US573081 · 1896</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/db/c6/92/8dbdc7d20c3e0f/US583675-drawings-page-1.png" data-patent="US583675" data-caption="US583675 · 1897 · Key-Action for Type-Writing Machines"><img src="https://patentimages.storage.googleapis.com/db/c6/92/8dbdc7d20c3e0f/US583675-drawings-page-1.png" loading="lazy" alt="US583675 · 1897 · Key-Action for Type-Writing Machines"><span class="tp-cap">US583675 · 1897</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/52/d9/53/f5653575dae987/US615017-drawings-page-1.png" data-patent="US615017" data-caption="US615017 · 1898 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/52/d9/53/f5653575dae987/US615017-drawings-page-1.png" loading="lazy" alt="US615017 · 1898 · Type-Writing Machine"><span class="tp-cap">US615017 · 1898</span></a>
+</div>
+
 ## Same maker
 
 [Elliott & Hatch 2 (1898)](../machines/elliott-hatch-2.md), [Elliott & Hatch 3 (1900)](../machines/elliott-hatch-3.md), [Elliott-Fisher 1 (1903)](../machines/elliott-fisher-1.md), [Bennett (1910)](../machines/bennett.md), [Elliott-Fisher 2 (1914)](../machines/elliott-fisher-2.md)

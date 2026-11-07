@@ -39,6 +39,15 @@ The Ford Typewriter, introduced 1895 by Eugene A. Ford (later an IBM engineer), 
 | [USRE11339](../patents/USRE11339.md) | 1893 | Ford, Eugene A. | Type-Writing Machine | confirmed | inventor = designer; patent 1893, machine 1895 |
 | [US546138](../patents/US546138.md) | 1895 | Ford, Eugene A. | Type-Writing Machine | confirmed | inventor = designer; patent 1895, machine 1895 |
 
+## Drawings from its patents (4)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/2d/49/5a/f767a9d5136d11/US456808-drawings-page-1.png" data-patent="US456808" data-caption="US456808 · 1891 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/2d/49/5a/f767a9d5136d11/US456808-drawings-page-1.png" loading="lazy" alt="US456808 · 1891 · Type-Writing Machine"><span class="tp-cap">US456808 · 1891</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/dd/71/1a/42cf2100c3a602/US472870-drawings-page-1.png" data-patent="US472870" data-caption="US472870 · 1892 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/dd/71/1a/42cf2100c3a602/US472870-drawings-page-1.png" loading="lazy" alt="US472870 · 1892 · Type-Writing Machine"><span class="tp-cap">US472870 · 1892</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/09/95/00/b6aa6da7f404a1/USRE11339-drawings-page-1.png" data-patent="USRE11339" data-caption="USRE11339 · 1893 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/09/95/00/b6aa6da7f404a1/USRE11339-drawings-page-1.png" loading="lazy" alt="USRE11339 · 1893 · Type-Writing Machine"><span class="tp-cap">USRE11339 · 1893</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/65/4f/dc/4e98b9357d212f/US546138-drawings-page-1.png" data-patent="US546138" data-caption="US546138 · 1895 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/65/4f/dc/4e98b9357d212f/US546138-drawings-page-1.png" loading="lazy" alt="US546138 · 1895 · Type-Writing Machine"><span class="tp-cap">US546138 · 1895</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Ford Typewriter](https://www.antiquetypewriters.com/typewriter/ford-typewriter/), Martin Howard Collection, antiquetypewriters.com

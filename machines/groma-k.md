@@ -44,6 +44,16 @@ tags: ["machine"]
 | [US1016172](../patents/US1016172.md) | 1912 | Pfau, Max | Type-Writer Escapement-Clutch | low | inventor = designer; patent 1912, machine 1926 |
 | [US1021627](../patents/US1021627.md) | 1912 | Pfau, Max | Type-Writer Key-Lock | low | inventor = designer; patent 1912, machine 1926 |
 
+## Drawings from its patents (5)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/6e/a1/f3/2e959ead39d88e/US1018985-drawings-page-1.png" data-patent="US1018985" data-caption="US1018985 · 1912 · Type"><img src="https://patentimages.storage.googleapis.com/6e/a1/f3/2e959ead39d88e/US1018985-drawings-page-1.png" loading="lazy" alt="US1018985 · 1912 · Type"><span class="tp-cap">US1018985 · 1912</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/c8/fa/6e/d8aabaa1414416/US1018986-drawings-page-1.png" data-patent="US1018986" data-caption="US1018986 · 1912 · Type-Bar Mounting"><img src="https://patentimages.storage.googleapis.com/c8/fa/6e/d8aabaa1414416/US1018986-drawings-page-1.png" loading="lazy" alt="US1018986 · 1912 · Type-Bar Mounting"><span class="tp-cap">US1018986 · 1912</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/fd/87/04/9660fe5ca7f88e/US1026601-drawings-page-1.png" data-patent="US1026601" data-caption="US1026601 · 1912 · Type-Writer Centering-mechanism"><img src="https://patentimages.storage.googleapis.com/fd/87/04/9660fe5ca7f88e/US1026601-drawings-page-1.png" loading="lazy" alt="US1026601 · 1912 · Type-Writer Centering-mechanism"><span class="tp-cap">US1026601 · 1912</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/15/69/a7/f5e991afb757df/US1016172-drawings-page-1.png" data-patent="US1016172" data-caption="US1016172 · 1912 · Type-Writer Escapement-Clutch"><img src="https://patentimages.storage.googleapis.com/15/69/a7/f5e991afb757df/US1016172-drawings-page-1.png" loading="lazy" alt="US1016172 · 1912 · Type-Writer Escapement-Clutch"><span class="tp-cap">US1016172 · 1912</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/6a/6d/86/5d50e1d1eccb60/US1021627-drawings-page-1.png" data-patent="US1021627" data-caption="US1021627 · 1912 · Type-Writer Key-Lock"><img src="https://patentimages.storage.googleapis.com/6a/6d/86/5d50e1d1eccb60/US1021627-drawings-page-1.png" loading="lazy" alt="US1021627 · 1912 · Type-Writer Key-Lock"><span class="tp-cap">US1021627 · 1912</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 324](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n324)

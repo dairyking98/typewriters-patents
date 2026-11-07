@@ -40,6 +40,18 @@ The Edison Mimeograph typewriter (about 1894-1897), made by the A. B. Dick Co. t
 | [US466577](../patents/US466577.md) | 1892 | Dick, Albert B. | Process of Duplicating Type-Written Work | low | inventor = designer; patent 1892, machine 1894 |
 | [US598882](../patents/US598882.md) | 1898 | Dick, Albert B. | Type-Writing Machine | low | inventor = designer; patent 1898, machine 1894 |
 
+## Drawings from its patents (7)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/6d/d4/1d/b08858554e12b3/US533530-drawings-page-1.png" data-patent="US533530" data-caption="US533530 · 1895 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/6d/d4/1d/b08858554e12b3/US533530-drawings-page-1.png" loading="lazy" alt="US533530 · 1895 · Type-Writing Machine"><span class="tp-cap">US533530 · 1895</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/e6/84/87/a09090268453bf/US545403-drawings-page-1.png" data-patent="US545403" data-caption="US545403 · 1895 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/e6/84/87/a09090268453bf/US545403-drawings-page-1.png" loading="lazy" alt="US545403 · 1895 · Type-Writing Machine"><span class="tp-cap">US545403 · 1895</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/4d/12/32/a65ebda69b8dea/US549632-drawings-page-1.png" data-patent="US549632" data-caption="US549632 · 1895 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/4d/12/32/a65ebda69b8dea/US549632-drawings-page-1.png" loading="lazy" alt="US549632 · 1895 · Type-Writing Machine"><span class="tp-cap">US549632 · 1895</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/01/00/31/2db68c867388b3/US558582-drawings-page-1.png" data-patent="US558582" data-caption="US558582 · 1896 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/01/00/31/2db68c867388b3/US558582-drawings-page-1.png" loading="lazy" alt="US558582 · 1896 · Type-Writing Machine"><span class="tp-cap">US558582 · 1896</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/cc/d7/19/7830e059bfe3a0/US357271-drawings-page-1.png" data-patent="US357271" data-caption="US357271 · 1887 · Attachment for Type-Writing Machines"><img src="https://patentimages.storage.googleapis.com/cc/d7/19/7830e059bfe3a0/US357271-drawings-page-1.png" loading="lazy" alt="US357271 · 1887 · Attachment for Type-Writing Machines"><span class="tp-cap">US357271 · 1887</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/60/00/38/76615cd2c7ba36/US466577-drawings-page-1.png" data-patent="US466577" data-caption="US466577 · 1892 · Process of Duplicating Type-Written Work"><img src="https://patentimages.storage.googleapis.com/60/00/38/76615cd2c7ba36/US466577-drawings-page-1.png" loading="lazy" alt="US466577 · 1892 · Process of Duplicating Type-Written Work"><span class="tp-cap">US466577 · 1892</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/b1/b4/c1/f8353d76308ff3/US598882-drawings-page-1.png" data-patent="US598882" data-caption="US598882 · 1898 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/b1/b4/c1/f8353d76308ff3/US598882-drawings-page-1.png" loading="lazy" alt="US598882 · 1898 · Type-Writing Machine"><span class="tp-cap">US598882 · 1898</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Edison Mimeograph Typewriter 1](https://www.antiquetypewriters.com/typewriter/edison-mimeograph-typewriter-1/), Martin Howard Collection, antiquetypewriters.com

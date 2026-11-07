@@ -42,6 +42,12 @@ tags: ["machine/index"]
 |---|---|---|---|---|---|
 | [US344627](../patents/US344627.md) | 1886 | Cookson, Frederick Nesfield | Type-Writing Machine | low | inventor = designer; patent 1886, machine 1885 |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/c7/48/42/b21bd644186127/US344627-drawings-page-1.png" data-patent="US344627" data-caption="US344627 · 1886 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/c7/48/42/b21bd644186127/US344627-drawings-page-1.png" loading="lazy" alt="US344627 · 1886 · Type-Writing Machine"><span class="tp-cap">US344627 · 1886</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 180 (C155)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n180)

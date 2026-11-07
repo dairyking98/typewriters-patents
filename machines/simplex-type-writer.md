@@ -44,6 +44,14 @@ tags: ["machine/index"]
 | [US506581](../patents/US506581.md) | 1893 | Boyce, Lawrence D; Thompson, Joseph C | Ribbon-Attachment for Type-Writing Machines | low | inventor surname = designer; the only inventor of that surname in those years; patent 1893, machine 1892 |
 | [US621628](../patents/US621628.md) | 1899 | Becker, Philip; Thompson, William J | Type-Writer | low | inventor = designer; patent 1899, machine 1892; granted well after the machine |
 
+## Drawings from its patents (3)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/21/a5/d3/b7990c16395044/US481855-drawings-page-1.png" data-patent="US481855" data-caption="US481855 · 1892 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/21/a5/d3/b7990c16395044/US481855-drawings-page-1.png" loading="lazy" alt="US481855 · 1892 · Type-Writing Machine"><span class="tp-cap">US481855 · 1892</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/92/18/26/fe1b08ef93421a/US506581-drawings-page-1.png" data-patent="US506581" data-caption="US506581 · 1893 · Ribbon-Attachment for Type-Writing Machines"><img src="https://patentimages.storage.googleapis.com/92/18/26/fe1b08ef93421a/US506581-drawings-page-1.png" loading="lazy" alt="US506581 · 1893 · Ribbon-Attachment for Type-Writing Machines"><span class="tp-cap">US506581 · 1893</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/99/20/d4/e127f758fd15c1/US621628-drawings-page-1.png" data-patent="US621628" data-caption="US621628 · 1899 · Type-Writer"><img src="https://patentimages.storage.googleapis.com/99/20/d4/e127f758fd15c1/US621628-drawings-page-1.png" loading="lazy" alt="US621628 · 1899 · Type-Writer"><span class="tp-cap">US621628 · 1899</span></a>
+</div>
+
 ## Same maker
 
 [Eureka (1896)](../machines/eureka-2.md), [New Simplex 2 (1899)](../machines/new-simplex-2.md), [Simplex Little Giant (1900)](../machines/simplex-little-giant.md), [Simplex Special A (1901)](../machines/simplex-special-a.md), [Simplex Spezial 1 (1906)](../machines/simplex-spezial-1.md)

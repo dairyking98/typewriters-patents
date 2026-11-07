@@ -41,6 +41,12 @@ tags: ["machine"]
 | [USD68967](../patents/USD68967.md) | 1925 | Hess, Edward B. | Design for a Typewriter Frame | high | inventor = designer; patent 1925, machine 1936; assignee = maker |
 | [DE412415](../patents/DE412415.md) | 1925 | Hess, Edward Bernhard | Switching device for typewriters | low | inventor = designer; patent 1925, machine 1936 |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/d7/07/72/a61ab44da1313a/USD68967-drawings-page-1.png" data-patent="USD68967" data-caption="USD68967 · 1925 · Design for a Typewriter Frame"><img src="https://patentimages.storage.googleapis.com/d7/07/72/a61ab44da1313a/USD68967-drawings-page-1.png" loading="lazy" alt="USD68967 · 1925 · Design for a Typewriter Frame"><span class="tp-cap">USD68967 · 1925</span></a>
+</div>
+
 ## Same maker
 
 [Royal Grand (1905)](../machines/royal-grand.md), [Royal 1 - 4 (1906)](../machines/royal-1-4.md), [Royal 5 - 8 (1911)](../machines/royal-5-8.md), [Royal 10 (1914)](../machines/royal-10.md), [Royal 10 Quiet (1921)](../machines/royal-10-quiet.md), [Royal Master 10 (1921)](../machines/royal-master-10.md), [Royal (Master) SX (1930)](../machines/royal-master-sx.md), [Royal SSX (1931)](../machines/royal-ssx.md), [Royal Portable (B) (1931)](../machines/royal-portable-b.md), [Royal De Luxe O (1936)](../machines/royal-de-luxe-o.md), [Royal Junior (1936)](../machines/royal-junior.md), [Royal (Master) KKM (1938)](../machines/royal-master-kkm.md), [Royal U-Modell (1938)](../machines/royal-u-modell.md), [Royal Speed-King (1938)](../machines/royal-speed-king.md)

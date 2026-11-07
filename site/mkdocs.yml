@@ -42,8 +42,10 @@ markdown_extensions:
 extra_css:
   - extra.css
   - assets/timeline.css
+  - assets/photos.css
 extra_javascript:
   - assets/timeline.js
+  - assets/photos.js
 validation:
   nav:
     omitted_files: ignore

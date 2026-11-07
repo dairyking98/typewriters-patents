@@ -42,6 +42,14 @@ tags: ["machine"]
 | [US570389](../patents/US570389.md) | 1896 | Fitch, Eugene | Type-Writing Machine | medium | inventor = designer; patent 1896, machine 1891; granted well after the machine; both typebar |
 | [US366577](../patents/US366577.md) | 1887 | Fitch, Eugene | Type-Writing Machine | low | inventor = designer; patent 1887, machine 1891 |
 
+## Drawings from its patents (3)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/30/95/24/c2bcd8c1103581/US345836-drawings-page-1.png" data-patent="US345836" data-caption="US345836 · 1886 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/30/95/24/c2bcd8c1103581/US345836-drawings-page-1.png" loading="lazy" alt="US345836 · 1886 · Type-Writing Machine"><span class="tp-cap">US345836 · 1886</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/df/67/0b/741fef317e4774/US570389-drawings-page-1.png" data-patent="US570389" data-caption="US570389 · 1896 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/df/67/0b/741fef317e4774/US570389-drawings-page-1.png" loading="lazy" alt="US570389 · 1896 · Type-Writing Machine"><span class="tp-cap">US570389 · 1896</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/39/25/5a/3c8189fbbe82ad/US366577-drawings-page-1.png" data-patent="US366577" data-caption="US366577 · 1887 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/39/25/5a/3c8189fbbe82ad/US366577-drawings-page-1.png" loading="lazy" alt="US366577 · 1887 · Type-Writing Machine"><span class="tp-cap">US366577 · 1887</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 278](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n278)

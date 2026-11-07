@@ -40,6 +40,12 @@ tags: ["machine/index"]
 |---|---|---|---|---|---|
 | [US1037564](../patents/US1037564.md) | 1912 | Viry, Henry | Pocket Type-Writer | low | inventor = designer; patent 1912, machine 1914 |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/f1/d9/7c/ef480218474ae6/US1037564-drawings-page-1.png" data-patent="US1037564" data-caption="US1037564 · 1912 · Pocket Type-Writer"><img src="https://patentimages.storage.googleapis.com/f1/d9/7c/ef480218474ae6/US1037564-drawings-page-1.png" loading="lazy" alt="US1037564 · 1912 · Pocket Type-Writer"><span class="tp-cap">US1037564 · 1912</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Virotyp Schreibmaschine](https://www.typewriters.ch/collection-2/virotyp/), typewriters.ch

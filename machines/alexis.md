@@ -36,6 +36,12 @@ The Alexis typewriter, a linear index machine with a flat type plate struck from
 |---|---|---|---|---|---|
 | [US423644](../patents/US423644.md) | 1890 | Wallace, James A. | Type-Writing Machine | confirmed | inventor = designer; patent 1890, machine 1890; carrier differs (typebar vs plate) |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/00/6b/75/5e80e02bd8aec3/US423644-drawings-page-1.png" data-patent="US423644" data-caption="US423644 · 1890 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/00/6b/75/5e80e02bd8aec3/US423644-drawings-page-1.png" loading="lazy" alt="US423644 · 1890 · Type-Writing Machine"><span class="tp-cap">US423644 · 1890</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Alexis Typewriter](https://www.antiquetypewriters.com/typewriter/alexis/), Martin Howard Collection, antiquetypewriters.com

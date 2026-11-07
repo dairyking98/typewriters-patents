@@ -38,6 +38,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US762272](../patents/US762272.md) | 1904 | Bennington, Wesley H. | Type-Writing Machine | low | inventor = designer; patent 1904, machine 1903 |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/5e/3c/9f/3cc7fabadc416a/US762272-drawings-page-1.png" data-patent="US762272" data-caption="US762272 · 1904 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/5e/3c/9f/3cc7fabadc416a/US762272-drawings-page-1.png" loading="lazy" alt="US762272 · 1904 · Type-Writing Machine"><span class="tp-cap">US762272 · 1904</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 82](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n82)

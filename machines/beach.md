@@ -38,6 +38,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US15164](../patents/US15164.md) | 1856 | Beach, A. Ely | Improvement in Printing-Instruments for the Blind | low | inventor = designer; patent 1856, machine 1856 |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/a8/ef/f5/d0cb771e64aed1/US15164-drawings-page-1.png" data-patent="US15164" data-caption="US15164 · 1856 · Improvement in Printing-Instruments for the Blind"><img src="https://patentimages.storage.googleapis.com/a8/ef/f5/d0cb771e64aed1/US15164-drawings-page-1.png" loading="lazy" alt="US15164 · 1856 · Improvement in Printing-Instruments for the Blind"><span class="tp-cap">US15164 · 1856</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 103](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n103)

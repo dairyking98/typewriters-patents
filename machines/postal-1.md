@@ -42,6 +42,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US755545](../patents/US755545.md) | 1904 | Quentell, William P; Judge, Franklin | Type-Writing Machine | high | inventor surname = designer; the only inventor of that surname in those years; patent 1904, machine 1902; assignee = maker; both wheel |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/90/76/7e/e75f253eda1570/US755545-drawings-page-1.png" data-patent="US755545" data-caption="US755545 · 1904 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/90/76/7e/e75f253eda1570/US755545-drawings-page-1.png" loading="lazy" alt="US755545 · 1904 · Type-Writing Machine"><span class="tp-cap">US755545 · 1904</span></a>
+</div>
+
 ## Same maker
 
 [Postal 3 (1903)](../machines/postal-3.md), [Postal 5 (1905)](../machines/postal-5.md), [Postal 6 (1906)](../machines/postal-6.md), [Postal 7 (1908)](../machines/postal-7.md)

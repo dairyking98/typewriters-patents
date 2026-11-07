@@ -39,6 +39,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US993189](../patents/US993189.md) | 1911 | Olivetti, Camillo | Type-Writer | medium | inventor = designer; patent 1911, machine 1911; both typebar |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/ef/83/ad/9b3dfbe6d266e3/US993189-drawings-page-1.png" data-patent="US993189" data-caption="US993189 · 1911 · Type-Writer"><img src="https://patentimages.storage.googleapis.com/ef/83/ad/9b3dfbe6d266e3/US993189-drawings-page-1.png" loading="lazy" alt="US993189 · 1911 · Type-Writer"><span class="tp-cap">US993189 · 1911</span></a>
+</div>
+
 ## Same maker
 
 [Olivetti M 20 Tab (1923)](../machines/olivetti-m-20-tab.md), [Olivetti M 40 (1930)](../machines/olivetti-m-40.md), [Olivetti Portable (1931)](../machines/olivetti-portable.md), [Olivetti MP 1 (1932)](../machines/olivetti-mp-1.md), [Olivetti Studio 42 (1938)](../machines/olivetti-studio-42.md)

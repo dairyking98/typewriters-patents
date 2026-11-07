@@ -43,6 +43,13 @@ tags: ["machine/index"]
 | [US702706](../patents/US702706.md) | 1902 | Coffman, George W. | Type-Writing Machine | low | inventor = designer; patent 1902, machine 1902; carrier differs (plate vs band) |
 | [US810468](../patents/US810468.md) | 1906 | Coffman, George Williamson | Marking-Machine | low | inventor = designer; patent 1906, machine 1902 |
 
+## Drawings from its patents (2)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/58/47/c6/3b8aa887a0f952/US702706-drawings-page-1.png" data-patent="US702706" data-caption="US702706 · 1902 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/58/47/c6/3b8aa887a0f952/US702706-drawings-page-1.png" loading="lazy" alt="US702706 · 1902 · Type-Writing Machine"><span class="tp-cap">US702706 · 1902</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/f8/93/8a/61bcc8653a7203/US810468-drawings-page-1.png" data-patent="US810468" data-caption="US810468 · 1906 · Marking-Machine"><img src="https://patentimages.storage.googleapis.com/f8/93/8a/61bcc8653a7203/US810468-drawings-page-1.png" loading="lazy" alt="US810468 · 1906 · Marking-Machine"><span class="tp-cap">US810468 · 1906</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Coffman Typewriter](https://www.antiquetypewriters.com/typewriter/coffman-typewriter/), Martin Howard Collection, antiquetypewriters.com

@@ -43,6 +43,13 @@ tags: ["machine"]
 | [US681957](../patents/US681957.md) | 1901 | Ennis, George H. | Electric Type-Writer | medium | inventor = designer; patent 1901, machine 1901; both wheel |
 | [US734526](../patents/US734526.md) | 1903 | Ennis, George H. | Electric Type-Writer | medium | inventor = designer; patent 1903, machine 1901; both wheel |
 
+## Drawings from its patents (2)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/85/f6/e2/40d9497f6b86e3/US681957-drawings-page-1.png" data-patent="US681957" data-caption="US681957 · 1901 · Electric Type-Writer"><img src="https://patentimages.storage.googleapis.com/85/f6/e2/40d9497f6b86e3/US681957-drawings-page-1.png" loading="lazy" alt="US681957 · 1901 · Electric Type-Writer"><span class="tp-cap">US681957 · 1901</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/11/5f/3c/94ea7afb688cc1/US734526-drawings-page-1.png" data-patent="US734526" data-caption="US734526 · 1903 · Electric Type-Writer"><img src="https://patentimages.storage.googleapis.com/11/5f/3c/94ea7afb688cc1/US734526-drawings-page-1.png" loading="lazy" alt="US734526 · 1903 · Electric Type-Writer"><span class="tp-cap">US734526 · 1903</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 250 (E076)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n250)

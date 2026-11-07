@@ -40,6 +40,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US464868](../patents/US464868.md) | 1891 | Hearn, Michael; Donne, Morgan | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1891, machine 1890; both typebar |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/9a/b7/6a/7dd555a67b3e21/US464868-drawings-page-1.png" data-patent="US464868" data-caption="US464868 · 1891 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/9a/b7/6a/7dd555a67b3e21/US464868-drawings-page-1.png" loading="lazy" alt="US464868 · 1891 · Type-Writing Machine"><span class="tp-cap">US464868 · 1891</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [English Typewriter](https://www.antiquetypewriters.com/typewriter/english-typewriter/), Martin Howard Collection, antiquetypewriters.com

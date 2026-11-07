@@ -39,6 +39,12 @@ tags: ["machine/index"]
 |---|---|---|---|---|---|
 | [US14907](../patents/US14907.md) | 1856 | Cooper, John H. | Printing-Machine | low | inventor = designer; patent 1856, machine 1856 |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/c3/02/9b/9090e9c65e3bf7/US14907-drawings-page-2.png" data-patent="US14907" data-caption="US14907 · 1856 · Printing-Machine"><img src="https://patentimages.storage.googleapis.com/c3/02/9b/9090e9c65e3bf7/US14907-drawings-page-2.png" loading="lazy" alt="US14907 · 1856 · Printing-Machine"><span class="tp-cap">US14907 · 1856</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 181 (C158)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n181)

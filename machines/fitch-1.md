@@ -41,6 +41,13 @@ tags: ["machine"]
 | [US345836](../patents/US345836.md) | 1886 | Fitch, Eugene | Type-Writing Machine | medium | inventor = designer; patent 1886, machine 1886; both typebar |
 | [US366577](../patents/US366577.md) | 1887 | Fitch, Eugene | Type-Writing Machine | low | inventor = designer; patent 1887, machine 1886 |
 
+## Drawings from its patents (2)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/30/95/24/c2bcd8c1103581/US345836-drawings-page-1.png" data-patent="US345836" data-caption="US345836 · 1886 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/30/95/24/c2bcd8c1103581/US345836-drawings-page-1.png" loading="lazy" alt="US345836 · 1886 · Type-Writing Machine"><span class="tp-cap">US345836 · 1886</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/39/25/5a/3c8189fbbe82ad/US366577-drawings-page-1.png" data-patent="US366577" data-caption="US366577 · 1887 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/39/25/5a/3c8189fbbe82ad/US366577-drawings-page-1.png" loading="lazy" alt="US366577 · 1887 · Type-Writing Machine"><span class="tp-cap">US366577 · 1887</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Fitch 1 Typewriter](https://www.antiquetypewriters.com/typewriter/fitch-1-typewriter/), Martin Howard Collection, antiquetypewriters.com

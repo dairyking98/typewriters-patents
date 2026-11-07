@@ -47,6 +47,18 @@ tags: ["machine"]
 | [US573841](../patents/US573841.md) | 1896 | Hoff, John A; Munson, James E | Stencil-Cutting Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1896, machine 1897 |
 | [US675786](../patents/US675786.md) | 1901 | Munson, John William | Stencil-Cutting Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1901, machine 1897 |
 
+## Drawings from its patents (7)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/4e/4a/65/bb0d001bc26a5f/US446394-drawings-page-2.png" data-patent="US446394" data-caption="US446394 · 1891 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/4e/4a/65/bb0d001bc26a5f/US446394-drawings-page-2.png" loading="lazy" alt="US446394 · 1891 · Type-Writing Machine"><span class="tp-cap">US446394 · 1891</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/67/c0/c1/b41615a6796d2b/US474350-drawings-page-1.png" data-patent="US474350" data-caption="US474350 · 1892 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/67/c0/c1/b41615a6796d2b/US474350-drawings-page-1.png" loading="lazy" alt="US474350 · 1892 · Type-Writing Machine"><span class="tp-cap">US474350 · 1892</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/dc/8a/d3/71215587042c60/US548726-drawings-page-1.png" data-patent="US548726" data-caption="US548726 · 1895 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/dc/8a/d3/71215587042c60/US548726-drawings-page-1.png" loading="lazy" alt="US548726 · 1895 · Type-Writing Machine"><span class="tp-cap">US548726 · 1895</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/4a/b2/70/6789c36c8d6090/US411066-drawings-page-1.png" data-patent="US411066" data-caption="US411066 · 1889 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/4a/b2/70/6789c36c8d6090/US411066-drawings-page-1.png" loading="lazy" alt="US411066 · 1889 · Type-Writing Machine"><span class="tp-cap">US411066 · 1889</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/b7/c0/70/6f894233d01d9c/US352143-drawings-page-1.png" data-patent="US352143" data-caption="US352143 · 1886 · Selecting Device"><img src="https://patentimages.storage.googleapis.com/b7/c0/70/6f894233d01d9c/US352143-drawings-page-1.png" loading="lazy" alt="US352143 · 1886 · Selecting Device"><span class="tp-cap">US352143 · 1886</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/e6/11/5d/ca540fb2ffa25a/US573841-drawings-page-1.png" data-patent="US573841" data-caption="US573841 · 1896 · Stencil-Cutting Machine"><img src="https://patentimages.storage.googleapis.com/e6/11/5d/ca540fb2ffa25a/US573841-drawings-page-1.png" loading="lazy" alt="US573841 · 1896 · Stencil-Cutting Machine"><span class="tp-cap">US573841 · 1896</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/73/b7/e9/a51f6e16b6ac5b/US675786-drawings-page-1.png" data-patent="US675786" data-caption="US675786 · 1901 · Stencil-Cutting Machine"><img src="https://patentimages.storage.googleapis.com/73/b7/e9/a51f6e16b6ac5b/US675786-drawings-page-1.png" loading="lazy" alt="US675786 · 1901 · Stencil-Cutting Machine"><span class="tp-cap">US675786 · 1901</span></a>
+</div>
+
 ## Same maker
 
 [Chicago 3 (?)](../machines/chicago-3.md), [Munson 1 (1890)](../machines/munson-1.md), [Munson 3 (1890)](../machines/munson-3.md), [Hall Braille-writer (1892)](../machines/hall-braille-writer.md)

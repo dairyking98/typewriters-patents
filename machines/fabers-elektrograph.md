@@ -38,6 +38,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US680321](../patents/US680321.md) | 1901 | Faber, Wilhelm | Carriage for Type-Writers | low | inventor surname = designer; the only inventor of that surname in those years; patent 1901, machine 1901 |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/54/8c/02/b14fc0fae4745a/US680321-drawings-page-1.png" data-patent="US680321" data-caption="US680321 · 1901 · Carriage for Type-Writers"><img src="https://patentimages.storage.googleapis.com/54/8c/02/b14fc0fae4745a/US680321-drawings-page-1.png" loading="lazy" alt="US680321 · 1901 · Carriage for Type-Writers"><span class="tp-cap">US680321 · 1901</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 270](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n270)

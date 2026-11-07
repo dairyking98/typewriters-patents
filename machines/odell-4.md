@@ -45,6 +45,15 @@ tags: ["machine"]
 | [US437791](../patents/US437791.md) | 1890 | Odell, Levi J. | Type-Writing Machine | medium | inventor = designer; patent 1890, machine 1904; both typebar |
 | [US932167](../patents/US932167.md) | 1909 | Odell, Levi J. | Type-Writer | medium | inventor = designer; patent 1909, machine 1904; granted well after the machine; both typebar |
 
+## Drawings from its patents (4)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/e8/d9/a4/1e6d69a1e725af/US457840-drawings-page-1.png" data-patent="US457840" data-caption="US457840 · 1891 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/e8/d9/a4/1e6d69a1e725af/US457840-drawings-page-1.png" loading="lazy" alt="US457840 · 1891 · Type-Writing Machine"><span class="tp-cap">US457840 · 1891</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/cb/f1/6f/1a15d72c13310d/US399205-drawings-page-1.png" data-patent="US399205" data-caption="US399205 · 1889 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/cb/f1/6f/1a15d72c13310d/US399205-drawings-page-1.png" loading="lazy" alt="US399205 · 1889 · Type-Writing Machine"><span class="tp-cap">US399205 · 1889</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/de/72/29/d5558911a3ba46/US437791-drawings-page-1.png" data-patent="US437791" data-caption="US437791 · 1890 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/de/72/29/d5558911a3ba46/US437791-drawings-page-1.png" loading="lazy" alt="US437791 · 1890 · Type-Writing Machine"><span class="tp-cap">US437791 · 1890</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/94/c1/51/234083c37f2ff0/US932167-drawings-page-1.png" data-patent="US932167" data-caption="US932167 · 1909 · Type-Writer"><img src="https://patentimages.storage.googleapis.com/94/c1/51/234083c37f2ff0/US932167-drawings-page-1.png" loading="lazy" alt="US932167 · 1909 · Type-Writer"><span class="tp-cap">US932167 · 1909</span></a>
+</div>
+
 ## Same maker
 
 [Odell 1 (Gerade) (1887)](../machines/odell-1-gerade.md), [Odell 1 A (Rund) (1888)](../machines/odell-1-a-rund.md), [Odell 1 B (1888)](../machines/odell-1-b.md), [Odell 2 (1891)](../machines/odell-2.md), [Odell 3 (1894)](../machines/odell-3.md)

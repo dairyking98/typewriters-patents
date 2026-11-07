@@ -41,6 +41,13 @@ tags: ["machine"]
 | [US335887](../patents/US335887.md) | 1886 | Brackelsberg, Ernst Wilhelm | Type-Writing Machine | low | inventor = designer; patent 1886, machine 1897; carrier differs (plate vs typebar) |
 | [US643786](../patents/US643786.md) | 1900 | Brackelsberg, Ernst Wilhelm | Type-Writing Machine | low | inventor = designer; patent 1900, machine 1897 |
 
+## Drawings from its patents (2)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/a2/16/42/b04cfd6d2c97f4/US335887-drawings-page-1.png" data-patent="US335887" data-caption="US335887 · 1886 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/a2/16/42/b04cfd6d2c97f4/US335887-drawings-page-1.png" loading="lazy" alt="US335887 · 1886 · Type-Writing Machine"><span class="tp-cap">US335887 · 1886</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/72/13/e5/77aa536c312531/US643786-drawings-page-1.png" data-patent="US643786" data-caption="US643786 · 1900 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/72/13/e5/77aa536c312531/US643786-drawings-page-1.png" loading="lazy" alt="US643786 · 1900 · Type-Writing Machine"><span class="tp-cap">US643786 · 1900</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 122](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n122)

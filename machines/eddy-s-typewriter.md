@@ -42,6 +42,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US7771](../patents/US7771.md) | 1850 | Eddy, Oliver T. | Printing-Machine | low | inventor = designer; patent 1850, machine 1850; carrier differs (plate vs typebar) |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/0a/11/b0/79a390051bc301/US7771-drawings-page-5.png" data-patent="US7771" data-caption="US7771 · 1850 · Printing-Machine"><img src="https://patentimages.storage.googleapis.com/0a/11/b0/79a390051bc301/US7771-drawings-page-5.png" loading="lazy" alt="US7771 · 1850 · Printing-Machine"><span class="tp-cap">US7771 · 1850</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 231 (E013)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n231)

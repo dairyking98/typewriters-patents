@@ -45,6 +45,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US987103](../patents/US987103.md) | 1911 | Bamberger, Justin W. | Type-Writer | low | inventor = designer; patent 1911, machine 1908; carrier differs (typebar vs wheel) |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/a7/5c/dc/5ee842bf12af5c/US987103-drawings-page-1.png" data-patent="US987103" data-caption="US987103 · 1911 · Type-Writer"><img src="https://patentimages.storage.googleapis.com/a7/5c/dc/5ee842bf12af5c/US987103-drawings-page-1.png" loading="lazy" alt="US987103 · 1911 · Type-Writer"><span class="tp-cap">US987103 · 1911</span></a>
+</div>
+
 ## Same maker
 
 [Helios 1, 2 (1909)](../machines/helios-1-2.md)

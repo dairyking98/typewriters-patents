@@ -44,6 +44,13 @@ tags: ["machine"]
 | [DE376477](../patents/DE376477.md) | 1923 | Roebuck, Alvah Curtis | Line finder for typewriters | low | inventor = designer; patent 1923, machine 1922 |
 | [DE377356](../patents/DE377356.md) | 1923 | Roebuck, Alvah Curtis | Table writer | low | inventor = designer; patent 1923, machine 1922 |
 
+## Drawings from its patents (2)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/87/2d/ca/294cffe54e051d/US1149293-drawings-page-1.png" data-patent="US1149293" data-caption="US1149293 · 1915 · Type-Writer"><img src="https://patentimages.storage.googleapis.com/87/2d/ca/294cffe54e051d/US1149293-drawings-page-1.png" loading="lazy" alt="US1149293 · 1915 · Type-Writer"><span class="tp-cap">US1149293 · 1915</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/18/7e/24/977f33d98ec9af/US1146959-drawings-page-1.png" data-patent="US1146959" data-caption="US1146959 · 1915 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/18/7e/24/977f33d98ec9af/US1146959-drawings-page-1.png" loading="lazy" alt="US1146959 · 1915 · Type-Writing Machine"><span class="tp-cap">US1146959 · 1915</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 957](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n957)

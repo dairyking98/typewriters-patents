@@ -43,6 +43,14 @@ tags: ["machine"]
 | [US342302](../patents/US342302.md) | 1886 | Kempster, Daniel E. | Type-Writing Machine | medium | inventor = designer; patent 1886, machine 1888; both wheel |
 | [US309780](../patents/US309780.md) | 1884 | Gilman, Willard Herbert; Kempster, Daniel E | Type Writing Machine | low | inventor = designer; patent 1884, machine 1888 |
 
+## Drawings from its patents (3)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/0f/b1/1d/fdac1257086fe2/US410266-drawings-page-1.png" data-patent="US410266" data-caption="US410266 · 1889 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/0f/b1/1d/fdac1257086fe2/US410266-drawings-page-1.png" loading="lazy" alt="US410266 · 1889 · Type-Writing Machine"><span class="tp-cap">US410266 · 1889</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/97/88/79/916941b914aa52/US342302-drawings-page-1.png" data-patent="US342302" data-caption="US342302 · 1886 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/97/88/79/916941b914aa52/US342302-drawings-page-1.png" loading="lazy" alt="US342302 · 1886 · Type-Writing Machine"><span class="tp-cap">US342302 · 1886</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/20/25/42/fcb5138f747e0b/US309780-drawings-page-1.png" data-patent="US309780" data-caption="US309780 · 1884 · Type Writing Machine"><img src="https://patentimages.storage.googleapis.com/20/25/42/fcb5138f747e0b/US309780-drawings-page-1.png" loading="lazy" alt="US309780 · 1884 · Type Writing Machine"><span class="tp-cap">US309780 · 1884</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Boston Typewriter](https://www.antiquetypewriters.com/typewriter/boston-typewriter/), Martin Howard Collection, antiquetypewriters.com

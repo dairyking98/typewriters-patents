@@ -42,6 +42,14 @@ tags: ["machine"]
 | [US644516](../patents/US644516.md) | 1900 | Hess, Herbert C. | Writing Machine | confirmed | Hess, Herbert C's patent for this machine (collector sources, medium confidence) |
 | [US726222](../patents/US726222.md) | 1903 | Hess, Herbert C. | Writing Machine | confirmed | Hess, Herbert C's patent for this machine (collector sources, medium confidence) |
 
+## Drawings from its patents (3)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/24/12/53/b733f9e035e13b/US644515-drawings-page-1.png" data-patent="US644515" data-caption="US644515 · 1900 · Writing Machine"><img src="https://patentimages.storage.googleapis.com/24/12/53/b733f9e035e13b/US644515-drawings-page-1.png" loading="lazy" alt="US644515 · 1900 · Writing Machine"><span class="tp-cap">US644515 · 1900</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/f7/32/46/b7c5bb7a398555/US644516-drawings-page-1.png" data-patent="US644516" data-caption="US644516 · 1900 · Writing Machine"><img src="https://patentimages.storage.googleapis.com/f7/32/46/b7c5bb7a398555/US644516-drawings-page-1.png" loading="lazy" alt="US644516 · 1900 · Writing Machine"><span class="tp-cap">US644516 · 1900</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/d5/09/9e/f2b5e223a10f8a/US726222-drawings-page-1.png" data-patent="US726222" data-caption="US726222 · 1903 · Writing Machine"><img src="https://patentimages.storage.googleapis.com/d5/09/9e/f2b5e223a10f8a/US726222-drawings-page-1.png" loading="lazy" alt="US726222 · 1903 · Writing Machine"><span class="tp-cap">US726222 · 1903</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Burnett Typewriter](https://www.antiquetypewriters.com/typewriter/burnett-typewriter/), Martin Howard Collection, antiquetypewriters.com

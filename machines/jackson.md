@@ -42,6 +42,14 @@ tags: ["machine"]
 | [US529387](../patents/US529387.md) | 1894 | Jackson, John | Type-Writing Machine | low | inventor = designer; patent 1894, machine 1898 |
 | [US606669](../patents/US606669.md) | 1898 | Jackson, William E., Jr. | Automatic Device for Returning Carriages for Type-Writing Machines | low | inventor = designer (by a middle name); patent 1898, machine 1898 |
 
+## Drawings from its patents (3)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/4a/1b/91/6567c8759797ea/US472481-drawings-page-1.png" data-patent="US472481" data-caption="US472481 · 1892 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/4a/1b/91/6567c8759797ea/US472481-drawings-page-1.png" loading="lazy" alt="US472481 · 1892 · Type-Writing Machine"><span class="tp-cap">US472481 · 1892</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/80/e0/11/75e4099e344c1b/US529387-drawings-page-1.png" data-patent="US529387" data-caption="US529387 · 1894 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/80/e0/11/75e4099e344c1b/US529387-drawings-page-1.png" loading="lazy" alt="US529387 · 1894 · Type-Writing Machine"><span class="tp-cap">US529387 · 1894</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/db/c6/2b/32fef741397258/US606669-drawings-page-1.png" data-patent="US606669" data-caption="US606669 · 1898 · Automatic Device for Returning Carriages for Type-Writing Machines"><img src="https://patentimages.storage.googleapis.com/db/c6/2b/32fef741397258/US606669-drawings-page-1.png" loading="lazy" alt="US606669 · 1898 · Automatic Device for Returning Carriages for Type-Writing Machines"><span class="tp-cap">US606669 · 1898</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Jackson Typewriter](https://www.antiquetypewriters.com/typewriter/jackson-typewriter/), Martin Howard Collection, antiquetypewriters.com

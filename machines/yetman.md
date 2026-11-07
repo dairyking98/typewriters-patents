@@ -40,6 +40,13 @@ tags: ["machine"]
 | [US760676](../patents/US760676.md) | 1904 | Yetman, Charles E. | Ribbon-Mechanism for Type-Writing Machines | low | inventor = designer; patent 1904, machine 1896; granted well after the machine |
 | [US760719](../patents/US760719.md) | 1904 | Yetman, Charles E. | Type-Writing Machine | low | inventor = designer; patent 1904, machine 1896; granted well after the machine |
 
+## Drawings from its patents (2)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/21/66/01/c99058c39c762e/US760676-drawings-page-1.png" data-patent="US760676" data-caption="US760676 · 1904 · Ribbon-Mechanism for Type-Writing Machines"><img src="https://patentimages.storage.googleapis.com/21/66/01/c99058c39c762e/US760676-drawings-page-1.png" loading="lazy" alt="US760676 · 1904 · Ribbon-Mechanism for Type-Writing Machines"><span class="tp-cap">US760676 · 1904</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/4b/31/7a/fd80e7a257ce71/US760719-drawings-page-1.png" data-patent="US760719" data-caption="US760719 · 1904 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/4b/31/7a/fd80e7a257ce71/US760719-drawings-page-1.png" loading="lazy" alt="US760719 · 1904 · Type-Writing Machine"><span class="tp-cap">US760719 · 1904</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 962](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n962)

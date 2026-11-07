@@ -42,6 +42,13 @@ tags: ["machine"]
 | [US1146959](../patents/US1146959.md) | 1915 | Roebuck, Alvah C. | Type-Writing Machine | low | inventor = designer; patent 1915, machine 1914 |
 | [JP31868](../patents/JP31868.md) | 1916 | Roebuck, Alvah Curtis | Typewriter | low | inventor = designer; patent 1916, machine 1914 |
 
+## Drawings from its patents (2)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/87/2d/ca/294cffe54e051d/US1149293-drawings-page-1.png" data-patent="US1149293" data-caption="US1149293 · 1915 · Type-Writer"><img src="https://patentimages.storage.googleapis.com/87/2d/ca/294cffe54e051d/US1149293-drawings-page-1.png" loading="lazy" alt="US1149293 · 1915 · Type-Writer"><span class="tp-cap">US1149293 · 1915</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/18/7e/24/977f33d98ec9af/US1146959-drawings-page-1.png" data-patent="US1146959" data-caption="US1146959 · 1915 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/18/7e/24/977f33d98ec9af/US1146959-drawings-page-1.png" loading="lazy" alt="US1146959 · 1915 · Type-Writing Machine"><span class="tp-cap">US1146959 · 1915</span></a>
+</div>
+
 ## Same maker
 
 [Woodstock 4 (1915)](../machines/woodstock-4.md), [Woodstock 5 (1916)](../machines/woodstock-5.md), [Woodstock Electrite (1924)](../machines/woodstock-electrite.md)

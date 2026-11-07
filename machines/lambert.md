@@ -44,6 +44,16 @@ tags: ["machine"]
 | [US693278](../patents/US693278.md) | 1902 | Lambert, Frank | Type-Writer | low | inventor = designer; patent 1902, machine 1896; granted well after the machine |
 | [US693277](../patents/US693277.md) | 1902 | Lambert, Frank | Keyboard for Type-Writers | low | inventor = designer; patent 1902, machine 1896; granted well after the machine; carrier differs (wheel vs plate) |
 
+## Drawings from its patents (5)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/38/03/43/d309680250a622/US306761-drawings-page-1.png" data-patent="US306761" data-caption="US306761 · 1884 · Type Writing Machine"><img src="https://patentimages.storage.googleapis.com/38/03/43/d309680250a622/US306761-drawings-page-1.png" loading="lazy" alt="US306761 · 1884 · Type Writing Machine"><span class="tp-cap">US306761 · 1884</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/64/89/3f/dcf88ef4d83f3b/US607270-drawings-page-1.png" data-patent="US607270" data-caption="US607270 · 1898 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/64/89/3f/dcf88ef4d83f3b/US607270-drawings-page-1.png" loading="lazy" alt="US607270 · 1898 · Type-Writing Machine"><span class="tp-cap">US607270 · 1898</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/d3/f0/7f/06536fb257d5f3/US640208-drawings-page-1.png" data-patent="US640208" data-caption="US640208 · 1900 · Type-Writer"><img src="https://patentimages.storage.googleapis.com/d3/f0/7f/06536fb257d5f3/US640208-drawings-page-1.png" loading="lazy" alt="US640208 · 1900 · Type-Writer"><span class="tp-cap">US640208 · 1900</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/0b/27/05/afe7a791d1adbb/US693278-drawings-page-1.png" data-patent="US693278" data-caption="US693278 · 1902 · Type-Writer"><img src="https://patentimages.storage.googleapis.com/0b/27/05/afe7a791d1adbb/US693278-drawings-page-1.png" loading="lazy" alt="US693278 · 1902 · Type-Writer"><span class="tp-cap">US693278 · 1902</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/73/e4/15/31000b34be2c98/US693277-drawings-page-1.png" data-patent="US693277" data-caption="US693277 · 1902 · Keyboard for Type-Writers"><img src="https://patentimages.storage.googleapis.com/73/e4/15/31000b34be2c98/US693277-drawings-page-1.png" loading="lazy" alt="US693277 · 1902 · Keyboard for Type-Writers"><span class="tp-cap">US693277 · 1902</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Lambert 1 Typewriter](https://www.antiquetypewriters.com/typewriter/lambert-1-typewriter/), Martin Howard Collection, antiquetypewriters.com

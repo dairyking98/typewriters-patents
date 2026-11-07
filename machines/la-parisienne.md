@@ -40,6 +40,12 @@ tags: ["machine/index"]
 |---|---|---|---|---|---|
 | [US369401](../patents/US369401.md) | 1887 | Enjalbert, Theophile Ernest | Type-Writing Machine | low | inventor = designer; patent 1887, machine 1886; carrier differs (wheel vs band) |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/5b/07/ed/f03114fe57c6c1/US369401-drawings-page-1.png" data-patent="US369401" data-caption="US369401 · 1887 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/5b/07/ed/f03114fe57c6c1/US369401-drawings-page-1.png" loading="lazy" alt="US369401 · 1887 · Type-Writing Machine"><span class="tp-cap">US369401 · 1887</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 630 (P008)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n630)

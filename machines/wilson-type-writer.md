@@ -34,6 +34,13 @@ A hand-turned type-wheel index writer patented in 1892 by James E. Wilson of New
 | [US487897](../patents/US487897.md) | 1892 | Wilson, James E. | Type-Writing Machine | confirmed | inventor = designer; patent 1892, machine 1892 |
 | [US510222](../patents/US510222.md) | 1893 | Wilson, James E. | Type-Writing Machine | confirmed | inventor = designer; patent 1893, machine 1892 |
 
+## Drawings from its patents (2)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/f7/46/e1/9375cf599f882a/US487897-drawings-page-1.png" data-patent="US487897" data-caption="US487897 · 1892 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/f7/46/e1/9375cf599f882a/US487897-drawings-page-1.png" loading="lazy" alt="US487897 · 1892 · Type-Writing Machine"><span class="tp-cap">US487897 · 1892</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/fd/5c/eb/884005091d6935/US510222-drawings-page-1.png" data-patent="US510222" data-caption="US510222 · 1893 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/fd/5c/eb/884005091d6935/US510222-drawings-page-1.png" loading="lazy" alt="US510222 · 1893 · Type-Writing Machine"><span class="tp-cap">US510222 · 1893</span></a>
+</div>
+
 ## Sources
 
 - [Antikeychop wanted page](https://www.antikeychop.com/wilsontypewriter)

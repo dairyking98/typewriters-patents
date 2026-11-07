@@ -42,6 +42,15 @@ tags: ["machine/index"]
 | [US455929](../patents/US455929.md) | 1891 | Smith, Friend W., Jr; Williamson, Samuel S | Punch for Bank-Checks | low | inventor = designer; patent 1891, machine 1891 |
 | [US460164](../patents/US460164.md) | 1891 | Smith, Friend W., Jr; Williamson, Samuel S | Punch for Bank-Checks | low | inventor = designer; patent 1891, machine 1891 |
 
+## Drawings from its patents (4)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/a7/18/dd/1c735527a18aa9/US413575-drawings-page-1.png" data-patent="US413575" data-caption="US413575 · 1889 · Check-Punch"><img src="https://patentimages.storage.googleapis.com/a7/18/dd/1c735527a18aa9/US413575-drawings-page-1.png" loading="lazy" alt="US413575 · 1889 · Check-Punch"><span class="tp-cap">US413575 · 1889</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/8f/9e/06/30cfa9beec6b71/US419161-drawings-page-1.png" data-patent="US419161" data-caption="US419161 · 1890 · Bank-Check Punch"><img src="https://patentimages.storage.googleapis.com/8f/9e/06/30cfa9beec6b71/US419161-drawings-page-1.png" loading="lazy" alt="US419161 · 1890 · Bank-Check Punch"><span class="tp-cap">US419161 · 1890</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/17/75/c2/9642131299a142/US455929-drawings-page-1.png" data-patent="US455929" data-caption="US455929 · 1891 · Punch for Bank-Checks"><img src="https://patentimages.storage.googleapis.com/17/75/c2/9642131299a142/US455929-drawings-page-1.png" loading="lazy" alt="US455929 · 1891 · Punch for Bank-Checks"><span class="tp-cap">US455929 · 1891</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/55/4b/b3/1146b921a69321/US460164-drawings-page-1.png" data-patent="US460164" data-caption="US460164 · 1891 · Punch for Bank-Checks"><img src="https://patentimages.storage.googleapis.com/55/4b/b3/1146b921a69321/US460164-drawings-page-1.png" loading="lazy" alt="US460164 · 1891 · Punch for Bank-Checks"><span class="tp-cap">US460164 · 1891</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 805 (S132)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n805)

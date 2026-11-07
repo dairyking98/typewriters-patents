@@ -40,6 +40,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US988160](../patents/US988160.md) | 1911 | Winterling, Carl | Syllable-Writing Machine | low | inventor = designer; patent 1911, machine 1921 |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/55/9a/14/2b9450428393b6/US988160-drawings-page-1.png" data-patent="US988160" data-caption="US988160 · 1911 · Syllable-Writing Machine"><img src="https://patentimages.storage.googleapis.com/55/9a/14/2b9450428393b6/US988160-drawings-page-1.png" loading="lazy" alt="US988160 · 1911 · Syllable-Writing Machine"><span class="tp-cap">US988160 · 1911</span></a>
+</div>
+
 ## Same maker
 
 [Archo 10 (1935)](../machines/archo-10.md), [Archo Noma (1937)](../machines/archo-noma.md)

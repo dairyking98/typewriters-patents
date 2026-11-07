@@ -37,6 +37,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US921270](../patents/US921270.md) | 1909 | Müller, Franz Josef | Type-Writer | low | inventor = designer; patent 1909, machine 1907 |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/c3/da/3f/fbdc6d04f3e69a/US921270-drawings-page-1.png" data-patent="US921270" data-caption="US921270 · 1909 · Type-Writer"><img src="https://patentimages.storage.googleapis.com/c3/da/3f/fbdc6d04f3e69a/US921270-drawings-page-1.png" loading="lazy" alt="US921270 · 1909 · Type-Writer"><span class="tp-cap">US921270 · 1909</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Blick Universal](http://www.hquast.de/Einzelne/Blick_Universal.htm), Hartmut Quast collection, hquast.de

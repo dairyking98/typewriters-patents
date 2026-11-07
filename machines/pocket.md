@@ -40,6 +40,12 @@ tags: ["machine/index"]
 |---|---|---|---|---|---|
 | [US437959](../patents/US437959.md) | 1890 | Wynn, Arthur Ernest | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1890, machine 1887 |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/b9/7a/10/b2fc824723c2f1/US437959-drawings-page-1.png" data-patent="US437959" data-caption="US437959 · 1890 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/b9/7a/10/b2fc824723c2f1/US437959-drawings-page-1.png" loading="lazy" alt="US437959 · 1890 · Type-Writing Machine"><span class="tp-cap">US437959 · 1890</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Pocket Typewriter](https://www.antiquetypewriters.com/typewriter/pocket-typewriter/), Martin Howard Collection, antiquetypewriters.com

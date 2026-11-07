@@ -42,6 +42,12 @@ tags: ["machine/index"]
 |---|---|---|---|---|---|
 | [US335887](../patents/US335887.md) | 1886 | Brackelsberg, Ernst Wilhelm | Type-Writing Machine | low | inventor = designer; patent 1886, machine 1884; carrier differs (plate vs linear) |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/a2/16/42/b04cfd6d2c97f4/US335887-drawings-page-1.png" data-patent="US335887" data-caption="US335887 · 1886 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/a2/16/42/b04cfd6d2c97f4/US335887-drawings-page-1.png" loading="lazy" alt="US335887 · 1886 · Type-Writing Machine"><span class="tp-cap">US335887 · 1886</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 943 (W021)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n943)

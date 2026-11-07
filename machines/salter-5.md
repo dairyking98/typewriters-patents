@@ -40,6 +40,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US511416](../patents/US511416.md) | 1893 | Foley, James Samuel | Type-Writing Machine | medium | inventor = designer; patent 1893, machine 1892; both typebar |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/30/83/61/1477b114cb6bed/US511416-drawings-page-1.png" data-patent="US511416" data-caption="US511416 · 1893 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/30/83/61/1477b114cb6bed/US511416-drawings-page-1.png" loading="lazy" alt="US511416 · 1893 · Type-Writing Machine"><span class="tp-cap">US511416 · 1893</span></a>
+</div>
+
 ## Same maker
 
 [Salter 6 (1900)](../machines/salter-6.md), [Salter 7 (1907)](../machines/salter-7.md), [Salter 10 (1908)](../machines/salter-10.md), [Salter Visible (1913)](../machines/salter-visible.md)

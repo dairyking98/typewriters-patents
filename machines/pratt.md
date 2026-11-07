@@ -40,6 +40,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US81000](../patents/US81000.md) | 1868 | Pratt, John | Mechanical Typographer | low | inventor = designer; patent 1868, machine 1863; granted well after the machine; carrier differs (wheel vs plate) |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/8b/43/22/cb8b76beca6de2/US81000-drawings-page-5.png" data-patent="US81000" data-caption="US81000 · 1868 · Mechanical Typographer"><img src="https://patentimages.storage.googleapis.com/8b/43/22/cb8b76beca6de2/US81000-drawings-page-5.png" loading="lazy" alt="US81000 · 1868 · Mechanical Typographer"><span class="tp-cap">US81000 · 1868</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 664 (P120)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n664)

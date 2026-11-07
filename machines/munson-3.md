@@ -30,6 +30,12 @@ The final Munson model; afterwards the machine continued as the Chicago with the
 |---|---|---|---|---|---|
 | [US474350](../patents/US474350.md) | 1892 | Seifried, Samuel J. | Type-Writing Machine | confirmed | the machine's own patent (curated) |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/67/c0/c1/b41615a6796d2b/US474350-drawings-page-1.png" data-patent="US474350" data-caption="US474350 · 1892 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/67/c0/c1/b41615a6796d2b/US474350-drawings-page-1.png" loading="lazy" alt="US474350 · 1892 · Type-Writing Machine"><span class="tp-cap">US474350 · 1892</span></a>
+</div>
+
 ## Same maker
 
 [Chicago 3 (?)](../machines/chicago-3.md), [Munson 1 (1890)](../machines/munson-1.md), [Hall Braille-writer (1892)](../machines/hall-braille-writer.md), [Chicago 2 (1897)](../machines/chicago-2.md)

@@ -44,6 +44,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US318426](../patents/US318426.md) | 1885 | Guhl, Heinrich August Hermann | Type Writing Machine | low | inventor = designer; patent 1885, machine 1888; carrier differs (typebar vs plate) |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/ee/35/aa/914e65da62cdb9/US318426-drawings-page-1.png" data-patent="US318426" data-caption="US318426 · 1885 · Type Writing Machine"><img src="https://patentimages.storage.googleapis.com/ee/35/aa/914e65da62cdb9/US318426-drawings-page-1.png" loading="lazy" alt="US318426 · 1885 · Type Writing Machine"><span class="tp-cap">US318426 · 1885</span></a>
+</div>
+
 ## Same maker
 
 [Hammonia (1882)](../machines/hammonia.md)

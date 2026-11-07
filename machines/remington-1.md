@@ -43,6 +43,17 @@ tags: ["machine"]
 | [US207557](../patents/US207557.md) | 1878 | Sholes, C. Latham | Type-Writing Machine | low | inventor surname = designer; patent 1878, machine 1877; both typebar |
 | [US207558](../patents/US207558.md) | 1878 | Sholes, C. Latham | Type-Writing Machine | low | inventor surname = designer; patent 1878, machine 1877; both typebar |
 
+## Drawings from its patents (6)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/3e/bd/ac/a6efa8e6272c59/US79265-drawings-page-2.png" data-patent="US79265" data-caption="US79265 · 1868 · Type Writing Machine"><img src="https://patentimages.storage.googleapis.com/3e/bd/ac/a6efa8e6272c59/US79265-drawings-page-2.png" loading="lazy" alt="US79265 · 1868 · Type Writing Machine"><span class="tp-cap">US79265 · 1868</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/64/5d/85/5c20aa1b06d645/US79868-drawings-page-1.png" data-patent="US79868" data-caption="US79868 · 1868 · Type Writing Machine"><img src="https://patentimages.storage.googleapis.com/64/5d/85/5c20aa1b06d645/US79868-drawings-page-1.png" loading="lazy" alt="US79868 · 1868 · Type Writing Machine"><span class="tp-cap">US79868 · 1868</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/a7/92/d0/91709f6f828144/US199382-drawings-page-1.png" data-patent="US199382" data-caption="US199382 · 1878 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/a7/92/d0/91709f6f828144/US199382-drawings-page-1.png" loading="lazy" alt="US199382 · 1878 · Type-Writing Machine"><span class="tp-cap">US199382 · 1878</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/b8/98/11/54f3950aaa27f6/US200351-drawings-page-1.png" data-patent="US200351" data-caption="US200351 · 1878 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/b8/98/11/54f3950aaa27f6/US200351-drawings-page-1.png" loading="lazy" alt="US200351 · 1878 · Type-Writing Machine"><span class="tp-cap">US200351 · 1878</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/a5/15/96/9fac0d751904d6/US207557-drawings-page-1.png" data-patent="US207557" data-caption="US207557 · 1878 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/a5/15/96/9fac0d751904d6/US207557-drawings-page-1.png" loading="lazy" alt="US207557 · 1878 · Type-Writing Machine"><span class="tp-cap">US207557 · 1878</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/42/77/78/8e1c2583d498cf/US207558-drawings-page-1.png" data-patent="US207558" data-caption="US207558 · 1878 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/42/77/78/8e1c2583d498cf/US207558-drawings-page-1.png" loading="lazy" alt="US207558 · 1878 · Type-Writing Machine"><span class="tp-cap">US207558 · 1878</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Remington Portable 1](https://www.typewriters.ch/collection-2/remington/remington-portable-1/), typewriters.ch

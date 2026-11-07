@@ -42,6 +42,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US634183](../patents/US634183.md) | 1899 | Peterson, Charles E. | Type-Writer | low | inventor surname = designer; patent 1899, machine 1901; both wheel |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/31/a1/7f/049bf137264a35/US634183-drawings-page-1.png" data-patent="US634183" data-caption="US634183 · 1899 · Type-Writer"><img src="https://patentimages.storage.googleapis.com/31/a1/7f/049bf137264a35/US634183-drawings-page-1.png" loading="lazy" alt="US634183 · 1899 · Type-Writer"><span class="tp-cap">US634183 · 1899</span></a>
+</div>
+
 ## Same maker
 
 [Leningrad (1931)](../machines/leningrad.md), [Ukraina (1935)](../machines/ukraina.md)

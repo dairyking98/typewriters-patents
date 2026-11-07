@@ -42,6 +42,14 @@ tags: ["machine"]
 | [US572348](../patents/US572348.md) | 1896 | Mayer, Otto Ferdinand | Type-Writing Machine | medium | inventor surname = designer; the only inventor of that surname in those years; patent 1896, machine 1893; both plate |
 | [US584480](../patents/US584480.md) | 1897 | Mayer, Otto Ferdinand | Type-Writing Machine | low | inventor surname = designer; the only inventor of that surname in those years; patent 1897, machine 1893; carrier differs (wheel vs plate) |
 
+## Drawings from its patents (3)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/b0/1e/07/3a30296915218c/US565482-drawings-page-1.png" data-patent="US565482" data-caption="US565482 · 1896 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/b0/1e/07/3a30296915218c/US565482-drawings-page-1.png" loading="lazy" alt="US565482 · 1896 · Type-Writing Machine"><span class="tp-cap">US565482 · 1896</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/00/e7/3a/1bdfb265706f76/US572348-drawings-page-1.png" data-patent="US572348" data-caption="US572348 · 1896 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/00/e7/3a/1bdfb265706f76/US572348-drawings-page-1.png" loading="lazy" alt="US572348 · 1896 · Type-Writing Machine"><span class="tp-cap">US572348 · 1896</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/1d/f1/16/fabfe7bf3df6e1/US584480-drawings-page-1.png" data-patent="US584480" data-caption="US584480 · 1897 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/1d/f1/16/fabfe7bf3df6e1/US584480-drawings-page-1.png" loading="lazy" alt="US584480 · 1897 · Type-Writing Machine"><span class="tp-cap">US584480 · 1897</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Kneist Typewriter](https://www.antiquetypewriters.com/typewriter/kneist-typewriter/), Martin Howard Collection, antiquetypewriters.com

@@ -31,6 +31,12 @@ An early, scarce Franklin carrying a printed picture of the machine and a motto 
 |---|---|---|---|---|---|
 | [US574970](../patents/US574970.md) | 1897 | White, Joseph A. | Type-Writing Machine | confirmed | the machine's own patent (curated) |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/3f/1e/c1/ba498f2286867e/US574970-drawings-page-1.png" data-patent="US574970" data-caption="US574970 · 1897 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/3f/1e/c1/ba498f2286867e/US574970-drawings-page-1.png" loading="lazy" alt="US574970 · 1897 · Type-Writing Machine"><span class="tp-cap">US574970 · 1897</span></a>
+</div>
+
 ## Same maker
 
 [Franklin New Model (?)](../machines/franklin-new-model.md), [Franklin 1, 2 (1891)](../machines/franklin-1-2.md), [Franklin 3, 4 (1892)](../machines/franklin-3-4.md), [Franklin 5, 6 (1896)](../machines/franklin-5-6.md), [Franklin 9, 10 (1904)](../machines/franklin-9-10.md)

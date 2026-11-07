@@ -40,6 +40,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US327946](../patents/US327946.md) | 1885 | Hansen, Andrew P. | Type Writing Machine | low | inventor = designer; patent 1885, machine 1882 |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/84/a8/84/93e1410a733c4f/US327946-drawings-page-1.png" data-patent="US327946" data-caption="US327946 · 1885 · Type Writing Machine"><img src="https://patentimages.storage.googleapis.com/84/a8/84/93e1410a733c4f/US327946-drawings-page-1.png" loading="lazy" alt="US327946 · 1885 · Type Writing Machine"><span class="tp-cap">US327946 · 1885</span></a>
+</div>
+
 ## Same maker
 
 [Kosmopolit (1888)](../machines/kosmopolit.md)

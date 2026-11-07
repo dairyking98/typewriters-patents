@@ -32,6 +32,14 @@ A San Francisco inventor built at least one prototype each of a full-size and a 
 | [US966779](../patents/US966779.md) | 1910 | Stallman, Ferdinand G. | Feed-Mechanism for Type-Writer Carriages | low | inventor = designer; patent 1910, machine 1923 |
 | [US966714](../patents/US966714.md) | 1910 | Stallman, Ferdinand G. | Type-Writing Machine | low | inventor = designer; patent 1910, machine 1923 |
 
+## Drawings from its patents (3)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/f1/e0/19/e797196ac034fa/US966715-drawings-page-1.png" data-patent="US966715" data-caption="US966715 · 1910 · Type-Writer Carriage"><img src="https://patentimages.storage.googleapis.com/f1/e0/19/e797196ac034fa/US966715-drawings-page-1.png" loading="lazy" alt="US966715 · 1910 · Type-Writer Carriage"><span class="tp-cap">US966715 · 1910</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/00/1d/4a/b711c4342c06ec/US966779-drawings-page-1.png" data-patent="US966779" data-caption="US966779 · 1910 · Feed-Mechanism for Type-Writer Carriages"><img src="https://patentimages.storage.googleapis.com/00/1d/4a/b711c4342c06ec/US966779-drawings-page-1.png" loading="lazy" alt="US966779 · 1910 · Feed-Mechanism for Type-Writer Carriages"><span class="tp-cap">US966779 · 1910</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/d2/82/87/ca071aaad57269/US966714-drawings-page-1.png" data-patent="US966714" data-caption="US966714 · 1910 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/d2/82/87/ca071aaad57269/US966714-drawings-page-1.png" loading="lazy" alt="US966714 · 1910 · Type-Writing Machine"><span class="tp-cap">US966714 · 1910</span></a>
+</div>
+
 ## Sources
 
 - [antikeychop](https://www.antikeychop.com/stallmantypewriter)

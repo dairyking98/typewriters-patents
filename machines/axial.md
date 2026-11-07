@@ -37,6 +37,13 @@ The Axial index typewriter of the Axial Type-Writer Co, Portland ME (1885-87): a
 | [US357878](../patents/US357878.md) | 1887 | Waite, James H. | Type-Writing Machine | confirmed | inventor = designer; patent 1887, machine 1887 |
 | [US371997](../patents/US371997.md) | 1887 | Waite, James H. | Type-Writing Machine | confirmed | inventor = designer; patent 1887, machine 1887; assignee = maker |
 
+## Drawings from its patents (2)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/83/d4/0a/0cc9a5ca20f3bf/US357878-drawings-page-1.png" data-patent="US357878" data-caption="US357878 · 1887 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/83/d4/0a/0cc9a5ca20f3bf/US357878-drawings-page-1.png" loading="lazy" alt="US357878 · 1887 · Type-Writing Machine"><span class="tp-cap">US357878 · 1887</span></a>
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/01/d2/4e/0e8a1937bce085/US371997-drawings-page-1.png" data-patent="US371997" data-caption="US371997 · 1887 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/01/d2/4e/0e8a1937bce085/US371997-drawings-page-1.png" loading="lazy" alt="US371997 · 1887 · Type-Writing Machine"><span class="tp-cap">US371997 · 1887</span></a>
+</div>
+
 ## Sources
 
 - [antikeychop](https://www.antikeychop.com/axialtypewriter)

@@ -42,6 +42,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US642759](../patents/US642759.md) | 1900 | Schade, Rudolf | Type-Writing Machine | low | inventor = designer; patent 1900, machine 1896 |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/0c/de/18/67927a57dbb3a4/US642759-drawings-page-1.png" data-patent="US642759" data-caption="US642759 · 1900 · Type-Writing Machine"><img src="https://patentimages.storage.googleapis.com/0c/de/18/67927a57dbb3a4/US642759-drawings-page-1.png" loading="lazy" alt="US642759 · 1900 · Type-Writing Machine"><span class="tp-cap">US642759 · 1900</span></a>
+</div>
+
 ## Sources
 
 - [Dingwerth, Lexikon 1997, p. 771 (S025)](https://archive.org/details/kleines-lexikon-historischer-schreibmaschinen/page/n771)

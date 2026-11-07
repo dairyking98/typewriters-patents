@@ -40,6 +40,12 @@ tags: ["machine"]
 |---|---|---|---|---|---|
 | [US10995](../patents/US10995.md) | 1854 | Thomas, Robert S. | Typograph | medium | inventor = designer; patent 1854, machine 1854; both typebar |
 
+## Drawings from its patents (1)
+
+<div class="tp-drawings">
+<a class="tp-sheet" href="https://patentimages.storage.googleapis.com/e9/9a/17/456b7861cd9242/US10995-drawings-page-1.png" data-patent="US10995" data-caption="US10995 · 1854 · Typograph"><img src="https://patentimages.storage.googleapis.com/e9/9a/17/456b7861cd9242/US10995-drawings-page-1.png" loading="lazy" alt="US10995 · 1854 · Typograph"><span class="tp-cap">US10995 · 1854</span></a>
+</div>
+
 ## Elsewhere on the web
 
 - [Oliver - Thomas Oliver Obituary](http://www.sljohnson.net/typewriter/oliver/Thomas_Oliver.html), S. L. Johnson Typewriter Page, sljohnson.net
