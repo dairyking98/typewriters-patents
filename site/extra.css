@@ -1,4 +1,85 @@
 /* wide tables (the views) scroll instead of squeezing */
-.md-typeset__table { min-width: 100%; }
-.md-typeset table:not([class]) { font-size: .68rem; }
-.md-grid { max-width: 1400px; }
+.md-typeset__table { min-width: 0; }
+.md-typeset table:not([class]) { font-size: .55rem; }
+.md-grid { max-width: none; }
+
+/* The look of leonardchau.com on top of Material: photo header (overrides/main.html), tan bars, Verdana, red Georgia
+   headings, square corners, light only. Material's own pages, menus and search work as before. 1rem = 20px. */
+:root, [data-md-color-scheme="default"] {
+  --md-text-font: Verdana, "DejaVu Sans", Geneva; --md-text-font-family: Verdana, "DejaVu Sans", Geneva, sans-serif;
+  --md-primary-fg-color: #d9cba0; --md-primary-fg-color--light: #efe6c8; --md-primary-fg-color--dark: #8c7a45;
+  --md-primary-bg-color: #3a2410; --md-primary-bg-color--light: #6b5432;
+  --md-accent-fg-color: #cc0000; --md-accent-fg-color--transparent: #b01c1c1a;
+  --md-typeset-a-color: #003399; --md-default-fg-color: #222; --md-default-fg-color--light: #555;
+  --md-code-bg-color: #f6f1e1; --md-code-fg-color: #222;
+  --md-shadow-z1: none; --md-shadow-z2: none;
+}
+#wk { background: #1c0f08; border-bottom: 3px solid #b01c1c; }
+#wk a, #wk img { display: block; }
+#wk img { max-width: 100%; height: auto; }
+.md-header, .md-tabs { background: linear-gradient(#efe6c8, #d9cba0); color: #3a2410; }
+.md-header { border-bottom: 1px solid #8c7a45; box-shadow: none !important; }
+.md-header__title { font: bold .8rem/2.4rem Georgia, "Times New Roman", serif; color: #b01c1c; margin-left: .4rem; }
+.md-tabs { border-bottom: 1px solid #8c7a45; }
+.md-tabs__list { padding: 0; margin-left: .2rem; }
+.md-tabs__item { height: 1.4rem; padding: 0 .5rem; }
+.md-tabs__link { font-size: .55rem; font-weight: bold; margin-top: .3rem; opacity: 1; color: #3a2410; text-decoration: underline; }
+.md-tabs__item--active .md-tabs__link, .md-tabs__link:hover { color: #b01c1c; }
+.md-search__form { background: #fff; border: 1px solid #8c7a45; height: 1.5rem; border-radius: 0 !important; }
+.md-search__form:hover { background: #fff; }
+.md-search__input, .md-search__suggest { font-size: .6rem; height: 1.5rem; line-height: 1.5rem; }
+.md-search__options { top: .1rem; }
+.md-search-result__meta { line-height: 1.6rem; }
+.md-search-result__article { font-size: .58rem; }
+.md-search__input, .md-search__input::placeholder, .md-search__input + .md-search__icon { color: #222; }
+.md-search__icon[for="__search"] { top: .15rem; }
+.md-typeset { font-size: .58rem; line-height: 1.55; }
+.md-typeset h1 { font: bold .95rem/1.25 Georgia, "Times New Roman", serif; color: #b01c1c; margin: 0 0 .5em; }
+.md-typeset h2 { font: bold .7rem/1.4 var(--md-text-font-family); letter-spacing: 0; margin: 1.5em 0 .4em; }
+.md-typeset h3, .md-typeset h4 { font: bold .6rem/1.4 var(--md-text-font-family); letter-spacing: 0; margin: 1.3em 0 .3em; }
+.md-content .md-typeset a:not(.md-button, .headerlink, .tp-sheet, .md-tag) { text-decoration: underline; }
+.md-content .md-typeset a:visited { color: #663366; }
+.md-content .md-typeset a:hover { color: #cc0000; }
+.md-typeset table:not([class]), .md-typeset .grid.cards > ul > li, .md-typeset .grid.cards > ul > li:hover { border-radius: 0; box-shadow: none; }
+.md-typeset table:not([class]) { border: 1px solid #bbb; }
+.md-typeset table:not([class]) th { background: #eee3c2; color: #222; min-width: 0; padding: .25em .7em; border-bottom: 1px solid #bbb; }
+.md-typeset table:not([class]) td { padding: .25em .7em; border-top: 1px solid #ccc; }
+.md-typeset table:not([class]) :is(td, th) + :is(td, th) { border-left: 1px solid #ccc; }
+.md-typeset table:not([class]) tbody tr:hover { background: #f6f1e1; box-shadow: none; }
+.md-typeset :is(.admonition, details) { border: 1px solid #8c7a45; border-radius: 0; box-shadow: none; background: #f6f1e1; font-size: .55rem; }
+.md-typeset :is(.admonition-title, summary) { background: #eee3c2 !important; }
+.md-typeset .md-tag { border-radius: 0; font-size: .5rem; background: #f6f1e1; border: 1px solid #bbb; }
+.md-typeset table:not([class]) th:empty { padding: 0; border: 0; }
+.md-typeset .tl-browser, .md-typeset .tl-features { font-size: .58rem; }
+.md-typeset .tl-seg, .md-typeset .tl-year { border-radius: 0; }
+.md-nav { font-size: .55rem; line-height: 1.4; }
+.md-main__inner { margin-top: .6rem; }
+.md-footer { background: #f6f1e1; color: #222; border-top: 1px solid #8c7a45; }
+.md-footer-meta { background: none; }
+.md-footer__title { font-size: .65rem; }
+.md-footer__inner, .md-footer__direction, .md-footer a { color: #222 !important; opacity: 1; }
+#ft { text-align: center; font-size: .5rem; color: #666; padding: .4rem; }
+.md-footer #ft a { color: #003399 !important; text-decoration: underline; }
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary { width: 10.5rem; } .md-sidebar--secondary { width: 10rem; }
+  .md-nav--primary .md-nav__title, .md-nav--secondary > .md-nav__title { background: linear-gradient(#efe6c8, #d9cba0); border: 1px solid #8c7a45;
+    box-shadow: none; padding: .1rem .3rem; color: #3a2410; }
+  .md-nav--lifted > .md-nav__list > .md-nav__item--active > .md-nav__link { background: linear-gradient(#efe6c8, #d9cba0); border: 1px solid #8c7a45;
+    box-shadow: none; padding: .1rem .3rem; margin-top: 0; color: #3a2410; }
+}
+@media screen and (max-width: 76.2344em) {
+  .md-nav--primary .md-nav__title[for="__drawer"], .md-nav--primary .md-nav__title { background: #d9cba0; color: #3a2410; }
+  .md-nav--primary .md-nav__item { font-size: .7rem; }
+  .md-nav__source { background: #eee3c2; color: #3a2410; }
+}
+@media (max-width: 640px) {
+  #wk img { width: 100%; }
+  .md-typeset { font-size: .75rem; }
+  .md-typeset h1 { font-size: 1.05rem; } .md-typeset h2 { font-size: .85rem; } .md-typeset :is(h3, h4) { font-size: .78rem; }
+  .md-typeset table:not([class]), .md-typeset :is(.admonition, details) { font-size: .68rem; }
+  .md-typeset .md-tag { font-size: .55rem; padding: .1em .5em; }
+  .md-typeset .md-tags { margin-top: 0; }
+  .md-typeset .tl-browser, .md-typeset .tl-features { font-size: .7rem; }
+  .md-header__title { font-size: .85rem; }
+  #ft { font-size: .65rem; }
+}

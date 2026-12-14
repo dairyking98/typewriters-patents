@@ -19,21 +19,16 @@ theme:
     - search.suggest
     - search.highlight
     - toc.follow
+  font: false
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: blue grey
-      accent: deep orange
-      toggle: {icon: material/brightness-7, name: Dark mode}
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: blue grey
-      accent: deep orange
-      toggle: {icon: material/brightness-4, name: Light mode}
+    scheme: default
+    primary: custom
+    accent: custom
 plugins:
   - search
   - tags
 markdown_extensions:
+  - admonition
   - tables
   - attr_list
   - md_in_html

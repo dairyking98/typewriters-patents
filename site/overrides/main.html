@@ -28,5 +28,14 @@
   <meta name="twitter:title" content="{{ title }}">
   <meta name="twitter:description" content="{{ desc }}">
   <meta name="twitter:image" content="{{ image }}">
-  <meta name="theme-color" content="#eb6834">
+  <meta name="theme-color" content="#b01c1c">
+{% endblock %}
+{#- The look of leonardchau.com: its header picture above the site's own bar, and a line home in the footer (colours: extra.css) -#}
+{% block header %}
+<div id="wk"><a href="https://leonardchau.com/"><picture><source media="(max-width:640px)" srcset="https://leonardchau.com/assets/img/site/header-phone.jpg"><img src="https://leonardchau.com/assets/img/site/header.jpg" width="1100" height="118" alt="Leonard's Workshop"></picture></a></div>
+{{ super() }}
+{% endblock %}
+{% block footer %}
+{{ super() }}
+<div class="md-footer"><div id="ft">Typewriters &amp; Patents is part of <a href="https://leonardchau.com/">Leonard's Workshop</a>. Also: <a href="https://type-elements.leonardchau.com/">Type Elements</a>, <a href="https://leonardchau.com/Digitype/">Digitype</a></div></div>
 {% endblock %}
