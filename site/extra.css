@@ -17,6 +17,10 @@
 #wk { background: #1c0f08; border-bottom: 3px solid #b01c1c; }
 #wk a, #wk img { display: block; }
 #wk img { max-width: 100%; height: auto; }
+#wknav { background: #d9cba0; border-bottom: 1px solid #8c7a45; padding: 3px 12px; font: bold 13px Verdana, Geneva, sans-serif; }
+#wknav a { color: #3a2410; padding: 0 9px; border-right: 1px solid #8c7a45; text-decoration: underline; }
+#wknav a:last-child { border: 0; }
+#wknav a.in { color: #b01c1c; }
 .md-header, .md-tabs { background: linear-gradient(#efe6c8, #d9cba0); color: #3a2410; }
 .md-header { border-bottom: 1px solid #8c7a45; box-shadow: none !important; }
 .md-header__title { font: bold .8rem/2.4rem Georgia, "Times New Roman", serif; color: #b01c1c; margin-left: .4rem; }
@@ -74,6 +78,8 @@
 }
 @media (max-width: 640px) {
   #wk img { width: 100%; }
+  #wknav { padding: 4px; background: #e6dbb8; }
+  #wknav a { display: inline-block; padding: 8px 9px; line-height: 1.2; }
   .md-typeset { font-size: .75rem; }
   .md-typeset h1 { font-size: 1.05rem; } .md-typeset h2 { font-size: .85rem; } .md-typeset :is(h3, h4) { font-size: .78rem; }
   .md-typeset table:not([class]), .md-typeset :is(.admonition, details) { font-size: .68rem; }

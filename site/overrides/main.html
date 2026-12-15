@@ -33,9 +33,10 @@
 {#- The look of leonardchau.com: its header picture above the site's own bar, and a line home in the footer (colours: extra.css) -#}
 {% block header %}
 <div id="wk"><a href="https://leonardchau.com/"><picture><source media="(max-width:640px)" srcset="https://leonardchau.com/assets/img/site/header-phone.jpg"><img src="https://leonardchau.com/assets/img/site/header.jpg" width="1100" height="118" alt="Leonard's Workshop"></picture></a></div>
+<nav id="wknav"><a href="https://leonardchau.com/">Home</a><a href="https://leonardchau.com/collections/typewriters/">Typewriters</a><a href="https://leonardchau.com/projects/type-elements/typefaces/">Fonts</a><a href="https://leonardchau.com/projects/">Projects</a><a href="https://leonardchau.com/tools/" class="in">Tools</a><a href="https://leonardchau.com/resume/">Resume</a><a href="https://leonardchau.com/about/">About</a></nav>
 {{ super() }}
 {% endblock %}
 {% block footer %}
 {{ super() }}
-<div class="md-footer"><div id="ft">Typewriters &amp; Patents is part of <a href="https://leonardchau.com/">Leonard's Workshop</a>. Also: <a href="https://type-elements.leonardchau.com/">Type Elements</a>, <a href="https://leonardchau.com/Digitype/">Digitype</a></div></div>
+<div class="md-footer"><div id="ft">Typewriters &amp; Patents is part of <a href="https://leonardchau.com/">Leonard's Workshop</a>. More tools: <a href="https://type-elements.leonardchau.com/">Type Elements</a>, <a href="https://leonardchau.com/Digitype/">Digitype</a>, <a href="https://leonardchau.com/tools/">all tools</a></div></div>
 {% endblock %}
