@@ -101,3 +101,51 @@
   .md-typeset .tl-browser, .md-typeset .tl-features { font-size: .7rem; }
   #ft { font-size: .65rem; }
 }
+
+/* 2026-12-14: closer to leonardchau.com and the other tool sites (Type Elements, Digitype) */
+/* thin second bar like #subnav, with a small search box */
+.md-header__inner { min-height: 0; }
+.tp-bar { font-size: 10px; padding: 2px 4px; }
+.md-header .md-search__inner { width: 9rem; padding: 0; }
+.md-search { padding: 0; }
+.md-search__form { height: .9rem; }
+.md-search__input, .md-search__suggest { font-size: .5rem; height: .9rem; line-height: .9rem; padding-left: 1.3rem; }
+.md-search__form .md-search__icon[for="__search"] { top: 50%; left: .3rem; transform: translateY(-50%); height: .7rem; width: .7rem; }
+.md-search__form .md-search__icon svg { width: .7rem; height: .7rem; }
+.md-header__button.md-icon { padding: .1rem; margin: 0 .2rem; }
+/* content starts right under the bars, as on the main site (10px top, 20px left) */
+.md-main__inner { margin-top: 0; }
+.md-content__inner { margin: 0 1.1rem 1rem 1rem; padding-top: .5rem; }
+.md-content__inner::before { height: 0; }
+.md-content__inner > :first-child, .md-content__inner > h1:first-of-type { margin-top: 0; }
+.md-typeset h1 { font-size: .9rem; }
+/* right column = the site's boxes: tan bar on top, small blue underlined links */
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--secondary { width: 10rem; padding-top: .5rem; }
+  .md-sidebar--secondary .md-sidebar__scrollwrap { margin: 0 .5rem 0 0; }
+  .md-nav--secondary > .md-nav__title { font: bold 11px/1.5 Verdana, "DejaVu Sans", Geneva, sans-serif; padding: 2px 6px !important; position: static; }
+  .md-nav--secondary .md-nav__list { padding: 5px 6px 14px; }
+  .md-nav--secondary .md-nav__item { padding: 0; }
+  .md-nav--secondary .md-nav__link { font-size: 10px; line-height: 1.6; margin: 0; color: #003399; text-decoration: underline; }
+  .md-nav--secondary .md-nav__link:hover, .md-nav--secondary .md-nav__link--active { color: #cc0000; }
+  .md-nav--secondary .md-nav .md-nav__list { padding: 0 0 0 10px; }
+}
+/* notes like the site's notices: cream box, tan border, no icon, no colour by kind */
+.md-typeset .admonition, .md-typeset details, .md-typeset .admonition[class*=" "], .md-typeset details[class*=" "] {
+  border: 1px solid #8c7a45 !important; background: #f6f1e1; padding: 0 9px; margin: 10px 0; }
+.md-typeset :is(.admonition, details) > :is(.admonition-title, summary) { background: none !important; border: 0; margin: 0 -9px; padding: 5px 9px 0; font-weight: bold; }
+.md-typeset :is(.admonition-title, summary)::before { display: none !important; }
+.md-typeset :is(.admonition, details) > :last-child { margin-bottom: 6px; }
+/* square buttons and drawing cards, like the rest of the site */
+.md-typeset .tp-rotbar button, .md-typeset .tp-sheet, .md-typeset .md-button { border-radius: 0 !important; }
+/* text size and spacing of the main site: 11px Verdana, tight paragraphs */
+@media screen and (min-width: 641px) {
+  .md-typeset { font-size: .55rem; line-height: 1.5; }
+  .md-typeset p { margin: 6px 0 9px; }
+  .md-typeset :is(ul, ol) { margin: 5px 0 9px; }
+  .md-typeset :is(ul, ol) li { margin-bottom: 2px; }
+  .md-typeset h2 { font-size: .65rem; margin: 1.2em 0 .3em; }
+}
+/* tags on patent pages: small and plain, not big buttons */
+.md-typeset .md-tags { margin-bottom: .3rem; }
+.md-typeset .md-tag { font-weight: normal; font-size: .45rem; padding: .05em .45em; margin: 0 .2em .25em 0; }
