@@ -17,18 +17,21 @@
 #wk { background: #1c0f08; border-bottom: 3px solid #b01c1c; }
 #wk a, #wk img { display: block; }
 #wk img { max-width: 100%; height: auto; }
-#wknav { background: #d9cba0; border-bottom: 1px solid #8c7a45; padding: 3px 12px; font: bold 13px Verdana, Geneva, sans-serif; }
+#wknav { background: #d9cba0; border-bottom: 1px solid #8c7a45; padding: 3px 12px; font: bold 11px/1.5 Verdana, "DejaVu Sans", Geneva, sans-serif; }
 #wknav a { color: #3a2410; padding: 0 9px; border-right: 1px solid #8c7a45; text-decoration: underline; }
 #wknav a:last-child { border: 0; }
 #wknav a.in { color: #b01c1c; }
-.md-header, .md-tabs { background: linear-gradient(#efe6c8, #d9cba0); color: #3a2410; }
-.md-header { border-bottom: 1px solid #8c7a45; box-shadow: none !important; }
-.md-header__title { font: bold .8rem/2.4rem Georgia, "Times New Roman", serif; color: #b01c1c; margin-left: .4rem; }
-.md-tabs { border-bottom: 1px solid #8c7a45; }
-.md-tabs__list { padding: 0; margin-left: .2rem; }
-.md-tabs__item { height: 1.4rem; padding: 0 .5rem; }
-.md-tabs__link { font-size: .55rem; font-weight: bold; margin-top: .3rem; opacity: 1; color: #3a2410; text-decoration: underline; }
-.md-tabs__item--active .md-tabs__link, .md-tabs__link:hover { color: #b01c1c; }
+/* the site's own bar (overrides/partials/header.html), like #subnav on leonardchau.com; it scrolls away like the others */
+.md-header { position: relative; background: #efe6c8; color: #3a2410; border-bottom: 1px solid #c8b67f; box-shadow: none !important; }
+.md-header__inner { padding: 0 .4rem; min-height: 1.6rem; height: auto; align-items: center; }
+.tp-bar { flex: 1; display: flex; flex-wrap: wrap; align-items: center; font: 10px/1.5 Verdana, "DejaVu Sans", Geneva, sans-serif; padding: 3px 4px; }
+.tp-bar a, .tp-bar b { padding: 0 8px; border-right: 1px solid #c8b67f; color: #3a2410; text-decoration: underline; }
+.tp-bar > :last-child { border: 0; }
+.tp-bar b { color: #b01c1c; text-decoration: none; }
+.tp-bar a.tp-t { font-weight: bold; color: #6b5a2e; text-decoration: none; border: 0; padding-right: 4px; }
+.tp-bar a:hover { color: #cc0000; }
+.md-header .md-search__inner { width: 11rem; }
+.md-sidebar { top: 0; }
 .md-search__form { background: #fff; border: 1px solid #8c7a45; height: 1.5rem; border-radius: 0 !important; }
 .md-search__form:hover { background: #fff; }
 .md-search__input, .md-search__suggest { font-size: .6rem; height: 1.5rem; line-height: 1.5rem; }
@@ -65,7 +68,10 @@
 #ft { text-align: center; font-size: .5rem; color: #666; padding: .4rem; }
 .md-footer #ft a { color: #003399 !important; text-decoration: underline; }
 @media screen and (min-width: 76.25em) {
-  .md-sidebar--primary { width: 10.5rem; } .md-sidebar--secondary { width: 10rem; }
+  .tp-menu { display: none; }
+  /* like the other pages: content on the left, one column of boxes on the right (sections are in the bar) */
+  .md-sidebar--primary { display: none; } .md-sidebar--secondary { width: 10.5rem; }
+  .md-content { margin-right: .6rem; }
   .md-nav--primary .md-nav__title, .md-nav--secondary > .md-nav__title { background: linear-gradient(#efe6c8, #d9cba0); border: 1px solid #8c7a45;
     box-shadow: none; padding: .1rem .3rem; color: #3a2410; }
   .md-nav--lifted > .md-nav__list > .md-nav__item--active > .md-nav__link { background: linear-gradient(#efe6c8, #d9cba0); border: 1px solid #8c7a45;
@@ -80,12 +86,18 @@
   #wk img { width: 100%; }
   #wknav { padding: 4px; background: #e6dbb8; }
   #wknav a { display: inline-block; padding: 8px 9px; line-height: 1.2; }
+  #wknav { font-size: 15px; }
+  /* phone: menu button, name and search on one row, the sections wrapping below */
+  .md-header__inner { flex-wrap: wrap; padding: 0 4px; }
+  .tp-bar { display: contents; font-size: 15px; }
+  .tp-menu { order: 0; } .tp-bar a.tp-t { order: 1; flex: 1 0 calc(100% - 96px); font-size: 15px; padding: 8px 4px; }
+  .md-header__inner > label[for="__search"] { order: 2; }
+  .tp-bar a:not(.tp-t), .tp-bar b { order: 3; display: inline-block; padding: 7px 8px; line-height: 1.2; font-size: 15px; }
   .md-typeset { font-size: .75rem; }
   .md-typeset h1 { font-size: 1.05rem; } .md-typeset h2 { font-size: .85rem; } .md-typeset :is(h3, h4) { font-size: .78rem; }
   .md-typeset table:not([class]), .md-typeset :is(.admonition, details) { font-size: .68rem; }
   .md-typeset .md-tag { font-size: .55rem; padding: .1em .5em; }
   .md-typeset .md-tags { margin-top: 0; }
   .md-typeset .tl-browser, .md-typeset .tl-features { font-size: .7rem; }
-  .md-header__title { font-size: .85rem; }
   #ft { font-size: .65rem; }
 }

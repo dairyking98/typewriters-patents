@@ -1,0 +1,18 @@
+{#- One bar like the tool pages of leonardchau.com: "Typewriters & Patents:" and the site's sections, then search.
+    Replaces Material's title bar and its tabs (main.html empties the tabs block). -#}
+{%- macro first_url(item) -%}{%- if item.is_section -%}{{ first_url(item.children | first) }}{%- else -%}{{ item.url | url }}{%- endif -%}{%- endmacro -%}
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="{{ lang.t('header') }}">
+    <label class="md-header__button md-icon tp-menu" for="__drawer">{% include ".icons/material/menu.svg" %}</label>
+    <div class="tp-bar">
+      <a class="tp-t" href="{{ nav.homepage.url | url }}">Typewriters &amp; Patents:</a>
+      {%- for item in nav.items -%}
+        {%- if item.active -%}<b>{{ item.title }}</b>{%- else -%}<a href="{{ first_url(item) }}">{{ item.title }}</a>{%- endif -%}
+      {%- endfor -%}
+    </div>
+    {%- if "material/search" in config.plugins %}
+    <label class="md-header__button md-icon" for="__search">{% include ".icons/material/magnify.svg" %}</label>
+    {% include "partials/search.html" %}
+    {%- endif %}
+  </nav>
+</header>
