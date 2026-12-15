@@ -149,3 +149,15 @@
 /* tags on patent pages: small and plain, not big buttons */
 .md-typeset .md-tags { margin-bottom: .3rem; }
 .md-typeset .md-tag { font-weight: normal; font-size: .45rem; padding: .05em .45em; margin: 0 .2em .25em 0; }
+/* 2026-12-15: the site's boxes around the contents list (overrides/partials/toc.html), and no overlapping contents lines */
+.tp-side { display: none; }
+@media screen and (min-width: 76.25em) {
+  .tp-side { display: block; margin: 0 0 12px; font: 10px/1.6 Verdana, "DejaVu Sans", Geneva, sans-serif; }
+  .tp-h { background: linear-gradient(#efe6c8, #d9cba0); border: 1px solid #8c7a45; font: bold 11px/1.5 Verdana, "DejaVu Sans", Geneva, sans-serif; padding: 2px 6px; color: #3a2410; }
+  .tp-bx { padding: 5px 6px; color: #222; }
+  .tp-bx a { color: #003399; text-decoration: underline; }
+  .tp-bx a:hover { color: #cc0000; }
+  .md-nav--secondary { margin-bottom: 12px; }
+  .md-nav--secondary .md-nav__link { display: block; height: auto; }
+  .md-nav--secondary .md-nav__item > .md-nav { margin-bottom: 0; }
+}

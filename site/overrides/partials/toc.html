@@ -1,0 +1,25 @@
+{#- Material's contents list, with the boxes every leonardchau.com tool page has around it (shown on wide screens only) -#}
+<div class="tp-side"><div class="tp-h">Typewriters &amp; Patents</div><div class="tp-bx">The typewriter's history through its patents: drawings, plain-English summaries, and the machines they became. Free to use.<br><a href="{{ config.repo_url }}">Source on GitHub</a></div></div>
+{% set title = lang.t("toc") %}
+{% if config.mdx_configs.toc and config.mdx_configs.toc.title %}
+  {% set title = config.mdx_configs.toc.title %}
+{% endif %}
+<nav class="md-nav md-nav--secondary" aria-label="{{ title | e }}">
+  {% set toc = page.toc %}
+  {% set first = toc | first %}
+  {% if first and first.level == 1 %}
+    {% set toc = first.children %}
+  {% endif %}
+  {% if toc %}
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      {{ title }}
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      {% for toc_item in toc %}
+        {% include "partials/toc-item.html" %}
+      {% endfor %}
+    </ul>
+  {% endif %}
+</nav>
+<div class="tp-side"><div class="tp-h">More tools</div><div class="tp-bx"><a href="https://leonardchau.com/Type-Elements/">Type Elements</a><br><a href="https://leonardchau.com/Digitype/">Digitype</a><br><a href="https://leonardchau.com/tools/">All tools</a></div></div>
